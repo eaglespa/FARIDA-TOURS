@@ -1,0 +1,130 @@
+# Farida Tours
+
+> Farida Tours is a travel and tourism company based in Hurghada, Egypt.
+> It runs day trips and multi-day tours from Hurghada across the Red Sea coast and Egypt,
+> plus private airport and intercity transfers. Tagline: "Hurghada, handled."
+
+## About
+
+- Based in: Hurghada, Egypt
+- Services: day trips and tours (sea trips, Cairo, Luxor, Aswan, Marsa Alam, desert safari, Hurghada city and culture) and private transfers
+- Languages of the website: English, Arabic, German, Russian, French, Italian, Polish, Dutch, Spanish, Czech
+- Booking: via WhatsApp only. Pick a trip, tap the WhatsApp button, and send the trip name, date and number of people.
+- Hotel pickup: included on every trip, from hotels in the Hurghada area.
+- Cancellation: free cancellation up to 24 hours before the trip starts (see FAQ — TODO: confirm before launch).
+- Payment: on the day of the trip, in cash or by card; details confirmed when booking (TODO: confirm payment options before launch).
+
+## Contact (TODO — to be filled in before launch)
+
+- WhatsApp: TODO placeholder in data/site.json (+201000000000) — replace with the real number before launch.
+- Phone: TODO — not yet provided.
+- Email: TODO — not yet provided.
+- Address: TODO — not yet provided.
+
+## Trips
+
+Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup included on all trips.
+
+### Sea Adventures
+
+- [Nefertari Luxury Sea Trip: Submarine, Snorkeling & Dinner](https://faridatours.com/trips/nefertari-luxury-sea-trip/): from €90 per person. A luxury day at sea with a submarine dive, snorkeling stops and dinner on board.
+- [Elite VIP Yacht: Luxury Red Sea Experience](https://faridatours.com/trips/elite-vip-yacht/): from €200 per person — 4–6 hours. A private-feel VIP yacht day on the Red Sea, in comfort and style.
+- [Dolphin House Snorkeling Tour](https://faridatours.com/trips/dolphin-house-snorkeling/): from €25 per person — 6–7 hours. Sail out to Dolphin House to swim and snorkel where wild dolphins play.
+- [Diving Adventure – Discover the Red Sea](https://faridatours.com/trips/diving-adventure-red-sea/): from €40 per person — 6–8 hours. Discover the Red Sea's reefs on a guided diving day from Hurghada.
+- [Eden Island – Snorkeling & Beach Paradise](https://faridatours.com/trips/eden-island/): from €40 per person — 7–8 hours. A full day of snorkeling and beach time on Eden Island.
+- [Hula-Hula Island Snorkeling & Beach Day](https://faridatours.com/trips/hula-hula-island/): from €35 per person — 7–8 hours. Snorkel and unwind on a Hula-Hula Island beach day.
+- [Magawish Island – Snorkeling & Beach Day](https://faridatours.com/trips/magawish-island/): from €35 per person — 7–8 hours. A snorkeling and beach day on Magawish Island in the Red Sea.
+- [Mahmya Island – Premium Snorkeling & Beach Day](https://faridatours.com/trips/mahmya-island/): from €40 per person — 7–8 hours. A premium beach day with snorkeling on Mahmya Island.
+- [Orange Bay Snorkeling & Beach Day (Giftun Island)](https://faridatours.com/trips/orange-bay-giftun-island/): from €30 per person — 7–8 hours. White sand and clear water at Orange Bay on Giftun Island.
+- [Ozirea Island – Snorkeling & Beach Day](https://faridatours.com/trips/ozirea-island/): from €40 per person — 7–8 hours. A quiet snorkeling and beach day on Ozirea Island.
+- [Parasailing Sea Adventure](https://faridatours.com/trips/parasailing-sea-adventure/): from €40 per person — 3–4 hours. Float high above the Red Sea on a parasailing ride from Hurghada.
+- [White Island – Snorkeling & Beach Paradise](https://faridatours.com/trips/white-island/): from €40 per person — 7–8 hours. Snorkel and relax on the bright white sands of White Island.
+- [Paradise Island Snorkeling Tour](https://faridatours.com/trips/paradise-island/): from €35 per person — 7–8 hours. A classic Red Sea day: snorkeling stops and Paradise Island beach time.
+
+### Cairo
+
+- [Cairo Golden Bus Tour – Grand Egyptian Museum](https://faridatours.com/trips/cairo-golden-bus-gem/): from €80 per person — 1 day. A full day in Cairo by large bus, including the Grand Egyptian Museum.
+- [Cairo Classic Bus Tour – National Museum of Egyptian Civilization](https://faridatours.com/trips/cairo-classic-bus-nmec/): from €60 per person — 1 day. A classic Cairo day by bus, visiting the National Museum of Egyptian Civilization.
+- [Cairo Premium Minibus Tour – Grand Egyptian Museum](https://faridatours.com/trips/cairo-premium-minibus-gem/): from €85 per person — 1 day. Cairo and the Grand Egyptian Museum in a small premium minibus group.
+- [Cairo Private VIP Tour – NMEC](https://faridatours.com/trips/cairo-private-vip-nmec/): from €300 per car (per car, up to 3 persons) — 1 day. Your own private car and day in Cairo, visiting the National Museum of Egyptian Civilization.
+- [Cairo Private Car Tour – Grand Egyptian Museum](https://faridatours.com/trips/cairo-private-car-gem/): from €350 per car (per car, up to 3 persons) — 1 day. A private car day in Cairo for up to 3, including the Grand Egyptian Museum.
+
+### Luxor
+
+- [Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night](https://faridatours.com/trips/luxor-balloon-overnight/): from €150 per person — 2 days / 1 night. Luxor over two days with a sunrise hot air balloon flight over the temples.
+- [Luxor Private VIP Tour](https://faridatours.com/trips/luxor-private-vip/): from €350 per car (per car, up to 3 persons) — 18 hours. Luxor in your own private car for up to 3, at your own pace.
+- [Abydos & Dendera Premium Minibus Tour](https://faridatours.com/trips/abydos-dendera-minibus/): from €80 per person — 12 hours. Two of Egypt's most beautiful temples — Abydos and Dendera — in a small group.
+- [Abydos & Dendera Private Car Tour](https://faridatours.com/trips/abydos-dendera-private-car/): from €300 per car (per car) — 12 hours. Abydos and Dendera by private car, at your own pace.
+- [Luxor Golden Bus Tour](https://faridatours.com/trips/luxor-golden-bus/): from €75 per person — 12 hours. A full Luxor day by large bus — temples, tombs and the Nile, at the best price.
+- [Luxor Premium Minibus Tour](https://faridatours.com/trips/luxor-premium-minibus/): from €85 per person — 12 hours. Luxor's temples and tombs in a small premium minibus group of up to 8.
+
+### Aswan
+
+- [Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights](https://faridatours.com/trips/abu-simbel-minibus/): from €250 per person — 3 days / 2 nights. A three-day journey to Abu Simbel and Aswan in a small minibus group.
+- [Abu Simbel Private VIP Tour – 3 Days / 2 Nights](https://faridatours.com/trips/abu-simbel-private-vip/): from €800 per car (per car) — 3 days / 2 nights. Abu Simbel and Aswan over three private days, in your own car.
+- [Aswan Premium Minibus Tour](https://faridatours.com/trips/aswan-premium-minibus/): from €250 per person — 1 day. A day in Aswan — the Nile, the dam and the Nubian south — by premium minibus.
+- [Aswan Private VIP Tour](https://faridatours.com/trips/aswan-private-vip/): from €800 per car (per car) — 1 day. A private car day in Aswan, at your own pace.
+
+### Marsa Alam
+
+- [Dolphin House Marsa Alam – Snorkeling & Dolphin Watching](https://faridatours.com/trips/dolphin-house-marsa-alam/): from €90 per person — 14 hours. A long day south to Marsa Alam's Dolphin House for snorkeling and dolphin watching.
+- [Marsa Alam Abu Dabbab Beach Day Trip](https://faridatours.com/trips/abu-dabbab-beach/): from €75 per person — 12 hours. A beach day at Abu Dabbab, famous for its turtles and dugongs.
+- [Wadi El Gemal National Park – Full Day Beach & Nature](https://faridatours.com/trips/wadi-el-gemal/): from €75 per person — 12 hours. A full day of wild beaches and nature in Wadi El Gemal National Park.
+
+### Desert Safari
+
+- [Super Safari – Full Desert Adventure](https://faridatours.com/trips/super-safari/): from €50 per person — 5–6 hours. The full desert afternoon: quads, camels, a Bedouin village and dinner under the stars.
+- [Horse Riding Safari Adventure](https://faridatours.com/trips/horse-riding-safari/): from €40 per person — 3–4 hours. Ride through the desert and along the beach on a horse riding safari.
+- [Quad Adventure Mini Desert Safari](https://faridatours.com/trips/quad-adventure-mini-safari/): from €30 per person — 2.5–3.5 hours. A short, fun quad ride into the desert — the quickest taste of the dunes.
+
+### Hurghada Fun
+
+- [Hurghada City Tour – Discover the Real Hurghada](https://faridatours.com/trips/hurghada-city-tour/): from €10 per person (€10 / €15 / €20 depending on pickup area) — 3–4 hours. See the real Hurghada beyond the resorts: the marina, the old town and the mosque.
+- [Grand Aquarium Hurghada – Underwater World Adventure](https://faridatours.com/trips/grand-aquarium-hurghada/): from €45 per person — 3–4 hours. Walk through the Red Sea without getting wet at the Grand Aquarium.
+- [Hurghada Museum – History & Culture Day Trip](https://faridatours.com/trips/hurghada-museum/): from €35 per person — 3–4 hours. Egypt's history in one museum, right here in Hurghada.
+- [La Tenda Lights – Magical Bedouin Night (Dinner & Show)](https://faridatours.com/trips/la-tenda-lights/): from €45 per person — 4–5 hours. A magical Bedouin night in the desert: dinner, lights and a show.
+
+## Transfers
+
+Private transfers — fixed prices per vehicle (not per person), one-way, in EUR. Book on WhatsApp: send the route, date, time, number of passengers and flight number (for airport transfers). 60 minutes of free waiting after landing is included on airport pickups; the driver tracks your flight number. Round trips cost double the one-way price minus 10% (for example, a €15 one-way becomes €27 for the round trip).
+
+Key routes from Hurghada Airport (sedan / Hiace / coaster, per vehicle):
+- Hurghada Airport to Hurghada Hotels: €15 / €18 / €15
+- Hurghada Airport to El Gouna: €17 / €24 / €35
+- Hurghada Airport to Makadi Bay: €18 / €25 / €50
+- Hurghada Airport to Sahl Hasheesh: €18 / €23 / €25
+- Hurghada Airport to Safaga: €20 / €28 / €30
+- Hurghada Airport to Soma Bay: €22 / €28 / €50
+- Hurghada Airport to Marsa Alam: €55 / €75 / €140
+- Hurghada Airport to Al Quseir: €60 / €80 / €90
+
+Price ranges across all 177 routes (one-way, per vehicle): sedan €15–€400, Hiace €18–€600, coaster €15–€900. The full price list for all 177 routes is in llms-full.txt.
+
+Vehicles: sedan, Hiace, coaster. Every route works in both directions; the listed price applies both ways.
+
+Note: on Hurghada Airport → Hurghada Hotels the coaster (€15) costs less than the Hiace (€18) — that is the price as sourced, kept unchanged.
+
+## Guides
+
+- [Hurghada Airport Transfer Guide](https://faridatours.com/guides/hurghada-airport-transfer-guide/): Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
+- [Giftun Island vs Orange Bay](https://faridatours.com/guides/giftun-vs-orange-bay/): Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
+- [Best Time to Visit Hurghada](https://faridatours.com/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
+
+## Booking
+
+All bookings go through WhatsApp. There is no online checkout. Tell us the trip or transfer route, the date, the time and how many people are coming, and we will confirm on WhatsApp.
+
+## Site structure
+
+- Home: https://faridatours.com/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
+- All trips: https://faridatours.com/trips/
+- Trip pages: https://faridatours.com/trips/<slug>/
+- Guide pages: https://faridatours.com/guides/<slug>/ (3 guides)
+- Transfers: https://faridatours.com/transfers/
+- About: https://faridatours.com/about/
+- FAQ: https://faridatours.com/faq/
+- Contact: https://faridatours.com/contact/
+
+## Note on prices
+
+Trip prices and descriptions were drafted from a reference site (Golden Horizon Egypt) and are marked for ROMERO to confirm before launch. Transfer prices are published (key routes above, all 177 routes in llms-full.txt); the booking itself is still confirmed on WhatsApp.

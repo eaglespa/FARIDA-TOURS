@@ -1,0 +1,433 @@
+/* ============================================================================
+ * Farida — AI Concierge styles (FARIDA TOURS)
+ * ----------------------------------------------------------------------------
+ * Floating button + chat panel. Light + dark theme via CSS variables.
+ * The host page picks the theme with <html data-theme="light|dark">; when no
+ * data-theme is set, the visitor's prefers-color-scheme is honoured.
+ * RTL-aware: positioning and alignment use logical properties
+ * (inset-inline-end, margin-inline-start, text-align: start …), so in
+ * Arabic the button and panel sit bottom-LEFT and bubbles flip correctly.
+ * All selectors are scoped under .farida-widget so they cannot leak into
+ * the host site.
+ * ========================================================================== */
+
+.farida-widget {
+  --farida-bg: #ffffff;
+  --farida-bg-soft: #f4f6f8;
+  --farida-text: #1c2733;
+  --farida-muted: #5b6b7a;
+  --farida-border: #dfe6ec;
+  --farida-accent: #0e7490;
+  --farida-accent-strong: #0a5a70;
+  --farida-accent-text: #ffffff;
+  --farida-bot-bubble: #eef4f7;
+  --farida-user-bubble: #0e7490;
+  --farida-user-text: #ffffff;
+  --farida-shadow: 0 12px 32px rgba(16, 42, 67, 0.22);
+  --farida-radius: 16px;
+  --farida-avatar-bg: #b7791f;
+  --farida-avatar-text: #ffffff;
+  --farida-note-bg: #fff8e6;
+  --farida-note-text: #7a5b00;
+  --farida-note-border: #f0dfa8;
+  --farida-chip-bg: #eef4f7;
+  --farida-danger: #b42318;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans",
+    "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+  color: var(--farida-text);
+}
+
+/* Dark theme — explicit switch on <html> wins … */
+html[data-theme="dark"] .farida-widget {
+  --farida-bg: #16222e;
+  --farida-bg-soft: #1e2e3d;
+  --farida-text: #eef3f6;
+  --farida-muted: #a7b6c2;
+  --farida-border: #2e4254;
+  --farida-accent: #38b6d3;
+  --farida-accent-strong: #67cbe0;
+  --farida-accent-text: #08222b;
+  --farida-bot-bubble: #22374a;
+  --farida-user-bubble: #38b6d3;
+  --farida-user-text: #08222b;
+  --farida-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --farida-avatar-bg: #d9a441;
+  --farida-avatar-text: #231a05;
+  --farida-note-bg: #3a2f10;
+  --farida-note-text: #f4d47c;
+  --farida-note-border: #6b5518;
+  --farida-chip-bg: #22374a;
+}
+
+/* … and without a switch, follow the OS preference. */
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .farida-widget {
+    --farida-bg: #16222e;
+    --farida-bg-soft: #1e2e3d;
+    --farida-text: #eef3f6;
+    --farida-muted: #a7b6c2;
+    --farida-border: #2e4254;
+    --farida-accent: #38b6d3;
+    --farida-accent-strong: #67cbe0;
+    --farida-accent-text: #08222b;
+    --farida-bot-bubble: #22374a;
+    --farida-user-bubble: #38b6d3;
+    --farida-user-text: #08222b;
+    --farida-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    --farida-avatar-bg: #d9a441;
+    --farida-avatar-text: #231a05;
+    --farida-note-bg: #3a2f10;
+    --farida-note-text: #f4d47c;
+    --farida-note-border: #6b5518;
+    --farida-chip-bg: #22374a;
+  }
+}
+
+.farida-widget *,
+.farida-widget *::before,
+.farida-widget *::after {
+  box-sizing: border-box;
+}
+
+/* --- Floating button: bottom-right in LTR, bottom-left in RTL --------- */
+.farida-fab {
+  position: fixed;
+  inset-inline-end: 16px;
+  bottom: 16px;
+  z-index: 9998;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background: var(--farida-accent);
+  color: var(--farida-accent-text);
+  box-shadow: var(--farida-shadow);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.farida-fab:hover,
+.farida-fab:focus-visible {
+  background: var(--farida-accent-strong);
+  transform: translateY(-2px);
+}
+
+.farida-fab:focus-visible,
+.farida-panel button:focus-visible,
+.farida-panel input:focus-visible,
+.farida-panel a:focus-visible {
+  outline: 3px solid var(--farida-accent);
+  outline-offset: 2px;
+}
+
+.farida-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--farida-avatar-bg);
+  color: var(--farida-avatar-text);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.farida-avatar--sm {
+  width: 38px;
+  height: 38px;
+  font-size: 22px;
+}
+
+/* --- Chat panel -------------------------------------------------------- */
+.farida-panel {
+  position: fixed;
+  inset-inline-end: 16px;
+  bottom: 88px;
+  z-index: 9999;
+  width: min(380px, calc(100vw - 32px));
+  height: min(560px, calc(100dvh - 120px));
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  background: var(--farida-bg);
+  border: 1px solid var(--farida-border);
+  border-radius: var(--farida-radius);
+  box-shadow: var(--farida-shadow);
+  overflow: hidden;
+}
+
+.farida-panel[hidden] {
+  display: none;
+}
+
+.farida-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 12px 12px 14px;
+  padding-inline-start: 14px;
+  background: var(--farida-accent);
+  color: var(--farida-accent-text);
+  flex-shrink: 0;
+}
+
+.farida-header-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+  text-align: start;
+}
+
+.farida-title {
+  font-size: 15px;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.farida-subtitle {
+  font-size: 12px;
+  opacity: 0.85;
+  line-height: 1.3;
+}
+
+.farida-header-btns {
+  display: flex;
+  gap: 4px;
+  margin-inline-start: auto;
+}
+
+.farida-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.farida-header .farida-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.farida-icon {
+  display: inline-flex;
+  line-height: 0;
+}
+
+/* --- Messages ---------------------------------------------------------- */
+.farida-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--farida-bg-soft);
+  overscroll-behavior: contain;
+}
+
+.farida-msg {
+  display: flex;
+  flex-direction: column;
+  max-width: 88%;
+}
+
+.farida-msg--bot {
+  align-self: flex-start;
+}
+
+.farida-msg--user {
+  align-self: flex-end;
+}
+
+.farida-bubble {
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+
+.farida-msg--bot .farida-bubble {
+  background: var(--farida-bot-bubble);
+  color: var(--farida-text);
+  border-start-start-radius: 4px;
+}
+
+.farida-msg--user .farida-bubble {
+  background: var(--farida-user-bubble);
+  color: var(--farida-user-text);
+  border-start-end-radius: 4px;
+}
+
+.farida-whatsapp {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #062e16;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+}
+
+.farida-whatsapp:hover {
+  background: #1fb857;
+}
+
+/* Quiet one-line notes (mic unsupported / default voice) — not errors. */
+.farida-note {
+  margin: 0 12px 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--farida-note-border);
+  border-radius: 10px;
+  background: var(--farida-note-bg);
+  color: var(--farida-note-text);
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: start;
+}
+
+.farida-note[hidden] {
+  display: none;
+}
+
+/* --- Quick-reply chips --------------------------------------------------- */
+.farida-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 0 12px 8px;
+  background: var(--farida-bg-soft);
+  flex-shrink: 0;
+}
+
+.farida-chip {
+  border: 1px solid var(--farida-border);
+  background: var(--farida-chip-bg);
+  color: var(--farida-text);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.farida-chip:hover {
+  border-color: var(--farida-accent);
+  color: var(--farida-accent);
+}
+
+/* --- Input row ----------------------------------------------------------- */
+.farida-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 10px 12px;
+  border-top: 1px solid var(--farida-border);
+  background: var(--farida-bg);
+  flex-shrink: 0;
+}
+
+.farida-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--farida-border);
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--farida-text);
+  background: var(--farida-bg-soft);
+}
+
+.farida-input::placeholder {
+  color: var(--farida-muted);
+}
+
+.farida-form .farida-icon-btn {
+  color: var(--farida-muted);
+}
+
+.farida-form .farida-icon-btn:hover {
+  color: var(--farida-accent);
+  background: var(--farida-bg-soft);
+}
+
+.farida-mic--listening {
+  color: var(--farida-danger) !important;
+  animation: farida-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes farida-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.farida-send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--farida-accent);
+  color: var(--farida-accent-text);
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.farida-send:hover {
+  background: var(--farida-accent-strong);
+}
+
+/* Send arrow points to the inline-end (right in LTR, left in RTL). */
+[dir="rtl"] .farida-send .farida-icon svg {
+  transform: scaleX(-1);
+}
+
+/* --- Small screens ------------------------------------------------------- */
+@media (max-width: 480px) {
+  .farida-panel {
+    inset-inline-end: 8px;
+    inset-inline-start: 8px;
+    width: auto;
+    bottom: 84px;
+  }
+
+  .farida-fab {
+    inset-inline-end: 12px;
+    bottom: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .farida-fab,
+  .farida-mic--listening {
+    transition: none;
+    animation: none;
+  }
+}

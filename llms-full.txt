@@ -1,0 +1,1016 @@
+# Farida Tours — Full Guide
+
+> Farida Tours is a travel and tourism company based in Hurghada, Egypt.
+> It runs day trips and multi-day tours from Hurghada across the Red Sea coast and Egypt,
+> plus private airport and intercity transfers. Tagline: "Hurghada, handled."
+
+## About
+
+- Based in: Hurghada, Egypt
+- Services: day trips and tours (sea trips, Cairo, Luxor, Aswan, Marsa Alam, desert safari, Hurghada city and culture) and private transfers
+- Website languages: English, Arabic, German, Russian, French, Italian, Polish, Dutch, Spanish, Czech
+- Booking: via WhatsApp only. Pick a trip, tap the WhatsApp button, and send the trip name, date and number of people.
+- Hotel pickup: included on every trip, from hotels in the Hurghada area.
+- Cancellation: free cancellation up to 24 hours before the trip starts (see FAQ — TODO: confirm before launch).
+- Payment: on the day of the trip, in cash or by card; details confirmed when booking (TODO: confirm payment options before launch).
+
+## Contact (TODO — to be filled in before launch)
+
+- WhatsApp: TODO placeholder in data/site.json (+201000000000) — replace with the real number before launch.
+- Phone: TODO — not yet provided.
+- Email: TODO — not yet provided.
+- Address: TODO — not yet provided.
+
+## Trips
+
+Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup included on all trips.
+
+### Sea Adventures
+
+#### Nefertari Luxury Sea Trip: Submarine, Snorkeling & Dinner
+
+- URL: https://faridatours.com/trips/nefertari-luxury-sea-trip/
+- Price: from €90 per person
+- Pickup: Hotel pickup included
+
+Step aboard for a relaxed luxury day on the Red Sea, with a submarine ride down to the coral reefs, time in the water snorkeling, and dinner served on board. It is an easy, comfortable way to see the underwater world without getting wet unless you want to. Hotel pickup is included, so the day starts at your hotel door.
+
+Highlights:
+- Submarine ride to the coral reefs
+- Snorkeling stops in the Red Sea
+- Dinner on board
+
+#### Elite VIP Yacht: Luxury Red Sea Experience
+
+- URL: https://faridatours.com/trips/elite-vip-yacht/
+- Price: from €200 per person
+- Duration: 4–6 hours
+- Pickup: Hotel pickup included
+
+Spend the day aboard a VIP yacht with space to relax, swim and enjoy the Red Sea at an unhurried pace. The trip is built around comfort, with plenty of room on deck and time in the water. Hotel pickup is included.
+
+Highlights:
+- VIP yacht on the Red Sea
+- Swimming stops
+- Relaxed luxury day at sea
+
+#### Dolphin House Snorkeling Tour
+
+- URL: https://faridatours.com/trips/dolphin-house-snorkeling/
+- Price: from €25 per person
+- Duration: 6–7 hours
+- Pickup: Hotel pickup included
+
+Sail to Dolphin House, a reef area where wild dolphins are often seen, and snorkel in clear Red Sea water. The day includes swimming stops and time to enjoy the sea from the boat. Hotel pickup is included.
+
+Highlights:
+- Dolphin House reef
+- Wild dolphin watching
+- Snorkeling stops
+
+#### Diving Adventure – Discover the Red Sea
+
+- URL: https://faridatours.com/trips/diving-adventure-red-sea/
+- Price: from €40 per person
+- Duration: 6–8 hours
+- Pickup: Hotel pickup included
+
+Head out to the Red Sea reefs for a guided diving day, with time underwater among coral and reef fish. The boat day gives you space to relax between dives and enjoy the sea. Hotel pickup is included.
+
+Highlights:
+- Guided diving on Red Sea reefs
+- Coral reefs and reef fish
+- Full boat day
+
+#### Eden Island – Snorkeling & Beach Paradise
+
+- URL: https://faridatours.com/trips/eden-island/
+- Price: from €40 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Sail to Eden Island for a day split between snorkeling over the reef and relaxing on the beach. The water is clear and shallow near the shore, and there is plenty of time to swim or simply rest in the sun. Hotel pickup is included.
+
+Highlights:
+- Eden Island beach
+- Snorkeling over the reef
+- Full beach day
+
+#### Hula-Hula Island Snorkeling & Beach Day
+
+- URL: https://faridatours.com/trips/hula-hula-island/
+- Price: from €35 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Take the boat to Hula-Hula Island for snorkeling stops on the way and a long stretch of beach time once you arrive. It is a simple, sunny day built around the sea, the sand and the reef. Hotel pickup is included.
+
+Highlights:
+- Hula-Hula Island beach
+- Snorkeling stops
+- Full beach day
+
+#### Magawish Island – Snorkeling & Beach Day
+
+- URL: https://faridatours.com/trips/magawish-island/
+- Price: from €35 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Cruise out to Magawish Island for a day of snorkeling and beach time in warm, clear water. The island is an easy escape from the town, with room to swim, sunbathe and relax. Hotel pickup is included.
+
+Highlights:
+- Magawish Island beach
+- Snorkeling stops
+- Full beach day
+
+#### Mahmya Island – Premium Snorkeling & Beach Day
+
+- URL: https://faridatours.com/trips/mahmya-island/
+- Price: from €40 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Mahmya Island is a step up from a normal beach day, with a beautiful sandy shore and a house reef to snorkel. Spend the day swimming, resting on the beach and enjoying the Red Sea. Hotel pickup is included.
+
+Highlights:
+- Mahmya Island beach
+- Premium beach day
+- Snorkeling over the house reef
+
+#### Orange Bay Snorkeling & Beach Day (Giftun Island)
+
+- URL: https://faridatours.com/trips/orange-bay-giftun-island/
+- Price: from €30 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Orange Bay sits on Giftun Island, one of the best-known island beaches near Hurghada, with soft white sand and shallow turquoise water. The day combines snorkeling stops with long hours on the beach. Hotel pickup is included.
+
+Highlights:
+- Orange Bay on Giftun Island
+- White sandy beach
+- Snorkeling stops
+
+#### Ozirea Island – Snorkeling & Beach Day
+
+- URL: https://faridatours.com/trips/ozirea-island/
+- Price: from €40 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Sail to Ozirea Island for snorkeling and a full day on the beach, away from the busier island spots. The water is clear, the sand is soft, and the pace is slow. Hotel pickup is included.
+
+Highlights:
+- Ozirea Island beach
+- Snorkeling stops
+- Full beach day
+
+#### Parasailing Sea Adventure
+
+- URL: https://faridatours.com/trips/parasailing-sea-adventure/
+- Price: from €40 per person
+- Duration: 3–4 hours
+- Pickup: Hotel pickup included
+
+Rise above the Red Sea on a parasailing flight and see the coast, the boats and the blue water from the air. It is a short, thrilling ride and a great way to add some height to a beach holiday. Hotel pickup is included.
+
+Highlights:
+- Parasailing flight over the Red Sea
+- Views of the Hurghada coast
+- Short adventure, half a day
+
+#### White Island – Snorkeling & Beach Paradise
+
+- URL: https://faridatours.com/trips/white-island/
+- Price: from €40 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+White Island is a sandbank in the middle of the Red Sea, with bright white sand and clear water all around. The day mixes snorkeling stops with time to walk, swim and rest on the sand. Hotel pickup is included.
+
+Highlights:
+- White Island sandbank
+- Snorkeling stops
+- Full beach day
+
+#### Paradise Island Snorkeling Tour
+
+- URL: https://faridatours.com/trips/paradise-island/
+- Price: from €35 per person
+- Duration: 7–8 hours
+- Pickup: Hotel pickup included
+
+Paradise Island is a favourite Hurghada day trip, with a sandy beach, clear water and snorkeling on the way. It suits families and first-time snorkelers as much as confident swimmers. Hotel pickup is included.
+
+Highlights:
+- Paradise Island beach
+- Snorkeling stops
+- Full beach day
+
+### Cairo
+
+#### Cairo Golden Bus Tour – Grand Egyptian Museum
+
+- URL: https://faridatours.com/trips/cairo-golden-bus-gem/
+- Price: from €80 per person
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+Travel from Hurghada to Cairo for a full day that includes the Grand Egyptian Museum, home to Egypt's greatest collection of antiquities. The large bus keeps the trip affordable, and the early start means a full day in the capital. Pickup is at 01:00 and return is around 23:00.
+
+Highlights:
+- Grand Egyptian Museum
+- Full day in Cairo
+- Large bus, up to 50 people
+
+#### Cairo Classic Bus Tour – National Museum of Egyptian Civilization
+
+- URL: https://faridatours.com/trips/cairo-classic-bus-nmec/
+- Price: from €60 per person
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+This classic Cairo day takes you to the National Museum of Egyptian Civilization, where the Royal Mummies Hall and the story of Egypt's long history are the centrepieces. Travelling by large bus keeps the price low. Pickup is at 01:00 and return is around 23:00.
+
+Highlights:
+- National Museum of Egyptian Civilization
+- Full day in Cairo
+- Large bus
+
+#### Cairo Premium Minibus Tour – Grand Egyptian Museum
+
+- URL: https://faridatours.com/trips/cairo-premium-minibus-gem/
+- Price: from €85 per person
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+See Cairo and the Grand Egyptian Museum in a small group of up to 8 people, travelling by premium minibus for a more comfortable and personal day. The smaller group means more time at the sights and less waiting around. Pickup is at 01:00 and return is around 23:00.
+
+Highlights:
+- Grand Egyptian Museum
+- Small group, up to 8 people
+- Premium minibus
+
+#### Cairo Private VIP Tour – NMEC
+
+- URL: https://faridatours.com/trips/cairo-private-vip-nmec/
+- Price: from €300 per car (per car, up to 3 persons)
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+This is Cairo entirely on your terms: a private car for up to 3 people, your own pace, and a visit to the National Museum of Egyptian Civilization. No group, no waiting for others, just your day in the capital. Pickup is at 01:00 and return is around 23:00.
+
+Highlights:
+- National Museum of Egyptian Civilization
+- Private car, up to 3 people
+- Your own pace, no group
+
+#### Cairo Private Car Tour – Grand Egyptian Museum
+
+- URL: https://faridatours.com/trips/cairo-private-car-gem/
+- Price: from €350 per car (per car, up to 3 persons)
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+Travel to Cairo in your own private car for up to 3 people and spend the day at the Grand Egyptian Museum at your own pace. It is the most flexible way to see the capital, with no group to keep up with. Pickup is at 01:00 and return is around 23:00.
+
+Highlights:
+- Grand Egyptian Museum
+- Private car, up to 3 people
+- Your own pace, no group
+
+### Luxor
+
+#### Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night
+
+- URL: https://faridatours.com/trips/luxor-balloon-overnight/
+- Price: from €150 per person
+- Duration: 2 days / 1 night
+- Pickup: Hotel pickup included
+
+This overnight Luxor trip pairs the city's great temples and tombs with a sunrise hot air balloon flight over the West Bank. Travelling by premium minibus in a small group, you get two days in Luxor instead of one long rush. Hotel pickup is included.
+
+Highlights:
+- Hot air balloon flight at sunrise
+- Luxor temples and tombs
+- Overnight trip, 2 days / 1 night
+
+#### Luxor Private VIP Tour
+
+- URL: https://faridatours.com/trips/luxor-private-vip/
+- Price: from €350 per car (per car, up to 3 persons)
+- Duration: 18 hours
+- Pickup: Hotel pickup included
+
+See Luxor the private way: your own car for up to 3 people, your own timetable, and a full day among temples and tombs that shaped ancient Egypt. It is a long day, around 18 hours, but entirely yours. Hotel pickup is included.
+
+Highlights:
+- Luxor temples and tombs
+- Private car, up to 3 people
+- Your own pace, no group
+
+#### Abydos & Dendera Premium Minibus Tour
+
+- URL: https://faridatours.com/trips/abydos-dendera-minibus/
+- Price: from €80 per person
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+Abydos and Dendera hold some of the best-preserved temple carvings in Egypt, and they see far fewer visitors than Luxor's famous sites. This small-group minibus day gives you time to take them in properly. Hotel pickup is included.
+
+Highlights:
+- Temple of Abydos
+- Temple of Dendera
+- Small group, premium minibus
+
+#### Abydos & Dendera Private Car Tour
+
+- URL: https://faridatours.com/trips/abydos-dendera-private-car/
+- Price: from €300 per car (per car)
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+Visit the temples of Abydos and Dendera in your own private car, with the freedom to spend as long as you like at each site. These two temples are among the best preserved in Egypt, and a private day lets you enjoy them without a group timetable. Hotel pickup is included.
+
+Highlights:
+- Temple of Abydos
+- Temple of Dendera
+- Private car, your own pace
+
+#### Luxor Golden Bus Tour
+
+- URL: https://faridatours.com/trips/luxor-golden-bus/
+- Price: from €75 per person
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+This large-bus day covers Luxor's great sights — the temples and tombs of the ancient capital — at the lowest price. It is a long day, around 12 hours, but the bus makes it an easy and affordable way to see Luxor. Hotel pickup is included.
+
+Highlights:
+- Luxor temples and tombs
+- Full day in Luxor
+- Large bus
+
+#### Luxor Premium Minibus Tour
+
+- URL: https://faridatours.com/trips/luxor-premium-minibus/
+- Price: from €85 per person
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+See Luxor in a small group of up to 8 people, travelling by premium minibus for a more comfortable day among the temples and tombs. The smaller group means more time at the sights and a more personal trip. Hotel pickup is included.
+
+Highlights:
+- Luxor temples and tombs
+- Small group, up to 8 people
+- Premium minibus
+
+### Aswan
+
+#### Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights
+
+- URL: https://faridatours.com/trips/abu-simbel-minibus/
+- Price: from €250 per person
+- Duration: 3 days / 2 nights
+- Pickup: Hotel pickup included
+
+Abu Simbel's colossal temples are one of Egypt's great sights, and this three-day, two-night trip takes you there without rushing, with Aswan along the way. Travelling by premium minibus in a small group keeps the journey comfortable. Hotel pickup is included.
+
+Highlights:
+- Abu Simbel temples
+- Aswan
+- 3 days / 2 nights, premium minibus
+
+#### Abu Simbel Private VIP Tour – 3 Days / 2 Nights
+
+- URL: https://faridatours.com/trips/abu-simbel-private-vip/
+- Price: from €800 per car (per car)
+- Duration: 3 days / 2 nights
+- Pickup: Hotel pickup included
+
+This private three-day, two-night tour takes you to Abu Simbel's great temples and Aswan in your own car, at your own pace. It is the most comfortable and flexible way to make the long journey south. Hotel pickup is included.
+
+Highlights:
+- Abu Simbel temples
+- Aswan
+- Private car, 3 days / 2 nights
+
+#### Aswan Premium Minibus Tour
+
+- URL: https://faridatours.com/trips/aswan-premium-minibus/
+- Price: from €250 per person
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+Spend a day in Aswan, Egypt's southern Nile city, with its river views, islands and Nubian character. The premium minibus trip makes the long day comfortable, and a small group keeps it personal. Hotel pickup is included.
+
+Highlights:
+- Aswan and the Nile
+- Full day in Aswan
+- Premium minibus
+
+#### Aswan Private VIP Tour
+
+- URL: https://faridatours.com/trips/aswan-private-vip/
+- Price: from €800 per car (per car)
+- Duration: 1 day
+- Pickup: Hotel pickup included
+
+See Aswan in your own private car, with the freedom to set your own pace for the day. The Nile city is best enjoyed slowly, and a private tour lets you do exactly that. Hotel pickup is included.
+
+Highlights:
+- Aswan and the Nile
+- Private car, your own pace
+- Full day in Aswan
+
+### Marsa Alam
+
+#### Dolphin House Marsa Alam – Snorkeling & Dolphin Watching
+
+- URL: https://faridatours.com/trips/dolphin-house-marsa-alam/
+- Price: from €90 per person
+- Duration: 14 hours
+- Pickup: Hotel pickup included
+
+Travel south to Marsa Alam for a day at Dolphin House, where wild dolphins are often seen and the reefs are rich with life. It is a long day, from 05:00 to 20:00, but the snorkeling and the chance to see dolphins make it worth the early start. Hotel pickup is included.
+
+Highlights:
+- Dolphin House, Marsa Alam
+- Wild dolphin watching
+- Snorkeling on southern reefs
+
+#### Marsa Alam Abu Dabbab Beach Day Trip
+
+- URL: https://faridatours.com/trips/abu-dabbab-beach/
+- Price: from €75 per person
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+Abu Dabbab is one of the Red Sea's best-known bays, famous for the sea turtles that graze there and the dugongs sometimes seen in the bay. The day runs from 06:00 to 19:00, with plenty of beach and snorkeling time. Hotel pickup is included.
+
+Highlights:
+- Abu Dabbab beach
+- Sea turtles
+- Snorkeling in the bay
+
+#### Wadi El Gemal National Park – Full Day Beach & Nature
+
+- URL: https://faridatours.com/trips/wadi-el-gemal/
+- Price: from €75 per person
+- Duration: 12 hours
+- Pickup: Hotel pickup included
+
+Wadi El Gemal is a protected national park south of Marsa Alam, with wild beaches, desert valleys and clear water. This full day is for travellers who want nature rather than crowds — a beach day in a place that still feels untouched. Hotel pickup is included.
+
+Highlights:
+- Wadi El Gemal National Park
+- Wild beaches and nature
+- Full day out
+
+### Desert Safari
+
+#### Super Safari – Full Desert Adventure
+
+- URL: https://faridatours.com/trips/super-safari/
+- Price: from €50 per person
+- Duration: 5–6 hours
+- Pickup: Hotel pickup included
+
+The Super Safari packs a whole desert afternoon and evening into one trip: ride out into the dunes, visit a Bedouin village, and finish with dinner and a show as the sun sets. It is the classic Hurghada desert experience in a single evening. Hotel pickup is included.
+
+Highlights:
+- Desert dunes by quad and jeep
+- Bedouin village visit
+- Dinner and show in the desert
+
+#### Horse Riding Safari Adventure
+
+- URL: https://faridatours.com/trips/horse-riding-safari/
+- Price: from €40 per person
+- Duration: 3–4 hours
+- Pickup: Hotel pickup included
+
+Saddle up for a horse ride through the desert outside Hurghada, with the chance to ride along the beach as well. It suits beginners and experienced riders alike, and it is a gentler way to see the desert than a quad. Hotel pickup is included.
+
+Highlights:
+- Horse riding in the desert
+- Beach riding
+- Suitable for beginners
+
+#### Quad Adventure Mini Desert Safari
+
+- URL: https://faridatours.com/trips/quad-adventure-mini-safari/
+- Price: from €30 per person
+- Duration: 2.5–3.5 hours
+- Pickup: Hotel pickup included
+
+This mini safari is the quickest way into the desert: a guided quad ride out into the dunes and back, with time to enjoy the open sand. It is ideal if you want the desert thrill without giving up your whole afternoon. Hotel pickup is included.
+
+Highlights:
+- Guided quad ride
+- Desert dunes
+- Short safari, half a day or less
+
+### Hurghada Fun
+
+#### Hurghada City Tour – Discover the Real Hurghada
+
+- URL: https://faridatours.com/trips/hurghada-city-tour/
+- Price: from €10 per person (€10 / €15 / €20 depending on pickup area)
+- Duration: 3–4 hours
+- Pickup: Hotel pickup included
+
+This city tour shows you the Hurghada that most holidaymakers never see — the marina, the old town streets, the mosque and the local markets. It is a short, easy introduction to the city you are staying in. Hotel pickup is included.
+
+Highlights:
+- Hurghada Marina
+- Old town and mosque
+- Local markets
+
+#### Grand Aquarium Hurghada – Underwater World Adventure
+
+- URL: https://faridatours.com/trips/grand-aquarium-hurghada/
+- Price: from €45 per person
+- Duration: 3–4 hours
+- Pickup: Hotel pickup included
+
+The Grand Aquarium brings the Red Sea indoors, with tanks full of reef fish, sharks and rays, plus a walk-through tunnel under the water. It is a great choice for families and for a hot afternoon. Hotel pickup is included.
+
+Highlights:
+- Red Sea reef fish, sharks and rays
+- Walk-through underwater tunnel
+- Great for families
+
+#### Hurghada Museum – History & Culture Day Trip
+
+- URL: https://faridatours.com/trips/hurghada-museum/
+- Price: from €35 per person
+- Duration: 3–4 hours
+- Pickup: Hotel pickup included
+
+The Hurghada Museum tells the story of Egypt from the pharaohs to the present day, all in one modern building close to the resorts. It is an easy half-day of culture, ideal on a hot afternoon or a rest day. Hotel pickup is included.
+
+Highlights:
+- Egyptian history and culture
+- Modern museum in Hurghada
+- Easy half-day trip
+
+#### La Tenda Lights – Magical Bedouin Night (Dinner & Show)
+
+- URL: https://faridatours.com/trips/la-tenda-lights/
+- Price: from €45 per person
+- Duration: 4–5 hours
+- Pickup: Hotel pickup included
+
+La Tenda Lights is an evening in a Bedouin-style camp, with dinner, traditional music and a show under the desert sky and the lights of the tents. It is a relaxed, festive night out, very different from a resort evening. Hotel pickup is included.
+
+Highlights:
+- Bedouin camp dinner
+- Traditional music and show
+- Desert evening under the lights
+
+## Transfers
+
+Private transfers — fixed prices per vehicle (not per person), one-way, in EUR. 177 routes between 18 places. Book on WhatsApp: send the route, date, time, number of passengers and flight number (for airport transfers).
+
+- Prices are per vehicle, not per person: the price covers the whole car and everyone travelling in it.
+- Round trips cost double the one-way price minus 10% (for example, a €15 one-way becomes €27 for the round trip). Applies to all three vehicles on every route.
+- 60 minutes of free waiting after landing is included on airport pickups; the driver tracks your flight number.
+- Every route works in both directions: the listed price applies both ways, even where only one direction is listed in the file (33 routes are listed in one direction only).
+- Price ranges across all 177 routes (one-way, per vehicle): sedan €15–€400, Hiace €18–€600, coaster €15–€900. The most expensive route is Aswan → Sharm El Sheikh (€400 / €600 / €900).
+- Vehicles: sedan, Hiace, coaster.
+
+Note on the price data: on Hurghada Airport → Hurghada Hotels the coaster (€15) costs less than the Hiace (€18). That is the price as sourced in transfers.json — the only such oddity in all 177 routes — and it is kept unchanged, not fixed.
+
+"Hurghada", "Hurghada City" and "Hurghada Hotels" are three separate places in this price list — do not merge them.
+
+### From Al Quseir
+
+- Al Quseir → Alexandria: sedan €240 / Hiace €350 / coaster €500
+- Al Quseir → Aswan: sedan €140 / Hiace €240 / coaster €375
+- Al Quseir → Cairo: sedan €180 / Hiace €270 / coaster €320
+- Al Quseir → El Gouna: sedan €60 / Hiace €85 / coaster €150
+- Al Quseir → Fayoum: sedan €220 / Hiace €245 / coaster €480
+- Al Quseir → Hurghada: sedan €55 / Hiace €75 / coaster €140
+- Al Quseir → Luxor: sedan €220 / Hiace €245 / coaster €480
+- Al Quseir → Makadi Bay: sedan €60 / Hiace €80 / coaster €90
+- Al Quseir → Marsa Alam: sedan €45 / Hiace €60 / coaster €90
+- Al Quseir → Safaga: sedan €35 / Hiace €45 / coaster €55
+- Al Quseir → Sahl Hasheesh: sedan €45 / Hiace €55 / coaster €65
+- Al Quseir → Sharm El Sheikh: sedan €250 / Hiace €350 / coaster €500
+- Al Quseir → Soma Bay: sedan €35 / Hiace €45 / coaster €55
+
+### From Alexandria
+
+- Alexandria → Al Quseir: sedan €240 / Hiace €350 / coaster €500
+- Alexandria → Aswan: sedan €260 / Hiace €375 / coaster €575
+- Alexandria → Cairo: sedan €70 / Hiace €100 / coaster €150
+- Alexandria → El Gouna: sedan €180 / Hiace €210 / coaster €330
+- Alexandria → Fayoum: sedan €135 / Hiace €210 / coaster €420
+- Alexandria → Hurghada: sedan €200 / Hiace €230 / coaster €310
+- Alexandria → Luxor: sedan €210 / Hiace €310 / coaster €510
+- Alexandria → Makadi Bay: sedan €230 / Hiace €340 / coaster €540
+- Alexandria → Marsa Alam: sedan €260 / Hiace €375 / coaster €575
+- Alexandria → Sahl Hasheesh: sedan €230 / Hiace €340 / coaster €540
+- Alexandria → Sharm El Sheikh: sedan €250 / Hiace €350 / coaster €500
+- Alexandria → Soma Bay: sedan €230 / Hiace €340 / coaster €540
+
+### From Alexandria Airport
+
+- Alexandria Airport → Safaga: sedan €220 / Hiace €320 / coaster €520
+
+### From Aswan
+
+- Aswan → Al Quseir: sedan €140 / Hiace €240 / coaster €375
+- Aswan → Cairo: sedan €250 / Hiace €320 / coaster €520
+- Aswan → El Gouna: sedan €180 / Hiace €230 / coaster €250
+- Aswan → Fayoum: sedan €250 / Hiace €320 / coaster €520
+- Aswan → Hurghada Hotels: sedan €130 / Hiace €210 / coaster €350
+- Aswan → Luxor: sedan €110 / Hiace €140 / coaster €200
+- Aswan → Makadi Bay: sedan €170 / Hiace €220 / coaster €240
+- Aswan → Marsa Alam: sedan €150 / Hiace €275 / coaster €400
+- Aswan → Safaga: sedan €160 / Hiace €210 / coaster €230
+- Aswan → Sahl Hasheesh: sedan €170 / Hiace €220 / coaster €240
+- Aswan → Sharm El Sheikh: sedan €400 / Hiace €600 / coaster €900
+- Aswan → Soma Bay: sedan €160 / Hiace €210 / coaster €230
+
+### From Cairo
+
+- Cairo → Al Quseir: sedan €180 / Hiace €270 / coaster €320
+- Cairo → Alexandria: sedan €70 / Hiace €100 / coaster €150
+- Cairo → Aswan: sedan €250 / Hiace €320 / coaster €520
+- Cairo → El Gouna: sedan €110 / Hiace €150 / coaster €300
+- Cairo → Fayoum: sedan €80 / Hiace €100 / coaster €170
+- Cairo → Hurghada: sedan €130 / Hiace €170 / coaster €290
+- Cairo → Luxor: sedan €180 / Hiace €270 / coaster €475
+- Cairo → Makadi Bay: sedan €130 / Hiace €180 / coaster €325
+- Cairo → Marsa Alam: sedan €180 / Hiace €250 / coaster €450
+- Cairo → Safaga: sedan €140 / Hiace €190 / coaster €350
+- Cairo → Sahl Hasheesh: sedan €120 / Hiace €170 / coaster €300
+- Cairo → Sharm El Sheikh: sedan €250 / Hiace €330 / coaster €500
+- Cairo → Soma Bay: sedan €140 / Hiace €190 / coaster €350
+
+### From El Gouna
+
+- El Gouna → Al Quseir: sedan €60 / Hiace €85 / coaster €150
+- El Gouna → Alexandria: sedan €180 / Hiace €210 / coaster €330
+- El Gouna → Aswan: sedan €180 / Hiace €230 / coaster €250
+- El Gouna → Cairo: sedan €110 / Hiace €150 / coaster €300
+- El Gouna → Fayoum: sedan €195 / Hiace €300 / coaster €450
+- El Gouna → Hurghada Airport: sedan €17 / Hiace €24 / coaster €35
+- El Gouna → Hurghada City: sedan €17 / Hiace €24 / coaster €35
+- El Gouna → Luxor: sedan €130 / Hiace €150 / coaster €150
+- El Gouna → Makadi Bay: sedan €45 / Hiace €80 / coaster €95
+- El Gouna → Marsa Alam: sedan €75 / Hiace €90 / coaster €120
+- El Gouna → Safaga: sedan €50 / Hiace €80 / coaster €95
+- El Gouna → Sahl Hasheesh: sedan €45 / Hiace €80 / coaster €95
+- El Gouna → Sharm El Sheikh: sedan €250 / Hiace €350 / coaster €600
+- El Gouna → Soma Bay: sedan €50 / Hiace €80 / coaster €95
+
+### From Fayoum
+
+- Fayoum → Al Quseir: sedan €220 / Hiace €245 / coaster €480
+- Fayoum → Alexandria: sedan €135 / Hiace €210 / coaster €420
+- Fayoum → Aswan: sedan €300 / Hiace €400 / coaster €750
+- Fayoum → Cairo: sedan €80 / Hiace €100 / coaster €170
+- Fayoum → El Gouna: sedan €195 / Hiace €300 / coaster €450
+- Fayoum → Hurghada Hotels: sedan €175 / Hiace €250 / coaster €500
+- Fayoum → Luxor: sedan €260 / Hiace €325 / coaster €650
+- Fayoum → Makadi Bay: sedan €270 / Hiace €340 / coaster €480
+- Fayoum → Marsa Alam: sedan €260 / Hiace €325 / coaster €650
+- Fayoum → Safaga: sedan €275 / Hiace €350 / coaster €500
+- Fayoum → Sahl Hasheesh: sedan €250 / Hiace €325 / coaster €460
+- Fayoum → Sharm El Sheikh: sedan €280 / Hiace €325 / coaster €480
+- Fayoum → Soma Bay: sedan €275 / Hiace €350 / coaster €500
+
+### From Hurghada
+
+- Hurghada → Alexandria: sedan €200 / Hiace €230 / coaster €310
+- Hurghada → Aswan: sedan €130 / Hiace €210 / coaster €350
+- Hurghada → Cairo: sedan €130 / Hiace €170 / coaster €290
+- Hurghada → Luxor: sedan €110 / Hiace €150 / coaster €230
+- Hurghada → Sharm El Sheikh: sedan €175 / Hiace €250 / coaster €500
+- Hurghada → Soma Bay: sedan €22 / Hiace €28 / coaster €30
+
+### From Hurghada Airport
+
+- Hurghada Airport → Al Quseir: sedan €60 / Hiace €80 / coaster €90
+- Hurghada Airport → El Gouna: sedan €17 / Hiace €24 / coaster €35
+- Hurghada Airport → Hurghada Hotels: sedan €15 / Hiace €18 / coaster €15
+- Hurghada Airport → Makadi Bay: sedan €18 / Hiace €25 / coaster €50
+- Hurghada Airport → Marsa Alam: sedan €55 / Hiace €75 / coaster €140
+- Hurghada Airport → Safaga: sedan €20 / Hiace €28 / coaster €30
+- Hurghada Airport → Sahl Hasheesh: sedan €18 / Hiace €23 / coaster €25
+- Hurghada Airport → Soma Bay: sedan €22 / Hiace €28 / coaster €50
+
+### From Hurghada City
+
+- Hurghada City → El Gouna: sedan €17 / Hiace €24 / coaster €35
+- Hurghada City → Marsa Alam: sedan €60 / Hiace €80 / coaster €90
+- Hurghada City → Sahl Hasheesh: sedan €18 / Hiace €23 / coaster €25
+
+### From Luxor
+
+- Luxor → Al Quseir: sedan €220 / Hiace €245 / coaster €480
+- Luxor → Alexandria: sedan €210 / Hiace €310 / coaster €510
+- Luxor → Aswan: sedan €110 / Hiace €140 / coaster €200
+- Luxor → Cairo: sedan €180 / Hiace €270 / coaster €475
+- Luxor → El Gouna: sedan €130 / Hiace €170 / coaster €240
+- Luxor → Fayoum: sedan €260 / Hiace €325 / coaster €650
+- Luxor → Hurghada Hotels: sedan €110 / Hiace €150 / coaster €230
+- Luxor → Makadi Bay: sedan €135 / Hiace €180 / coaster €285
+- Luxor → Marsa Alam: sedan €140 / Hiace €210 / coaster €250
+- Luxor → Safaga: sedan €130 / Hiace €175 / coaster €275
+- Luxor → Sahl Hasheesh: sedan €135 / Hiace €180 / coaster €285
+- Luxor → Sharm El Sheikh: sedan €300 / Hiace €500 / coaster €800
+- Luxor → Soma Bay: sedan €130 / Hiace €175 / coaster €275
+
+### From Makadi Bay
+
+- Makadi Bay → Al Quseir: sedan €60 / Hiace €80 / coaster €90
+- Makadi Bay → Alexandria: sedan €230 / Hiace €340 / coaster €540
+- Makadi Bay → Aswan: sedan €170 / Hiace €220 / coaster €240
+- Makadi Bay → Cairo: sedan €160 / Hiace €180 / coaster €325
+- Makadi Bay → El Gouna: sedan €45 / Hiace €80 / coaster €95
+- Makadi Bay → Hurghada Airport: sedan €20 / Hiace €25 / coaster €50
+- Makadi Bay → Hurghada City: sedan €17 / Hiace €24 / coaster €50
+- Makadi Bay → Luxor: sedan €150 / Hiace €150 / coaster €150
+- Makadi Bay → Marsa Alam: sedan €65 / Hiace €85 / coaster €100
+- Makadi Bay → Sahl Hasheesh: sedan €25 / Hiace €35 / coaster €60
+- Makadi Bay → Sharm El Sheikh: sedan €275 / Hiace €375 / coaster €625
+- Makadi Bay → Soma Bay: sedan €30 / Hiace €40 / coaster €70
+
+### From Marsa Alam
+
+- Marsa Alam → Al Quseir: sedan €45 / Hiace €60 / coaster €90
+- Marsa Alam → Alexandria: sedan €260 / Hiace €375 / coaster €575
+- Marsa Alam → Aswan: sedan €150 / Hiace €275 / coaster €400
+- Marsa Alam → Cairo: sedan €180 / Hiace €250 / coaster €450
+- Marsa Alam → El Gouna: sedan €75 / Hiace €90 / coaster €120
+- Marsa Alam → Hurghada Hotels: sedan €60 / Hiace €80 / coaster €90
+- Marsa Alam → Luxor: sedan €140 / Hiace €210 / coaster €250
+- Marsa Alam → Makadi Bay: sedan €65 / Hiace €85 / coaster €100
+- Marsa Alam → Safaga: sedan €50 / Hiace €80 / coaster €100
+- Marsa Alam → Sharm El Sheikh: sedan €250 / Hiace €350 / coaster €550
+- Marsa Alam → Soma Bay: sedan €60 / Hiace €80 / coaster €90
+
+### From Safaga
+
+- Safaga → Al Quseir: sedan €40 / Hiace €65 / coaster €100
+- Safaga → Alexandria: sedan €220 / Hiace €320 / coaster €520
+- Safaga → Aswan: sedan €160 / Hiace €210 / coaster €230
+- Safaga → Cairo: sedan €140 / Hiace €190 / coaster €350
+- Safaga → El Gouna: sedan €50 / Hiace €80 / coaster €95
+- Safaga → Hurghada Airport: sedan €20 / Hiace €28 / coaster €30
+- Safaga → Hurghada City: sedan €19 / Hiace €27 / coaster €29
+- Safaga → Luxor: sedan €130 / Hiace €175 / coaster €275
+- Safaga → Makadi Bay: sedan €20 / Hiace €25 / coaster €55
+- Safaga → Marsa Alam: sedan €65 / Hiace €80 / coaster €100
+- Safaga → Sharm El Sheikh: sedan €300 / Hiace €400 / coaster €650
+- Safaga → Soma Bay: sedan €20 / Hiace €25 / coaster €55
+
+### From Sahl Hasheesh
+
+- Sahl Hasheesh → Aswan: sedan €170 / Hiace €220 / coaster €240
+- Sahl Hasheesh → Cairo: sedan €120 / Hiace €170 / coaster €300
+- Sahl Hasheesh → El Gouna: sedan €45 / Hiace €80 / coaster €95
+- Sahl Hasheesh → Fayoum: sedan €250 / Hiace €325 / coaster €460
+- Sahl Hasheesh → Hurghada Airport: sedan €18 / Hiace €23 / coaster €25
+- Sahl Hasheesh → Hurghada Hotels: sedan €18 / Hiace €23 / coaster €25
+- Sahl Hasheesh → Luxor: sedan €135 / Hiace €180 / coaster €285
+- Sahl Hasheesh → Makadi Bay: sedan €45 / Hiace €80 / coaster €95
+- Sahl Hasheesh → Marsa Alam: sedan €55 / Hiace €80 / coaster €110
+- Sahl Hasheesh → Safaga: sedan €50 / Hiace €80 / coaster €95
+- Sahl Hasheesh → Soma Bay: sedan €50 / Hiace €80 / coaster €95
+
+### From Sharm El Sheikh
+
+- Sharm El Sheikh → Alexandria: sedan €250 / Hiace €350 / coaster €500
+- Sharm El Sheikh → Cairo: sedan €250 / Hiace €330 / coaster €500
+- Sharm El Sheikh → El Gouna: sedan €250 / Hiace €350 / coaster €600
+- Sharm El Sheikh → Fayoum: sedan €280 / Hiace €325 / coaster €480
+- Sharm El Sheikh → Hurghada Hotels: sedan €175 / Hiace €250 / coaster €500
+- Sharm El Sheikh → Luxor: sedan €300 / Hiace €500 / coaster €800
+- Sharm El Sheikh → Makadi Bay: sedan €300 / Hiace €400 / coaster €650
+- Sharm El Sheikh → Marsa Alam: sedan €250 / Hiace €350 / coaster €550
+- Sharm El Sheikh → Safaga: sedan €280 / Hiace €360 / coaster €685
+- Sharm El Sheikh → Sahl Hasheesh: sedan €275 / Hiace €375 / coaster €650
+- Sharm El Sheikh → Soma Bay: sedan €350 / Hiace €450 / coaster €700
+
+### From Soma Bay
+
+- Soma Bay → Alexandria: sedan €230 / Hiace €340 / coaster €540
+- Soma Bay → Aswan: sedan €160 / Hiace €210 / coaster €230
+- Soma Bay → Cairo: sedan €140 / Hiace €190 / coaster €350
+- Soma Bay → El Gouna: sedan €50 / Hiace €80 / coaster €95
+- Soma Bay → Fayoum: sedan €275 / Hiace €350 / coaster €500
+- Soma Bay → Hurghada: sedan €22 / Hiace €28 / coaster €50
+- Soma Bay → Luxor: sedan €130 / Hiace €175 / coaster €275
+- Soma Bay → Makadi Bay: sedan €30 / Hiace €40 / coaster €70
+- Soma Bay → Marsa Alam: sedan €50 / Hiace €80 / coaster €100
+- Soma Bay → Safaga: sedan €20 / Hiace €25 / coaster €55
+- Soma Bay → Sahl Hasheesh: sedan €20 / Hiace €25 / coaster €55
+- Soma Bay → Sharm El Sheikh: sedan €300 / Hiace €400 / coaster €650
+
+Booking a transfer: send the route, date, time, number of passengers, flight number (airport transfers) and hotel name on WhatsApp, and the price will be confirmed there.
+## Frequently Asked Questions
+
+### How do I book a trip?
+
+Pick a trip on the site and tap the WhatsApp button. Tell us the trip, the date and how many people are coming, and we will confirm your booking on WhatsApp.
+
+### Is hotel pickup included?
+
+Yes. Every trip includes pickup from your hotel in the Hurghada area. Tell us your hotel name when you book on WhatsApp.
+
+### Can I cancel for free?
+
+Yes. You can cancel free of charge up to 24 hours before the trip starts. This is the Farida Tours cancellation policy.
+
+### How do I pay?
+
+You pay on the day of your trip, in cash or by card. Payment details are confirmed when you book.
+
+Note: Placeholder policy — ROMERO to confirm payment options before launch.
+
+### Which languages do you speak?
+
+Our team speaks English, Arabic, German, Russian and more. Tell us your language when you book on WhatsApp and we will do our best to match you with the right guide.
+
+### Can children join the trips?
+
+Yes, children are welcome on most trips. Tell us the ages of your children when you book on WhatsApp and we will advise you on the best trip for your family.
+
+### What should I bring?
+
+Bring sun protection, a hat, swimwear and a towel for sea trips, and comfortable shoes for city and temple trips. We will tell you exactly what to bring for your trip when you book.
+
+### Do you offer airport transfers?
+
+Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price.
+
+## Guides
+
+### Hurghada Airport Transfer Guide
+
+- URL: https://faridatours.com/guides/hurghada-airport-transfer-guide/
+
+Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
+
+#### How an airport transfer works
+
+A private airport transfer is a car booked just for you and your group, waiting for you when you land. You tell us your flight number, arrival time and hotel, and the driver meets you at the airport with a name sign. There is no waiting for other passengers and no shared shuttle stops — the car goes straight to your hotel.
+
+#### Meeting your driver
+
+After you collect your luggage and walk out of the arrivals hall, look for the driver holding a sign with your name. If you cannot see the driver, the booking confirmation has the number to call or message on WhatsApp. Give the driver a moment — the arrivals area can be crowded, especially when several flights land at once.
+
+#### What if my flight is delayed?
+
+Your driver tracks your flight, so a delay does not mean a missed pickup. When you share your flight number at booking, the driver follows the live arrival time and adjusts. You also get 60 minutes of free waiting after landing, which covers passport control, luggage collection and the walk to the meeting point.
+
+#### How much does a transfer cost?
+
+Prices are fixed per vehicle, not per person, and they depend on the route and the vehicle you choose. Transfers from Hurghada Airport start from €15 per vehicle — for example, Hurghada Airport to Hurghada Hotels costs €15 by sedan or coaster and €18 by Hiace. Longer routes cost more: El Gouna starts from €17, Makadi Bay from €18, and Marsa Alam from €55.
+
+#### One-way or round trip?
+
+You can book a one-way transfer or a round trip that includes the journey back to the airport at the end of your stay. Round trips cost double the one-way price minus 10%, so booking both ways together saves you money. Just pick the return date and time when you book, and the same driver or team will collect you from your hotel.
+
+#### Which vehicle should I choose?
+
+Farida Tours offers three vehicle types: sedan, Hiace and coaster. The price list shows a price for each vehicle on every route, so you can compare and pick what fits your group and your luggage. If you are unsure which one you need, send the number of passengers and bags on WhatsApp and the team will suggest the right vehicle.
+
+Frequently asked questions:
+
+**Do I need to pay in advance?**
+
+No. You book on WhatsApp and the price is confirmed there before you travel — the price shown in the calculator is the price per vehicle for your route.
+
+**What happens if my flight lands late at night?**
+
+Transfers run around the clock. As long as your flight number is in the booking, the driver tracks the arrival and waits for you.
+
+**Is the price per person or per vehicle?**
+
+Per vehicle. The price covers the whole car and everyone travelling in it, whether you are one person or a full group.
+
+**Can I book a transfer from my hotel back to the airport?**
+
+Yes. Every route works in both directions, so you can book hotel to airport just as easily as airport to hotel, or book a round trip and save 10% on the return.
+
+### Giftun Island vs Orange Bay
+
+- URL: https://faridatours.com/guides/giftun-vs-orange-bay/
+
+Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
+
+#### The key fact: Orange Bay is on Giftun Island
+
+Giftun Island is a protected island in the Red Sea, a short boat ride from Hurghada. Orange Bay is a sandy beach area on that same island, with sunbeds, umbrellas and a restaurant. So when you book an Orange Bay trip, you are going to Giftun Island — Orange Bay is the beach where your boat stops.
+
+#### What an Orange Bay day looks like
+
+A typical Orange Bay trip lasts 7–8 hours and starts with hotel pickup in Hurghada. The boat sails to Giftun Island with snorkeling stops on the way, where you can swim over coral reefs in clear water. At Orange Bay you get beach time on white sand, with time to swim, relax and enjoy the island before the boat returns.
+
+#### What a Giftun Island day looks like
+
+A Giftun Island trip follows the same pattern: boat ride from Hurghada, snorkeling stops at coral reefs, and hours on the island's sandy beach. The island is a protected national park area, so the water is clear and the reef is full of fish. Some trips stop at a different beach area on the island, while others head straight for Orange Bay.
+
+#### How they differ in practice
+
+The difference is mostly about the beach setup. Orange Bay is the developed beach zone with sunbeds, shade and food available, which suits families and anyone who wants comfort. Other parts of Giftun Island are quieter and more natural, with less infrastructure. The snorkeling is similar either way — the same reefs surround the island.
+
+#### Which one should you choose?
+
+If you want a comfortable beach day with sunbeds and a restaurant nearby, Orange Bay is the easy choice — Farida Tours runs it from €30 per person. If you want a quieter, more natural island stop, ask about a Giftun Island trip instead. Either way you get the same clear water, the same coral reefs and the same island.
+
+Frequently asked questions:
+
+**Is Orange Bay a separate island from Giftun?**
+
+No. Orange Bay is a beach on Giftun Island. A trip to Orange Bay is a trip to Giftun Island, with the boat stopping at the Orange Bay beach area.
+
+**How long does an Orange Bay trip take?**
+
+About 7–8 hours, including hotel pickup, the boat ride, snorkeling stops and beach time on the island.
+
+**Is snorkeling included?**
+
+Snorkeling stops are part of the day on the water, but the full list of what is included is confirmed on WhatsApp for each trip, so always check before you book.
+
+**How much does an Orange Bay trip cost?**
+
+From €30 per person with Farida Tours. The exact price is confirmed on WhatsApp when you book.
+
+### Best Time to Visit Hurghada
+
+- URL: https://faridatours.com/guides/best-time-to-visit-hurghada/
+
+Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
+
+#### Hurghada at a glance
+
+Hurghada sits on Egypt's Red Sea coast and is sunny almost every day of the year. Rain is rare, and the sea stays warm enough to swim in all year round. The main differences between the seasons are the air temperature, the wind, and how busy the resorts are.
+
+#### Spring (March to May): the sweet spot
+
+Spring is one of the best times to visit Hurghada. Daytime temperatures are warm but not extreme, usually in the mid to high 20s Celsius, and the sea is already warm from the winter sun. It is a good season for both beach days and day trips to Luxor and Cairo, before the summer heat arrives.
+
+#### Summer (June to September): hot and busy
+
+Summer is the hottest season, with daytime temperatures often above 35 degrees Celsius. The sea is at its warmest, which is perfect for swimming and snorkeling, but sightseeing in Luxor or Cairo can feel very hot. This is also the busiest time for family holidays, so beaches and boats are fuller.
+
+#### Autumn (October to November): warm sea, fewer crowds
+
+Autumn is another excellent time to visit. The sea is still warm after the summer, the air cools to comfortable temperatures, and the crowds thin out as the school holidays end. It is a great season for island trips like Orange Bay and for desert safaris in the cooler evenings.
+
+#### Winter (December to February): mild days, cool evenings
+
+Winter in Hurghada is mild, with daytime temperatures usually in the low to mid 20s Celsius. The sea stays swimmable, though it is at its coolest, and evenings can feel chilly, especially on the water or in the desert — bring a light jacket. It is the quietest season, so you get the beaches almost to yourself.
+
+#### So when should you come?
+
+For the best balance of warm weather, warm sea and manageable crowds, come in spring or autumn. Summer suits travellers who love heat and want the warmest water. Winter suits anyone who prefers mild days, quiet resorts and lower prices. There is no bad month in Hurghada — only different kinds of good.
+
+Frequently asked questions:
+
+**Can you swim in the Red Sea all year in Hurghada?**
+
+Yes. The sea stays warm enough to swim in every month, though it is warmest in late summer and coolest in late winter.
+
+**When is Hurghada least crowded?**
+
+Winter, from December to February, is the quietest season. Spring and autumn are moderately busy, while summer is the busiest.
+
+**Is summer too hot for day trips to Luxor and Cairo?**
+
+Summer days can be very hot, often above 35 degrees Celsius. Many travellers still go, but spring and autumn are more comfortable for long sightseeing days.
+
+**Do I need a jacket in winter?**
+
+A light jacket is a good idea for winter evenings, especially on boat trips and desert safaris, when the temperature drops after sunset.
+## Booking
+
+All bookings go through WhatsApp. There is no online checkout. Tell us the trip or transfer route, the date, the time and how many people are coming, and we will confirm on WhatsApp.
+
+## Site structure
+
+Languages: English (root, /), Arabic (/ar/), German (/de/), Russian (/ru/), French (/fr/), Italian (/it/), Polish (/pl/), Dutch (/nl/), Spanish (/es/), Czech (/cs/).
+
+Pages in every language:
+- Home: /
+- All trips: /trips/
+- Trip pages: /trips/<slug>/ (38 trips)
+- Guide pages: /guides/<slug>/ (3 guides: hurghada-airport-transfer-guide, giftun-vs-orange-bay, best-time-to-visit-hurghada)
+- Transfers: /transfers/
+- About: /about/
+- FAQ: /faq/
+- Contact: /contact/
+
+Plus /404.html (no language variants).
+
+## Note on prices
+
+Trip prices and descriptions were drafted from a reference site (Golden Horizon Egypt) and are marked for ROMERO to confirm before launch. Transfer prices are published in full in the Transfers section above (177 routes from transfers.json, verified 2026-12-08); the booking itself is still confirmed on WhatsApp.
