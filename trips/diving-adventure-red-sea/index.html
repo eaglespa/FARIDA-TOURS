@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,10 +30,10 @@
 <meta name="twitter:image" content="https://faridatours.com/assets/photos/trip-diving-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{var t=localStorage.getItem('farida-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,7 +70,7 @@
       "@type": "PriceSpecification",
       "priceCurrency": "EUR",
       "price": 40,
-      "description": "From price — per person"
+      "description": "From €40 per person"
     },
     "availability": "https://schema.org/InStock",
     "url": "https://faridatours.com/trips/diving-adventure-red-sea/"
@@ -87,29 +87,41 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
+<div class="utility">
+  <div class="container utility-in">
+    <span class="u-items">
+      <span>☀️ <span>Weather in Hurghada</span> <b id="wxStripTemp"></b> · <span id="wxStripHiLo"></span></span>
+      <span>€1 = <b>E£ 58.68</b></span>
+      <span>$1 = <b>E£ 54.00</b></span>
+      <span>£1 = <b>E£ 70.22</b></span>
+    </span>
+    <span class="u-right">
+      <label class="currency-wrap"><span>Prices in</span>
+        <select id="currencySelect" class="currency-select" aria-label="Prices in">
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="USD">$ USD</option>
+          <option value="EGP">E£ EGP</option>
+        </select>
+      </label>
+      <span class="currency-note">Snapshot · 8 Dec 2026</span>
+    </span>
+  </div>
+</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
+  <div class="container header-in">
+    <a class="brand" href="/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
-      <ul><li><a href="/">Home</a></li><li><a href="/trips/" aria-current="page">Trips</a></li><li><a href="/transfers/">Transfers</a></li><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul>
+      <ul><li><a href="/trips/" aria-current="page">Trips</a></li><li><a href="/transfers/">Transfers</a></li><li><a href="/#today">Today</a></li><li><a href="/about/">About</a></li><li><a href="/guides/">Guides</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false"
+      <select class="lang-select" id="langSelect" aria-label="Choose your language"><option value="/trips/diving-adventure-red-sea/" selected>English</option><option value="/ar/trips/diving-adventure-red-sea/">العربية</option><option value="/de/trips/diving-adventure-red-sea/">Deutsch</option><option value="/ru/trips/diving-adventure-red-sea/">Русский</option><option value="/fr/trips/diving-adventure-red-sea/">Français</option><option value="/it/trips/diving-adventure-red-sea/">Italiano</option><option value="/pl/trips/diving-adventure-red-sea/">Polski</option><option value="/nl/trips/diving-adventure-red-sea/">Nederlands</option><option value="/es/trips/diving-adventure-red-sea/">Español</option><option value="/cs/trips/diving-adventure-red-sea/">Čeština</option></select>
+      <button class="theme-toggle theme-key" type="button" aria-pressed="true"
         data-dark-label="Dark" data-light-label="Light"
-        aria-label="Toggle theme"><span class="theme-icon">🌙</span> <span class="theme-label">Dark</span></button>
+        aria-label="Toggle theme"><span class="theme-label">Light</span><span class="track"><span class="theme-icon knob">🌙</span></span></button>
+      <button class="btn gold header-ask" type="button" data-open-concierge>Ask Farida</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
-  </div>
-  <div class="container header-sub"><div class="lang-switch"><span>Choose your language:</span> <a href="/trips/diving-adventure-red-sea/" hreflang="en" aria-current="true">English</a> <a href="/ar/trips/diving-adventure-red-sea/" hreflang="ar">العربية</a> <a href="/de/trips/diving-adventure-red-sea/" hreflang="de">Deutsch</a> <a href="/ru/trips/diving-adventure-red-sea/" hreflang="ru">Русский</a> <a href="/fr/trips/diving-adventure-red-sea/" hreflang="fr">Français</a> <a href="/it/trips/diving-adventure-red-sea/" hreflang="it">Italiano</a> <a href="/pl/trips/diving-adventure-red-sea/" hreflang="pl">Polski</a> <a href="/nl/trips/diving-adventure-red-sea/" hreflang="nl">Nederlands</a> <a href="/es/trips/diving-adventure-red-sea/" hreflang="es">Español</a> <a href="/cs/trips/diving-adventure-red-sea/" hreflang="cs">Čeština</a></div>
-    <label class="currency-wrap"><span>Prices in</span>
-      <select id="currencySelect" aria-label="Prices in">
-        <option value="EUR">€ EUR</option>
-        <option value="GBP">£ GBP</option>
-        <option value="USD">$ USD</option>
-        <option value="EGP">E£ EGP</option>
-      </select>
-      <span class="currency-note">Snapshot · 8 Dec 2026</span>
-    </label>
   </div>
 </header>
 <main id="main">
@@ -120,9 +132,8 @@
     <div class="trip-detail">
       <div>
         <h1>Diving Adventure – Discover the Red Sea</h1>
-        <div class="trip-gallery"><div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-diving-1.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy"><img src="/assets/photos/trip-diving-2.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div></div>
+        <div class="trip-gallery"><div class="card-slideshow" data-slide="0"><span class="card-cat">Sea Adventures</span><img src="/assets/photos/trip-diving-1.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy" class="active"><img src="/assets/photos/trip-diving-2.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Diving Adventure – Discover the Red Sea" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span></div></div>
         <p style="margin-top:18px">Head out to the Red Sea reefs for a guided diving day, with time underwater among coral and reef fish. The boat day gives you space to relax between dives and enjoy the sea. Hotel pickup is included.</p>
-        <p><span class="badge-free">✓ Free cancellation</span></p>
         <h2>Highlights</h2>
         <ul class="trip-highlights"><li>Guided diving on Red Sea reefs</li><li>Coral reefs and reef fish</li><li>Full boat day</li></ul>
         <h3>What&#x27;s included</h3><p>Full inclusions confirmed on WhatsApp</p><h3>Not included</h3><p>Full inclusions confirmed on WhatsApp</p>
@@ -138,14 +149,14 @@
         </div>
         <div class="trip-child"><b>Child price:</b> Ask Farida — tell us the ages and we quote it before you confirm. Child rates to confirm.</div>
         <div class="trip-badges"><span>Reserve free, pay on the day*</span><span>Bad weather? Free move to another day*</span><span>Licensed guides · Life jackets · Insurance*</span></div>
-        <p class="muted">To confirm with Farida</p>
+        <p class="footnote">* To confirm with Farida</p>
         <div class="trip-meta" style="margin-top:14px"><span>Duration: 6–8 hours</span>
         <span>Hotel pickup included</span></div>
       </div>
       <aside class="price-box">
         <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
         <p><span class="badge-free">✓ Free cancellation</span></p>
-        <a class="btn whatsapp" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Diving%20Adventure%20%E2%80%93%20Discover%20the%20Red%20Sea%0APrice%20from%3A%20%E2%82%AC40">Book on WhatsApp</a>
+        <a class="btn whatsapp wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Diving%20Adventure%20%E2%80%93%20Discover%20the%20Red%20Sea%0APrice%20from%3A%20EUR%2040%20per%20person" data-wa-trip="Diving Adventure – Discover the Red Sea" data-wa-eur="40" data-wa-unit="per person">Book on WhatsApp</a>
         <a href="/trips/">← Back to all trips</a>
       </aside>
     </div>
@@ -153,30 +164,25 @@
 </section>
 <div class="sticky-price" id="stickyPrice" aria-hidden="true">
   <div><span class="sp-amount price-amount" data-eur="40">€40</span><span class="sp-sub">From · per person · <span class="egp" data-eur="40"></span></span></div>
-  <a class="btn gold" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Diving%20Adventure%20%E2%80%93%20Discover%20the%20Red%20Sea%0APrice%20from%3A%20%E2%82%AC40">Book on WhatsApp</a>
+  <a class="btn gold wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Diving%20Adventure%20%E2%80%93%20Discover%20the%20Red%20Sea%0APrice%20from%3A%20EUR%2040%20per%20person" data-wa-trip="Diving Adventure – Discover the Red Sea" data-wa-eur="40" data-wa-unit="per person">Book on WhatsApp</a>
 </div>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div>
-      <a class="brand" href="/">Farida <b>Tours</b></a>
-      <p>Farida Tours is your local team in Hurghada. Sea trips, Cairo, Luxor, desert safaris and airport transfers — all booked simply on WhatsApp, with hotel pickup included.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
+        <p>Farida Tours is your local team in Hurghada. Sea trips, Cairo, Luxor, desert safaris and airport transfers — all booked simply on WhatsApp, with hotel pickup included.</p>
+      </div>
+      <div>
+        <h3>Find Farida Tours</h3>
+        <p>Find us in Hurghada — full address coming soon.</p>
+        <p><button class="btn gold" type="button" data-open-concierge>Ask Farida</button>
+        <a class="btn" href="/contact/">Contact</a></p>
+      </div>
     </div>
-    <div>
-      <h3>Contact</h3>
-      <p><a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21">WhatsApp</a></p>
-      <p>Hurghada, Egypt</p>
-    </div>
-    <div>
-      <h3>Trips</h3>
-      <p><a href="/trips/">Our trips</a><br>
-      <a href="/transfers/">Transfers</a><br>
-      <a href="/faq/">FAQ</a></p>
-      <h3>Hurghada guides</h3>
-      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br><a href="/guides/cairo-in-one-day-from-hurghada/">Cairo in one day from Hurghada</a><br><a href="/guides/luxor-in-one-day-from-hurghada/">Luxor in one day from Hurghada</a><br><a href="/guides/best-months-to-visit-hurghada/">Best months to visit Hurghada</a><br></p>
-    </div>
+    <div class="fine"><span>© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></span><span>Draft prices — WhatsApp number to be added</span></div>
   </div>
-  <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 <button class="wa-fab" id="waFab" type="button" aria-label="Book on WhatsApp" data-trip="Diving Adventure – Discover the Red Sea"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>

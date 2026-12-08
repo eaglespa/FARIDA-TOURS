@@ -1,28 +1,33 @@
-/* Farida Tours — main.js. Theme, hero + card slideshows, reveals, counters,
-   mobile menu, FAQ accordion, language auto-detect, transfers widget,
-   back-to-top, hero video loader, rotating trip names, trips filter. */
+/* Farida Tours — main.js. Dark-first theme, hero + card slideshows,
+   hardened video players, reveals, counters, mobile menu, FAQ accordion,
+   language auto-detect + select, transfers widget, back-to-top,
+   currency switcher with currency-aware WhatsApp messages,
+   trips filter / search / sort / hash, mini transfer bar. */
 (function () {
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
 
-  /* ---------- theme: sun/moon key, saved in localStorage ---------- */
+  /* ---------- theme: dark by default; toggle shows the OTHER theme ---------- */
   var THEME_KEY = 'farida-theme';
   var rootEl = document.documentElement;
   function applyTheme(t) {
     rootEl.setAttribute('data-theme', t);
     $$('.theme-toggle').forEach(function (b) {
       b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+      // In dark mode the key offers Light (moon); in light mode Dark (sun).
       var icon = b.querySelector('.theme-icon');
-      if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+      if (icon) icon.textContent = t === 'dark' ? '🌙' : '☀️';
       var label = b.querySelector('.theme-label');
-      if (label) label.textContent = t === 'dark' ? b.dataset.darkLabel : b.dataset.lightLabel;
+      if (label) label.textContent = t === 'dark' ? b.dataset.lightLabel : b.dataset.darkLabel;
     });
   }
   var savedTheme = null;
   try { savedTheme = window.localStorage.getItem(THEME_KEY); } catch (e) {}
+  // The page ships dark; only a saved 'light' choice overrides it.
   if (savedTheme === 'dark' || savedTheme === 'light') { applyTheme(savedTheme); }
-  else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { applyTheme('dark'); }
   $$('.theme-toggle').forEach(function (b) {
     b.addEventListener('click', function () {
       var next = rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
@@ -31,9 +36,7 @@
     });
   });
 
-  /* ---------- language auto-detect (root index only) ---------- */
-  // Redirects only when: on the English root (/), no stored preference,
-  // browser language matches a non-EN site language, and no ?nolang.
+  /* ---------- language auto-detect (root index only) + language select ---------- */
   if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
     var params = new URLSearchParams(window.location.search);
     var storedLang = null;
@@ -44,101 +47,216 @@
       if (langs.indexOf(nav) !== -1) { window.location.replace('/' + nav + '/'); }
     }
   }
-  // Remember an explicit language choice (clicking a switcher link).
-  $$('.lang-switch a').forEach(function (a) {
-    a.addEventListener('click', function () {
-      try { window.localStorage.setItem('farida-lang', a.getAttribute('hreflang') || 'en'); } catch (e) {}
+  var langSelect = $('#langSelect');
+  if (langSelect) {
+    langSelect.addEventListener('change', function () {
+      var url = langSelect.value;
+      var code = (url.split('/')[1] || 'en');
+      try { window.localStorage.setItem('farida-lang', code); } catch (e) {}
+      window.location.href = url;
     });
-  });
+  }
 
-  /* ---------- hero video: desktop + motion OK only ---------- */
-  var heroVideo = $('#heroVideo');
-  if (heroVideo) {
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (window.innerWidth >= 768 && !reduced) {
-      var src = heroVideo.getAttribute('data-src');
-      if (src) {
-        var source = document.createElement('source');
-        source.src = src; source.type = 'video/mp4';
-        heroVideo.appendChild(source);
-        heroVideo.load();
-        var p = heroVideo.play();
-        if (p && p.catch) p.catch(function () { /* autoplay blocked: poster still shows */ });
+  /* ---------- hardened video player ---------- */
+  // The mp4 file is proven valid; the old loader called play() once and
+  // swallowed the rejection. This one retries until the video is really
+  // playing (not paused and currentTime advancing), and only hides the
+  // element on a real media error.
+  function setupVideo(video, opts) {
+    var loaded = false, retryTimer = null;
+    var shouldPlay = opts.shouldPlay || function () { return true; };
+    var enabled = opts.enabled !== false;
+    function isPlaying() {
+      return !video.paused && video.currentTime > 0 && !video.ended;
+    }
+    function load() {
+      if (loaded) return;
+      var src = video.getAttribute('data-src');
+      if (!src) return;
+      var s = document.createElement('source');
+      s.src = src; s.type = 'video/mp4';
+      video.appendChild(s);
+      video.load();
+      loaded = true;
+    }
+    function stopRetry() {
+      if (retryTimer) { window.clearInterval(retryTimer); retryTimer = null; }
+    }
+    function scheduleRetry() {
+      if (retryTimer || !enabled) return;
+      retryTimer = window.setInterval(function () {
+        if (isPlaying()) { stopRetry(); return; }
+        tryPlay();
+      }, 2000);
+    }
+    function tryPlay() {
+      if (!enabled || reducedMotion || saveData) return;
+      if (isPlaying()) { stopRetry(); return; }
+      if (!shouldPlay()) return;
+      load();
+      if (!loaded) return;
+      video.muted = true;
+      video.setAttribute('autoplay', '');
+      var p;
+      try { p = video.play(); } catch (e) { p = null; }
+      if (p && p.catch) {
+        p.catch(function () { scheduleRetry(); });
+        // play() may resolve without the video actually starting; the
+        // interval above keeps checking isPlaying() until it does.
+        scheduleRetry();
+      } else if (!isPlaying()) {
+        scheduleRetry();
       }
     }
-    // Pause the video while the visitor hovers the hero (like the slideshow).
-    var hero = $('.hero');
-    if (hero) {
-      hero.addEventListener('mouseenter', function () { try { heroVideo.pause(); } catch (e) {} });
-      hero.addEventListener('mouseleave', function () {
-        if (heroVideo.querySelector('source')) { var pr = heroVideo.play(); if (pr && pr.catch) pr.catch(function () {}); }
-      });
+    function pause() { try { video.pause(); } catch (e) {} }
+    function onError() {
+      // A real media error (bad file / network) — hide it. A rejected
+      // play() promise is NOT an error and never hides the video.
+      if (video.error) { video.style.display = 'none'; stopRetry(); }
     }
+    video.addEventListener('error', onError);
+    // User gestures unlock autoplay on most browsers — retry then.
+    ['scroll', 'click', 'touchstart'].forEach(function (ev) {
+      window.addEventListener(ev, function () { if (!isPlaying()) tryPlay(); }, { passive: true });
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) tryPlay();
+    });
+    return { tryPlay: tryPlay, pause: pause, isPlaying: isPlaying };
+  }
+  function heroOnScreen() {
+    var hero = $('.hero');
+    if (!hero) return false;
+    var r = hero.getBoundingClientRect();
+    return r.bottom > 0 && r.top < window.innerHeight;
+  }
+
+  /* ---------- hero slideshow: video slide 0 + 7 photos ---------- */
+  var heroEl = $('.hero');
+  var heroSlides = $$('.hero-slide');
+  var heroVideo = $('#heroVideo');
+  var heroVideoCtl = null;
+  var heroIdx = 0;
+  if (heroVideo) {
+    // Desktop only (phones get the reef poster on slide 0, no download).
+    heroVideoCtl = setupVideo(heroVideo, {
+      enabled: window.innerWidth >= 768,
+      shouldPlay: function () { return heroIdx === 0 && !document.hidden; }
+    });
+  }
+  var nextStop = $('#heroNextStop');
+  if (heroEl && heroSlides.length > 1) {
+    var dots = $$('.hero-dots button');
+    var names = [];
+    try { names = JSON.parse(heroEl.getAttribute('data-slide-names') || '[]'); } catch (e) { names = []; }
+    var heroTimer = null, heroPaused = false;
+    function heroShow(n) {
+      heroIdx = (n + heroSlides.length) % heroSlides.length;
+      heroSlides.forEach(function (s, i) { s.classList.toggle('active', i === heroIdx); });
+      dots.forEach(function (d, i) {
+        d.classList.toggle('active', i === heroIdx);
+        if (i === heroIdx) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
+      });
+      // Rotator caption: the NEXT stop (the slide coming after this one).
+      if (nextStop && names.length) {
+        nextStop.textContent = names[(heroIdx + 1) % names.length];
+      }
+      // The video plays only while its slide is showing.
+      if (heroVideoCtl) {
+        if (heroIdx === 0) heroVideoCtl.tryPlay();
+        else heroVideoCtl.pause();
+      }
+    }
+    function heroStart() {
+      heroStop();
+      heroTimer = window.setInterval(function () { if (!heroPaused) heroShow(heroIdx + 1); }, 6000);
+    }
+    function heroStop() { if (heroTimer) { window.clearInterval(heroTimer); heroTimer = null; } }
+    $$('.hero-arrow').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        heroShow(heroIdx + (btn.classList.contains('hero-next-btn') ? 1 : -1));
+        heroStart();
+      });
+    });
+    dots.forEach(function (d, i) {
+      d.addEventListener('click', function () { heroShow(i); heroStart(); });
+    });
+    heroEl.addEventListener('mouseenter', function () {
+      heroPaused = true;
+      if (heroVideoCtl) heroVideoCtl.pause();
+    });
+    heroEl.addEventListener('mouseleave', function () {
+      heroPaused = false;
+      if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { if (heroVideoCtl) heroVideoCtl.pause(); }
+      else if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
+    });
+    heroShow(0);
+    heroStart();
   }
 
   /* ---------- site video background: whole site below the hero ---------- */
   var siteVideo = $('#siteVideo');
   if (siteVideo) {
-    var siteReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var saveData = navigator.connection && navigator.connection.saveData;
-    function heroOnScreen() {
-      var hero = $('.hero');
-      if (!hero) return false;
-      var r = hero.getBoundingClientRect();
-      return r.bottom > 0 && r.top < window.innerHeight;
-    }
-    function sitePlayPause() {
-      if (document.hidden || heroOnScreen()) { try { siteVideo.pause(); } catch (e) {} return; }
-      var p = siteVideo.play();
-      if (p && p.catch) p.catch(function () {});
-    }
-    siteVideo.addEventListener('error', function () { siteVideo.style.display = 'none'; });
-    if (!siteReduced && !saveData) {
-      var ssrc = siteVideo.getAttribute('data-src');
-      if (ssrc) {
-        var sEl = document.createElement('source');
-        sEl.src = ssrc; sEl.type = 'video/mp4';
-        siteVideo.appendChild(sEl);
-        siteVideo.load();
-        if ('IntersectionObserver' in window) {
-          var heroEl2 = $('.hero');
-          if (heroEl2) {
-            var io = new IntersectionObserver(function (entries) {
-              entries.forEach(function (en) {
-                if (en.isIntersecting) { try { siteVideo.pause(); } catch (e) {} }
-                else if (!document.hidden) sitePlayPause();
-              });
-            }, { threshold: 0.12 });
-            io.observe(heroEl2);
-          }
-        }
-        document.addEventListener('visibilitychange', sitePlayPause);
-        sitePlayPause();
+    var siteCtl = setupVideo(siteVideo, {
+      enabled: true,
+      shouldPlay: function () { return !document.hidden && !heroOnScreen(); }
+    });
+    if ('IntersectionObserver' in window) {
+      var heroEl2 = $('.hero');
+      if (heroEl2) {
+        var io2 = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) siteCtl.pause();
+            else siteCtl.tryPlay();
+          });
+        }, { threshold: 0.12 });
+        io2.observe(heroEl2);
       }
-    } else {
-      siteVideo.style.display = 'none';
     }
+    siteCtl.tryPlay();
   }
 
   /* ---------- currency switcher: dated snapshot rates, never live ---------- */
-  // Rates are a Finnhub snapshot from 8 Dec 2026 (same as the preview).
-  // The switcher labels them as a snapshot in every language; the live
-  // FX widget in widgets.js stays separate and shows its own update date.
   var FX = { EUR_EGP: 58.68, USD_EGP: 54.00, GBP_EGP: 70.22 };
   var CUR_SYM = { EUR: '€', GBP: '£', USD: '$', EGP: 'E£ ' };
   function fmtNum(n) { return Math.round(n).toLocaleString('en-US'); }
+  function convert(eur) {
+    var cur = window.__faridaCurrency || 'EUR';
+    if (cur === 'EUR') return eur;
+    if (cur === 'GBP') return eur * FX.EUR_EGP / FX.GBP_EGP;
+    if (cur === 'USD') return eur * FX.EUR_EGP / FX.USD_EGP;
+    return eur * FX.EUR_EGP;
+  }
   function money(eur) {
     var cur = window.__faridaCurrency || 'EUR';
-    if (cur === 'EUR') return '€' + eur;
-    if (cur === 'GBP') return '£' + fmtNum(eur * FX.EUR_EGP / FX.GBP_EGP);
-    if (cur === 'USD') return '$' + fmtNum(eur * FX.EUR_EGP / FX.USD_EGP);
-    return 'E£ ' + fmtNum(eur * FX.EUR_EGP);
+    return CUR_SYM[cur] + fmtNum(convert(eur));
   }
   function moneyAlt(eur) {
     var cur = window.__faridaCurrency || 'EUR';
     if (cur === 'EUR') return '≈ E£' + fmtNum(eur * FX.EUR_EGP);
     if (cur === 'EGP') return '≈ €' + eur;
     return '≈ €' + eur + ' · E£' + fmtNum(eur * FX.EUR_EGP);
+  }
+  // Rebuild every "Book on WhatsApp" link in the currently selected
+  // currency, so the message price always matches the card price.
+  function refreshWaLinks() {
+    $$('.wa-book').forEach(function (a) {
+      var trip = a.getAttribute('data-wa-trip');
+      var eur = parseFloat(a.getAttribute('data-wa-eur'));
+      var unit = a.getAttribute('data-wa-unit') || '';
+      if (!trip || isNaN(eur)) return;
+      var wa = '201000000000';
+      var m = (a.getAttribute('href') || '').match(/wa\.me\/(\d+)/);
+      if (m) wa = m[1];
+      var cur = window.__faridaCurrency || 'EUR';
+      var msg = 'Hello Farida Tours!\nI would like to book:\nTrip: ' + trip +
+        '\nPrice from: ' + cur + ' ' + fmtNum(convert(eur)) + ' ' + unit;
+      a.setAttribute('href', 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg));
+    });
   }
   function applyCurrency(cur) {
     window.__faridaCurrency = cur;
@@ -153,6 +271,7 @@
       el.textContent = money(v) + (el.getAttribute('data-est') ? ' *' : '');
     });
     $$('.tbl-cur').forEach(function (el) { el.textContent = CUR_SYM[cur].trim(); });
+    refreshWaLinks();
   }
   var currencySelect = $('#currencySelect');
   if (currencySelect) {
@@ -165,69 +284,63 @@
       var cur = currencySelect.value;
       try { window.localStorage.setItem('farida-currency', cur); } catch (e) {}
       applyCurrency(cur);
-      // Re-render the transfer calculator result in the new currency.
       var calcForm = $('#transferCalc');
       if (calcForm) calcForm.dispatchEvent(new Event('change'));
     });
   } else {
     applyCurrency('EUR');
   }
+  // Last line of defence: rebuild the link at click time too.
+  $$('.wa-book').forEach(function (a) {
+    a.addEventListener('click', function () { refreshWaLinks(); });
+  });
 
-  /* ---------- hero slideshow: 6s/slide, dots + arrows, pause on hover ---------- */
-  var heroEl = $('.hero');
-  var slides = $$('.hero-slide');
-  var rotator = $('#heroRotatorName');
-  if (heroEl && slides.length > 1) {
-    var idx = 0, timer = null, paused = false;
-    var dots = $$('.hero-dots button');
-    var names = [];
-    try { names = JSON.parse(heroEl.getAttribute('data-trip-names') || '[]'); } catch (e) { names = []; }
-    function show(n) {
-      idx = (n + slides.length) % slides.length;
-      slides.forEach(function (s, i) { s.classList.toggle('active', i === idx); });
-      dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); });
-      if (rotator && names.length) rotator.textContent = names[idx % names.length];
-    }
-    function start() { stop(); timer = window.setInterval(function () { if (!paused) show(idx + 1); }, 6000); }
-    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
-    $$('.hero-nav').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        show(idx + (btn.classList.contains('hero-next') ? 1 : -1)); start();
-      });
-    });
-    dots.forEach(function (d, i) { d.addEventListener('click', function () { show(i); start(); }); });
-    heroEl.addEventListener('mouseenter', function () { paused = true; });
-    heroEl.addEventListener('mouseleave', function () { paused = false; });
-    document.addEventListener('visibilitychange', function () { paused = document.hidden; });
-    show(0); start();
-  } else if (rotator && slides.length === 1) {
-    try { var n1 = JSON.parse(heroEl.getAttribute('data-trip-names') || '[]'); if (n1.length) rotator.textContent = n1[0]; } catch (e) {}
-  }
-
-  /* ---------- trip card slideshows: auto-play, arrows, dots, pause on hover ---------- */
+  /* ---------- trip card slideshows (rewritten) ---------- */
+  // Every dot carries its exact slide in data-slide; clicks are delegated
+  // on the slideshow box, so a dot can never set the wrong slide and the
+  // dots always track the photo shown. Auto-advance updates the dots too.
   $$('.card-slideshow').forEach(function (box) {
     var imgs = $$('img', box);
     if (imgs.length <= 1) return;
-    var i = 0, t = null, isPaused = false;
-    var dotWrap = $('.cs-dots', box);
-    var dots = dotWrap ? $$('button', dotWrap) : [];
+    var dots = $$('.cs-dots button', box);
+    var i = 0, t = null, isPaused = false, visible = true;
     function show(n) {
       i = (n + imgs.length) % imgs.length;
+      box.setAttribute('data-slide', String(i));
       imgs.forEach(function (im, k) { im.classList.toggle('active', k === i); });
-      dots.forEach(function (d, k) { d.classList.toggle('active', k === i); });
-    }
-    function start() { stop(); t = window.setInterval(function () { if (!isPaused) show(i + 1); }, 5000); }
-    function stop() { if (t) { window.clearInterval(t); t = null; } }
-    $$('.cs-btn', box).forEach(function (btn) {
-      btn.addEventListener('click', function (ev) {
-        ev.preventDefault();
-        show(i + (btn.classList.contains('cs-next') ? 1 : -1)); start();
+      dots.forEach(function (d, k) {
+        d.classList.toggle('active', k === i);
+        if (k === i) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
       });
+    }
+    function start() { stop(); t = window.setInterval(function () { if (!isPaused && visible) show(i + 1); }, 5000); }
+    function stop() { if (t) { window.clearInterval(t); t = null; } }
+    box.addEventListener('click', function (ev) {
+      var dot = ev.target.closest ? ev.target.closest('[data-slide]') : null;
+      if (dot && dot.closest('.cs-dots')) {
+        show(parseInt(dot.getAttribute('data-slide'), 10));
+        start();
+        return;
+      }
+      var btn = ev.target.closest ? ev.target.closest('.cs-btn') : null;
+      if (btn) {
+        show(i + (btn.classList.contains('cs-next') ? 1 : -1));
+        start();
+      }
     });
-    dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); start(); }); });
     box.addEventListener('mouseenter', function () { isPaused = true; });
     box.addEventListener('mouseleave', function () { isPaused = false; });
-    show(0); start();
+    box.addEventListener('focusin', function () { isPaused = true; });
+    box.addEventListener('focusout', function () { isPaused = false; });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { visible = en.isIntersecting; });
+      }, { threshold: 0.05 });
+      io.observe(box);
+    }
+    show(0);
+    start();
   });
 
   /* ---------- scroll reveals ---------- */
@@ -270,8 +383,6 @@
     } else {
       counters.forEach(runCounter);
     }
-    /* Safety net: never leave a counter stuck at 0 — if the observer
-       never fires for any reason, fill the number in anyway. */
     window.setTimeout(function () {
       counters.forEach(function (el) {
         if (el.textContent === '0') runCounter(el);
@@ -302,37 +413,80 @@
     });
   });
 
-  /* ---------- trips index filter (7 categories) ---------- */
+  /* ---------- trips filter / search / sort / hash ---------- */
   var filterBtns = $$('.filters button');
-  var cards = $$('.trip-card[data-category]');
-  if (filterBtns.length && cards.length) {
+  var tripCards = $$('.trip-card[data-category]');
+  var searchEl = $('#tripSearch'), sortEl = $('#tripSort'), countEl = $('#tripCount');
+  function applyTripsView() {
+    if (!tripCards.length) return;
+    var active = $('.filters button.active');
+    var cat = active ? active.getAttribute('data-filter') : 'all';
+    var q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+    var sort = sortEl ? sortEl.value : 'rec';
+    var shown = 0;
+    tripCards.forEach(function (c) {
+      var okCat = cat === 'all' || c.getAttribute('data-category') === cat;
+      var name = c.querySelector('h3') ? c.querySelector('h3').textContent.toLowerCase() : '';
+      var okQ = !q || name.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      c.classList.toggle('hidden', !show);
+      if (show) shown++;
+    });
+    // Sort by data-price (cheapest / most expensive first); 'rec' keeps
+    // the server order. Hidden cards stay at the end, out of the way.
+    var grid = $('.trips-grid');
+    if (grid && sort !== 'rec') {
+      var visible = tripCards.filter(function (c) { return !c.classList.contains('hidden'); });
+      var hidden = tripCards.filter(function (c) { return c.classList.contains('hidden'); });
+      visible.sort(function (a, b) {
+        var pa = parseFloat(a.getAttribute('data-price')) || 0;
+        var pb = parseFloat(b.getAttribute('data-price')) || 0;
+        return sort === 'low' ? pa - pb : pb - pa;
+      });
+      visible.concat(hidden).forEach(function (c) { grid.appendChild(c); });
+    }
+    if (countEl) {
+      var fmt = countEl.getAttribute('data-format') || '{n} trips';
+      countEl.textContent = fmt.replace('{n}', String(shown));
+    }
+    var noRes = $('#tripNoResults');
+    if (noRes) noRes.hidden = shown !== 0;
+  }
+  if (filterBtns.length && tripCards.length) {
     filterBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        filterBtns.forEach(function (b) { b.classList.remove('active'); btn.classList.add('active'); });
-        var cat = btn.getAttribute('data-filter');
-        cards.forEach(function (c) {
-          c.classList.toggle('hidden', cat !== 'all' && c.getAttribute('data-category') !== cat);
-        });
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        applyTripsView();
+        try {
+          history.replaceState(null, '', '#' + btn.getAttribute('data-filter'));
+        } catch (e) {}
       });
     });
+    if (searchEl) searchEl.addEventListener('input', applyTripsView);
+    if (sortEl) sortEl.addEventListener('change', applyTripsView);
+    // A URL hash like /trips/#cairo pre-selects that category
+    // (destination tiles and guide "See trips" buttons link here).
+    var hash = (window.location.hash || '').replace('#', '');
+    var catIds = filterBtns.map(function (b) { return b.getAttribute('data-filter'); });
+    if (hash && catIds.indexOf(hash) !== -1) {
+      filterBtns.forEach(function (b) {
+        b.classList.toggle('active', b.getAttribute('data-filter') === hash);
+      });
+    }
+    applyTripsView();
   }
 
   /* ---------- transfer price calculator (#transferCalc) ---------- */
-  // Prices come from the embedded #transferRoutes JSON (root transfers.json,
-  // one-way EUR per vehicle). Round trip = double minus 10%.
-  // A listed price is valid in both directions; exact direction first.
   var calc = $('#transferCalc');
   if (calc) {
     var routesEl = document.getElementById('transferRoutes');
     var routes = [];
     try { routes = JSON.parse(routesEl ? routesEl.textContent : '[]'); } catch (e) { routes = []; }
     var fromEl = $('#tc-from'), toEl = $('#tc-to');
-    // Sensible defaults: airport -> hotels.
     if (fromEl) fromEl.value = 'Hurghada Airport';
     if (toEl) toEl.value = 'Hurghada Hotels';
     function oneWayPrice(dep, dest, vehicle) {
-      // Returns { price, estimated } or null. Estimated = filled gap price
-      // (mirror / same-city zone / analogy), confirmed on WhatsApp.
       var r;
       for (var i = 0; i < routes.length; i++) {
         r = routes[i];
@@ -384,6 +538,16 @@
     calc.addEventListener('change', updatePrice);
     calc.addEventListener('input', updatePrice);
     updatePrice();
+    // Swap From / To.
+    var tcSwap = $('#tcSwap');
+    if (tcSwap && fromEl && toEl) {
+      tcSwap.addEventListener('click', function () {
+        var v = fromEl.value;
+        fromEl.value = toEl.value;
+        toEl.value = v;
+        updatePrice();
+      });
+    }
     calc.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var wa = calc.getAttribute('data-whatsapp') || '';
@@ -412,12 +576,71 @@
     });
   }
 
+  /* ---------- mini transfer bar under the hero ---------- */
+  var qt = $('#quickTransfer');
+  if (qt) {
+    var qtFrom = $('#qt-from'), qtTo = $('#qt-to'), qtDate = $('#qt-date'),
+        qtPass = $('#qt-passengers'), qtPrice = $('#qtPrice');
+    function qtRoutes() {
+      var el = document.getElementById('transferRoutes');
+      try { return el ? JSON.parse(el.textContent) : []; } catch (e) { return []; }
+    }
+    function qtUpdate() {
+      if (!qtFrom || !qtTo || !qtPrice) return;
+      var price = null;
+      var rs = qtRoutes();
+      for (var i = 0; i < rs.length; i++) {
+        var r = rs[i];
+        if ((r.from === qtFrom.value && r.to === qtTo.value) ||
+            (r.from === qtTo.value && r.to === qtFrom.value)) { price = r.sedan; break; }
+      }
+      qtPrice.textContent = price === null ? '—' : money(price);
+    }
+    if (qtFrom) qtFrom.addEventListener('change', qtUpdate);
+    if (qtTo) qtTo.addEventListener('change', qtUpdate);
+    var qtSwap = $('#qtSwap');
+    if (qtSwap && qtFrom && qtTo) {
+      qtSwap.addEventListener('click', function () {
+        var v = qtFrom.value;
+        qtFrom.value = qtTo.value;
+        qtTo.value = v;
+        qtUpdate();
+      });
+    }
+    qt.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var tcFrom = $('#tc-from'), tcTo = $('#tc-to'),
+          tcDate = $('#tc-date'), tcPass = $('#tc-passengers');
+      if (tcFrom && qtFrom) tcFrom.value = qtFrom.value;
+      if (tcTo && qtTo) tcTo.value = qtTo.value;
+      if (tcDate && qtDate && qtDate.value) tcDate.value = qtDate.value;
+      if (tcPass && qtPass) tcPass.value = qtPass.value;
+      if (calc) calc.dispatchEvent(new Event('change'));
+      var target = document.getElementById('transfer-calculator');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+    qtUpdate();
+  }
+
+  /* ---------- popular-route buttons next to the calculator ---------- */
+  $$('.route-price').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var from = btn.getAttribute('data-from'), to = btn.getAttribute('data-to');
+      var tcFrom = $('#tc-from'), tcTo = $('#tc-to');
+      if (tcFrom && from) tcFrom.value = from;
+      if (tcTo && to) tcTo.value = to;
+      if (calc) calc.dispatchEvent(new Event('change'));
+      var form = $('#transferCalc');
+      if (form) form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+
   /* ---------- transfer price table: searchable / filterable ---------- */
   var priceSearch = $('#priceSearch');
   var priceTable = $('#priceTable');
   if (priceSearch && priceTable) {
     var rows = $$('tbody tr', priceTable);
-    var countEl = $('#priceCount');
+    var countEl2 = $('#priceCount');
     function applyFilter() {
       var q = priceSearch.value.trim().toLowerCase();
       var shown = 0;
@@ -426,7 +649,7 @@
         tr.style.display = hit ? '' : 'none';
         if (hit) shown++;
       });
-      if (countEl) countEl.textContent = shown + ' of ' + rows.length + ' routes';
+      if (countEl2) countEl2.textContent = shown + ' of ' + rows.length + ' routes';
     }
     priceSearch.addEventListener('input', applyFilter);
     applyFilter();

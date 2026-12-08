@@ -9971,6 +9971,290 @@
         "es": "Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio.",
         "cs": "Ano. Zajišťujeme soukromé transfery z letiště v Hurghadě do hotelů v Hurghadě, Makadi Bay, Sahl Hasheesh, El Gouně a Safaze, mezi městy a mezi hotely. Pošlete nám přes WhatsApp trasu, datum, čas a číslo letu a potvrdíme vám cenu."
       }
+    },
+    {
+      "id": "reserve-free",
+      "topic": "reserve-free",
+      "keywords": {
+        "en": [
+          "and",
+          "can",
+          "day",
+          "free",
+          "pay",
+          "reserve",
+          "reserve-free",
+          "the"
+        ],
+        "ar": [
+          "reserve-free",
+          "الحجز",
+          "اليوم؟",
+          "مجانًا",
+          "نفس",
+          "والدفع",
+          "يمكنني"
+        ],
+        "de": [
+          "ich",
+          "kann",
+          "kostenlos",
+          "reserve-free",
+          "reservieren",
+          "tag",
+          "und",
+          "zahlen"
+        ],
+        "ru": [
+          "reserve-free",
+          "бесплатно",
+          "день",
+          "забронировать",
+          "заплатить",
+          "можно",
+          "поездки"
+        ],
+        "fr": [
+          "gratuitement",
+          "jour",
+          "même",
+          "payer",
+          "puis",
+          "reserve-free",
+          "réserver"
+        ],
+        "it": [
+          "giorno",
+          "gratis",
+          "pagare",
+          "posso",
+          "prenotare",
+          "reserve-free",
+          "stesso"
+        ],
+        "pl": [
+          "czy",
+          "darmo",
+          "dniu",
+          "mogę",
+          "reserve-free",
+          "wycieczki",
+          "zapłacić",
+          "zarezerwować"
+        ],
+        "nl": [
+          "betalen",
+          "dag",
+          "gratis",
+          "kan",
+          "reserve-free",
+          "reserveren"
+        ],
+        "es": [
+          "día",
+          "gratis",
+          "pagar",
+          "puedo",
+          "reservar",
+          "reserve-free"
+        ],
+        "cs": [
+          "den",
+          "mohu",
+          "reserve-free",
+          "rezervovat",
+          "výletu",
+          "zaplatit",
+          "zdarma"
+        ]
+      },
+      "answer": {
+        "en": "That is the plan: reserve now, pay cash or card at pickup. Farida is confirming this — ask on WhatsApp before you book.",
+        "ar": "هذه هي الخطة: احجز الآن وادفع نقدًا أو بالبطاقة عند الاستلام. فريدة تؤكد ذلك — اسأل على واتساب قبل الحجز.",
+        "de": "Das ist der Plan: jetzt reservieren, bei Abholung bar oder mit Karte zahlen. Farida bestätigt dies — fragen Sie vor der Buchung per WhatsApp.",
+        "ru": "Таков план: бронь сейчас, оплата наличными или картой при посадке. Farida подтверждает это — спросите в WhatsApp перед бронированием.",
+        "fr": "C’est le plan : réservez maintenant, payez en espèces ou par carte à la prise en charge. Farida le confirme — demandez sur WhatsApp avant de réserver.",
+        "it": "È il piano: prenota ora, paga in contanti o con carta al ritiro. Farida lo sta confermando — chiedi su WhatsApp prima di prenotare.",
+        "pl": "Taki jest plan: rezerwacja teraz, płatność gotówką lub kartą przy odbiorze. Farida to potwierdza — zapytaj na WhatsApp przed rezerwacją.",
+        "nl": "Dat is het plan: nu reserveren, contant of met kaart betalen bij ophalen. Farida bevestigt dit — vraag het op WhatsApp vóór boeking.",
+        "es": "Ese es el plan: reserva ahora, paga en efectivo o con tarjeta al recoger. Farida lo está confirmando — pregunta en WhatsApp antes de reservar.",
+        "cs": "Takový je plán: rezervace nyní, platba hotově nebo kartou při vyzvednutí. Farida to potvrzuje — zeptejte se na WhatsApp před rezervací."
+      }
+    },
+    {
+      "id": "child-price",
+      "topic": "child-price",
+      "keywords": {
+        "en": [
+          "child",
+          "child-price",
+          "price",
+          "the",
+          "what"
+        ],
+        "ar": [
+          "child-price",
+          "الطفل؟",
+          "سعر"
+        ],
+        "de": [
+          "child-price",
+          "der",
+          "hoch",
+          "ist",
+          "kinderpreis",
+          "wie"
+        ],
+        "ru": [
+          "child-price",
+          "детская",
+          "какая",
+          "цена"
+        ],
+        "fr": [
+          "child-price",
+          "enfant",
+          "est",
+          "prix",
+          "quel"
+        ],
+        "it": [
+          "bambino",
+          "child-price",
+          "prezzo",
+          "qual"
+        ],
+        "pl": [
+          "cena",
+          "child-price",
+          "dla",
+          "dziecka",
+          "jaka",
+          "jest"
+        ],
+        "nl": [
+          "child-price",
+          "kinderprijs",
+          "wat"
+        ],
+        "es": [
+          "child-price",
+          "cuál",
+          "infantil",
+          "precio"
+        ],
+        "cs": [
+          "cena",
+          "child-price",
+          "dětská",
+          "jaká"
+        ]
+      },
+      "answer": {
+        "en": "Child rates are being confirmed. Tell us your children's ages when you book and we will quote the child price before you confirm.",
+        "ar": "أسعار الأطفال قيد التأكيد. أخبرنا بأعمار أطفالك عند الحجز وسنخبرك بسعر الطفل قبل التأكيد.",
+        "de": "Kinderpreise werden bestätigt. Nennen Sie bei der Buchung das Alter Ihrer Kinder, und wir nennen den Kinderpreis vor der Bestätigung.",
+        "ru": "Детские цены подтверждаются. Укажите возраст детей при бронировании, и мы назовём детскую цену до подтверждения.",
+        "fr": "Les tarifs enfants sont en confirmation. Indiquez l’âge de vos enfants à la réservation et nous donnerons le prix enfant avant confirmation.",
+        "it": "Le tariffe bambini sono in conferma. Indica l’età dei bambini alla prenotazione e ti diremo il prezzo bambino prima della conferma.",
+        "pl": "Ceny dziecięce są potwierdzane. Podaj wiek dzieci przy rezerwacji, a podamy cenę dziecięcą przed potwierdzeniem.",
+        "nl": "Kindertarieven worden bevestigd. Geef de leeftijd van je kinderen bij boeking en wij noemen de kinderprijs vóór bevestiging.",
+        "es": "Las tarifas infantiles se están confirmando. Indica la edad de tus hijos al reservar y te diremos el precio infantil antes de confirmar.",
+        "cs": "Dětské tarify se potvrzují. Uveďte věk dětí při rezervaci a dětskou cenu vám řekneme před potvrzením."
+      }
+    },
+    {
+      "id": "bad-weather",
+      "topic": "bad-weather",
+      "keywords": {
+        "en": [
+          "bad-weather",
+          "rough",
+          "sea",
+          "the",
+          "too",
+          "what"
+        ],
+        "ar": [
+          "bad-weather",
+          "إذا",
+          "البحر",
+          "كان",
+          "ماذا",
+          "هائجًا؟"
+        ],
+        "de": [
+          "bad-weather",
+          "das",
+          "ist",
+          "meer",
+          "rau",
+          "was",
+          "wenn"
+        ],
+        "ru": [
+          "bad-weather",
+          "бурное",
+          "если",
+          "море",
+          "слишком",
+          "что"
+        ],
+        "fr": [
+          "agitée",
+          "bad-weather",
+          "est",
+          "mer",
+          "trop"
+        ],
+        "it": [
+          "bad-weather",
+          "mare",
+          "mosso",
+          "troppo"
+        ],
+        "pl": [
+          "bad-weather",
+          "jest",
+          "jeśli",
+          "morze",
+          "wzburzone",
+          "zbyt"
+        ],
+        "nl": [
+          "als",
+          "bad-weather",
+          "ruw",
+          "wat",
+          "zee"
+        ],
+        "es": [
+          "agitado",
+          "bad-weather",
+          "demasiado",
+          "está",
+          "mar"
+        ],
+        "cs": [
+          "bad-weather",
+          "když",
+          "moře",
+          "příliš",
+          "rozbouřené"
+        ]
+      },
+      "answer": {
+        "en": "The plan is a free move to another day for sea trips when the sea is too rough. Farida is confirming this promise.",
+        "ar": "الخطة هي نقل مجاني ليوم آخر لرحلات البحر عندما يكون البحر هائجًا. فريدة تؤكد هذا الوعد.",
+        "de": "Geplant ist eine kostenlose Verschiebung auf einen anderen Tag für Bootstouren bei rauem Meer. Farida bestätigt dieses Versprechen.",
+        "ru": "Планируется бесплатный перенос морских поездок на другой день при бурном море. Farida подтверждает это обещание.",
+        "fr": "Le plan est un report gratuit à un autre jour pour les sorties en mer quand la mer est trop agitée. Farida confirme cette promesse.",
+        "it": "Il piano è uno spostamento gratuito a un altro giorno per le uscite in mare quando il mare è troppo mosso. Farida conferma questa promessa.",
+        "pl": "Plan to darmowa zmiana dnia dla wycieczek morskich przy wzburzonym morzu. Farida potwierdza tę obietnicę.",
+        "nl": "Het plan is gratis verplaatsen naar een andere dag voor zeetrips bij ruwe zee. Farida bevestigt deze belofte.",
+        "es": "El plan es cambio gratis a otro día para salidas al mar con mar agitado. Farida confirma esta promesa.",
+        "cs": "Plán je zdarma přesunout mořské výlety na jiný den při rozbouřeném moři. Farida tento slib potvrzuje."
+      }
     }
   ],
   "transfers": [

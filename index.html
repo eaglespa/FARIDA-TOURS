@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,238 +30,377 @@
 <meta name="twitter:image" content="https://faridatours.com/assets/photos/hero-marina-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{var t=localStorage.getItem('farida-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TravelAgency",
-  "name": "Farida Tours",
-  "description": "Day trips, tours and private transfers from Hurghada, Egypt — Red Sea islands, Cairo, Luxor, Aswan, Marsa Alam and desert safaris. Hurghada, handled.",
-  "url": "https://faridatours.com/",
-  "areaServed": {
-    "@type": "City",
-    "name": "Hurghada",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Hurghada",
-      "addressCountry": "EG"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Farida Tours",
+    "description": "Day trips, tours and private transfers from Hurghada, Egypt — Red Sea islands, Cairo, Luxor, Aswan, Marsa Alam and desert safaris. Hurghada, handled.",
+    "url": "https://faridatours.com/",
+    "areaServed": {
+      "@type": "City",
+      "name": "Hurghada",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hurghada",
+        "addressCountry": "EG"
+      }
+    },
+    "priceRange": "€€",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "availableLanguage": [
+        "en",
+        "ar",
+        "de",
+        "ru",
+        "fr",
+        "it",
+        "pl",
+        "nl",
+        "es",
+        "cs"
+      ]
     }
   },
-  "priceRange": "€€",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer service",
-    "availableLanguage": [
-      "en",
-      "ar",
-      "de",
-      "ru",
-      "fr",
-      "it",
-      "pl",
-      "nl",
-      "es",
-      "cs"
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I book a trip?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pick a trip on the site and tap the WhatsApp button. Tell us the trip, the date and how many people are coming, and we will confirm your booking on WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is hotel pickup included?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every trip includes pickup from your hotel in the Hurghada area. Tell us your hotel name when you book on WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I cancel for free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can cancel free of charge up to 24 hours before the trip starts. This is the Farida Tours cancellation policy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I pay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You pay on the day of your trip, in cash or by card. Payment details are confirmed when you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which languages do you speak?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our team speaks English, Arabic, German, Russian and more. Tell us your language when you book on WhatsApp and we will do our best to match you with the right guide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can children join the trips?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, children are welcome on most trips. Tell us the ages of your children when you book on WhatsApp and we will advise you on the best trip for your family."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I bring?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bring sun protection, a hat, swimwear and a towel for sea trips, and comfortable shoes for city and temple trips. We will tell you exactly what to bring for your trip when you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer airport transfers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I reserve free and pay on the day?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That is the plan: reserve now, pay cash or card at pickup. Farida is confirming this — ask on WhatsApp before you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the child price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Child rates are being confirmed. Tell us your children's ages when you book and we will quote the child price before you confirm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if the sea is too rough?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The plan is a free move to another day for sea trips when the sea is too rough. Farida is confirming this promise."
+        }
+      }
     ]
   }
-}
+]
   </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
+<div class="utility">
+  <div class="container utility-in">
+    <span class="u-items">
+      <span>☀️ <span>Weather in Hurghada</span> <b id="wxStripTemp"></b> · <span id="wxStripHiLo"></span></span>
+      <span>€1 = <b>E£ 58.68</b></span>
+      <span>$1 = <b>E£ 54.00</b></span>
+      <span>£1 = <b>E£ 70.22</b></span>
+    </span>
+    <span class="u-right">
+      <label class="currency-wrap"><span>Prices in</span>
+        <select id="currencySelect" class="currency-select" aria-label="Prices in">
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="USD">$ USD</option>
+          <option value="EGP">E£ EGP</option>
+        </select>
+      </label>
+      <span class="currency-note">Snapshot · 8 Dec 2026</span>
+    </span>
+  </div>
+</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
+  <div class="container header-in">
+    <a class="brand" href="/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
-      <ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/trips/">Trips</a></li><li><a href="/transfers/">Transfers</a></li><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul>
+      <ul><li><a href="/trips/">Trips</a></li><li><a href="/transfers/">Transfers</a></li><li><a href="/#today">Today</a></li><li><a href="/about/">About</a></li><li><a href="/guides/">Guides</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false"
+      <select class="lang-select" id="langSelect" aria-label="Choose your language"><option value="/" selected>English</option><option value="/ar/">العربية</option><option value="/de/">Deutsch</option><option value="/ru/">Русский</option><option value="/fr/">Français</option><option value="/it/">Italiano</option><option value="/pl/">Polski</option><option value="/nl/">Nederlands</option><option value="/es/">Español</option><option value="/cs/">Čeština</option></select>
+      <button class="theme-toggle theme-key" type="button" aria-pressed="true"
         data-dark-label="Dark" data-light-label="Light"
-        aria-label="Toggle theme"><span class="theme-icon">🌙</span> <span class="theme-label">Dark</span></button>
+        aria-label="Toggle theme"><span class="theme-label">Light</span><span class="track"><span class="theme-icon knob">🌙</span></span></button>
+      <button class="btn gold header-ask" type="button" data-open-concierge>Ask Farida</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
   </div>
-  <div class="container header-sub"><div class="lang-switch"><span>Choose your language:</span> <a href="/" hreflang="en" aria-current="true">English</a> <a href="/ar/" hreflang="ar">العربية</a> <a href="/de/" hreflang="de">Deutsch</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/fr/" hreflang="fr">Français</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/nl/" hreflang="nl">Nederlands</a> <a href="/es/" hreflang="es">Español</a> <a href="/cs/" hreflang="cs">Čeština</a></div>
-    <label class="currency-wrap"><span>Prices in</span>
-      <select id="currencySelect" aria-label="Prices in">
-        <option value="EUR">€ EUR</option>
-        <option value="GBP">£ GBP</option>
-        <option value="USD">$ USD</option>
-        <option value="EGP">E£ EGP</option>
-      </select>
-      <span class="currency-note">Snapshot · 8 Dec 2026</span>
-    </label>
-  </div>
 </header>
 <main id="main">
-<section class="hero" data-trip-names="[&quot;Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner&quot;, &quot;Elite VIP Yacht: Luxury Red Sea Experience&quot;, &quot;Dolphin House Snorkeling Tour&quot;, &quot;Diving Adventure – Discover the Red Sea&quot;, &quot;Eden Island – Snorkeling &amp; Beach Paradise&quot;, &quot;Hula-Hula Island Snorkeling &amp; Beach Day&quot;, &quot;Magawish Island – Snorkeling &amp; Beach Day&quot;, &quot;Mahmya Island – Premium Snorkeling &amp; Beach Day&quot;]">
-  <video id="heroVideo" class="hero-video" muted loop playsinline preload="none"
-    poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4"></video>
-  <div class="hero-slides"><div class="hero-slide"><img src="/assets/photos/hero-marina-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-giftun-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-beach-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-sunset-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-desert-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-luxor-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-pyramids-1.jpg" alt="Hurghada, Egypt"></div><div class="hero-slide"><img src="/assets/photos/hero-reef-1.jpg" alt="Hurghada, Egypt"></div></div>
-  <button class="hero-nav hero-prev" type="button" aria-label="Previous slide">‹</button>
-  <button class="hero-nav hero-next" type="button" aria-label="Next slide">›</button>
-  <div class="hero-dots"><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button><button type="button" aria-label="Slide"></button></div>
-  <div class="hero-content">
+<section class="hero" data-slide-names="[&quot;Red Sea Reef&quot;, &quot;Giftun Island&quot;, &quot;Hurghada Marina&quot;, &quot;Red Sea Beach&quot;, &quot;Eastern Desert&quot;, &quot;Luxor Temples&quot;, &quot;Pyramids of Giza&quot;, &quot;Red Sea Sunset&quot;]">
+  <div class="hero-slides" id="heroSlides"><div class="hero-slide active"><video id="heroVideo" class="hero-video" preload="none" poster="/assets/photos/hero-reef-1.jpg" muted loop playsinline data-src="/assets/video/egypt-reef.mp4" aria-label="Red Sea reef video"></video></div><div class="hero-slide"><img src="/assets/photos/trip-giftun-1.jpg" alt="Giftun Island" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-marina-1.jpg" alt="Hurghada Marina" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-beach-1.jpg" alt="Red Sea Beach" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-desert-1.jpg" alt="Eastern Desert" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-luxor-1.jpg" alt="Luxor Temples" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-pyramids-1.jpg" alt="Pyramids of Giza" fetchpriority="high" decoding="async"></div><div class="hero-slide"><img src="/assets/photos/hero-sunset-1.jpg" alt="Red Sea Sunset" fetchpriority="high" decoding="async"></div></div>
+  <div class="hero-content container">
+    <p class="hero-kicker">✦ Farida Tours · Hurghada, Egypt</p>
     <h1>Hurghada, handled.</h1>
-    <p class="lead">Sea trips, Cairo, Luxor and desert safaris — booked in one WhatsApp message, with hotel pickup included.</p>
-    <div class="hero-cta">
+    <p class="hero-sub">Sea trips, Cairo, Luxor and desert safaris — booked in one WhatsApp message, with hotel pickup included.</p>
+    <p class="hero-actions">
       <a class="btn gold" href="/trips/">See all trips</a>
-      <a class="btn ghost" href="/transfers/">Book a transfer</a>
-    </div>
-    <p class="hero-rotator">✦ <strong id="heroRotatorName"></strong></p>
+      <a class="btn" href="/transfers/">Book a transfer</a>
+      <button class="btn" type="button" data-open-concierge>Ask Farida</button>
+    </p>
+    <p class="hero-next">Next stop · <b id="heroNextStop">Giftun Island</b></p>
+  </div>
+  <button class="hero-arrow hero-prev" type="button" aria-label="Previous slide">‹</button>
+  <button class="hero-arrow hero-next-btn" type="button" aria-label="Next slide">›</button>
+  <span class="hero-dots"><button type="button" aria-label="Red Sea Reef" class="active" aria-current="true"></button><button type="button" aria-label="Giftun Island"></button><button type="button" aria-label="Hurghada Marina"></button><button type="button" aria-label="Red Sea Beach"></button><button type="button" aria-label="Eastern Desert"></button><button type="button" aria-label="Luxor Temples"></button><button type="button" aria-label="Pyramids of Giza"></button><button type="button" aria-label="Red Sea Sunset"></button></span>
+</section>
+<section class="booking-bar-wrap"><div class="container">
+  <form class="booking-card" id="quickTransfer">
+    <div class="field"><label for="qt-from">From</label><select id="qt-from"><option value="Al Quseir">Al Quseir</option><option value="Alexandria">Alexandria</option><option value="Alexandria Airport">Alexandria Airport</option><option value="Aswan">Aswan</option><option value="Cairo">Cairo</option><option value="El Gouna">El Gouna</option><option value="Fayoum">Fayoum</option><option value="Hurghada">Hurghada</option><option value="Hurghada Airport" selected>Hurghada Airport</option><option value="Hurghada City">Hurghada City</option><option value="Hurghada Hotels">Hurghada Hotels</option><option value="Luxor">Luxor</option><option value="Makadi Bay">Makadi Bay</option><option value="Marsa Alam">Marsa Alam</option><option value="Safaga">Safaga</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Sharm El Sheikh">Sharm El Sheikh</option><option value="Soma Bay">Soma Bay</option></select></div>
+    <button type="button" class="swap-btn" id="qtSwap" aria-label="Swap">⇄</button>
+    <div class="field"><label for="qt-to">To</label><select id="qt-to"><option value="Al Quseir">Al Quseir</option><option value="Alexandria">Alexandria</option><option value="Alexandria Airport">Alexandria Airport</option><option value="Aswan">Aswan</option><option value="Cairo">Cairo</option><option value="El Gouna">El Gouna</option><option value="Fayoum">Fayoum</option><option value="Hurghada">Hurghada</option><option value="Hurghada Airport">Hurghada Airport</option><option value="Hurghada City">Hurghada City</option><option value="Hurghada Hotels" selected>Hurghada Hotels</option><option value="Luxor">Luxor</option><option value="Makadi Bay">Makadi Bay</option><option value="Marsa Alam">Marsa Alam</option><option value="Safaga">Safaga</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Sharm El Sheikh">Sharm El Sheikh</option><option value="Soma Bay">Soma Bay</option></select></div>
+    <div class="field"><label for="qt-date">Travel date</label><input type="date" id="qt-date"></div>
+    <div class="field"><label for="qt-passengers">Passengers</label><input type="number" id="qt-passengers" min="1" max="32" value="2"></div>
+    <button class="btn teal" type="submit"><span id="qtPrice">€15</span> · See price</button>
+  </form></div></section>
+
+<section class="stats-band">
+  <div class="container stats">
+    <div class="stat"><div class="num" data-count="38">0</div><div class="lbl">trips &amp; experiences</div></div>
+    <div class="stat"><div class="num" data-count="306">0</div><div class="lbl">transfer routes</div></div>
+    <div class="stat"><div class="num" data-count="10">0</div><div class="lbl">languages</div></div>
+    <div class="stat"><div class="num">€15</div><div class="lbl">airport → hotels, per vehicle</div></div>
   </div>
 </section>
 
-<section>
-  <div class="container">
-    <div class="widgets">
-      <div class="widget reveal" id="weatherWidget" data-fail="Weather unavailable right now.">
-        <h3>Today in Hurghada</h3>
-        <p class="muted">Weather in Hurghada</p>
-        <p class="big" id="wxTemp">…</p>
-        <p><span id="wxCond">…</span> · <span id="wxWind">…</span></p>
-        <p class="muted"><span id="wxUpdated"></span></p>
-      </div>
-      <div class="widget reveal" id="fxWidget" data-fail="Exchange rates unavailable right now.">
-        <h3>Currency</h3>
-        <div class="fx-row"><span>EUR → EGP</span><strong id="fxEur">…</strong></div>
-        <div class="fx-row"><span>USD → EGP</span><strong id="fxUsd">…</strong></div>
-        <p class="muted"><span id="fxUpdated">Rates updated today</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
+<section id="today">
   <div class="container">
     <div class="section-head reveal">
+      <span class="eyebrow">Today in Hurghada</span>
+      <h2>Sun, sea &amp; the pound — at a glance</h2>
+    </div>
+    <div class="widget-grid">
+      <article class="widget" id="weatherWidget">
+        <h3>Weather in Hurghada</h3>
+        <div class="wx-row"><span class="wx-icon">☀️</span><div><div class="big" id="wxTemp">…</div><div class="muted" id="wxCond">…</div></div></div>
+        <div class="fx-line"><span id="wxHighLow" data-high="High" data-low="Low"></span></div>
+        <div class="fx-line"><span>Wind</span><b id="wxWind">…</b></div>
+        <p class="snapshot"><span id="wxUpdated"></span></p>
+      </article>
+      <article class="widget" id="fxEurWidget">
+        <h3>EUR → EGP</h3>
+        <div class="big" id="fxEur">…</div>
+        <p class="muted">One euro in Egyptian pounds</p>
+        <p class="snapshot"><span id="fxUpdatedEur">Rates updated today</span></p>
+      </article>
+      <article class="widget" id="fxUsdWidget">
+        <h3>USD → EGP</h3>
+        <div class="big" id="fxUsd">…</div>
+        <p class="muted">One US dollar in Egyptian pounds</p>
+        <p class="snapshot"><span id="fxUpdatedUsd">Rates updated today</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="trips">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our trips</span>
       <h2>Our trips</h2>
       <p>From the Red Sea to the pyramids — every trip starts at your hotel door.</p>
+      <p><span class="draft-note">Draft prices — Farida to confirm</span></p>
     </div>
+    <div class="filters"><button type="button" class="active" data-filter="all">All</button><button type="button" data-filter="cairo">Cairo</button><button type="button" data-filter="desert">Desert Safari</button><button type="button" data-filter="luxor">Luxor</button><button type="button" data-filter="marsa-alam">Marsa Alam</button><button type="button" data-filter="sea">Sea Adventures</button></div>
     <div class="trips-grid">
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-submarine-1.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy"><img src="/assets/photos/trip-submarine-2.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy"><img src="/assets/photos/trip-submarine-3.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="90">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Sea Adventures</span><img src="/assets/photos/trip-submarine-1.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy" class="active"><img src="/assets/photos/trip-submarine-2.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy"><img src="/assets/photos/trip-submarine-3.jpg" alt="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="90">€90</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/nefertari-luxury-sea-trip/">Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner</a></h3>
-    <div class="trip-meta"><span>Duration: Duration on request</span>
-    <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
+    <div class="card-meta"><span>Duration on request</span><span>Sea Adventures</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Submarine ride to the coral reefs</li><li>Snorkeling stops in the Red Sea</li><li>Dinner on board</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Nefertari%20Luxury%20Sea%20Trip%3A%20Submarine%2C%20Snorkeling%20%26%20Dinner%0APrice%20from%3A%20%E2%82%AC90">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/nefertari-luxury-sea-trip/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="90"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Nefertari%20Luxury%20Sea%20Trip%3A%20Submarine%2C%20Snorkeling%20%26%20Dinner%0APrice%20from%3A%20EUR%2090%20per%20person" data-wa-trip="Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner" data-wa-eur="90" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/nefertari-luxury-sea-trip/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="25">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Sea Adventures</span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy" class="active"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Snorkeling Tour" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="25">€25</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/dolphin-house-snorkeling/">Dolphin House Snorkeling Tour</a></h3>
-    <div class="trip-meta"><span>Duration: 6–7 hours</span>
-    <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="25">€25</span> <span class="per">per person</span><span class="egp" data-eur="25"></span></p>
+    <div class="card-meta"><span>Duration: 6–7 hours</span><span>Sea Adventures</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Dolphin House reef</li><li>Wild dolphin watching</li><li>Snorkeling stops</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Snorkeling%20Tour%0APrice%20from%3A%20%E2%82%AC25">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/dolphin-house-snorkeling/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="25"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Snorkeling%20Tour%0APrice%20from%3A%20EUR%2025%20per%20person" data-wa-trip="Dolphin House Snorkeling Tour" data-wa-eur="25" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/dolphin-house-snorkeling/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Sea Adventures</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Eden Island – Snorkeling &amp; Beach Paradise" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/eden-island/">Eden Island – Snorkeling &amp; Beach Paradise</a></h3>
-    <div class="trip-meta"><span>Duration: 7–8 hours</span>
-    <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Duration: 7–8 hours</span><span>Sea Adventures</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Eden Island beach</li><li>Snorkeling over the reef</li><li>Full beach day</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Eden%20Island%20%E2%80%93%20Snorkeling%20%26%20Beach%20Paradise%0APrice%20from%3A%20%E2%82%AC40">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/eden-island/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Eden%20Island%20%E2%80%93%20Snorkeling%20%26%20Beach%20Paradise%0APrice%20from%3A%20EUR%2040%20per%20person" data-wa-trip="Eden Island – Snorkeling &amp; Beach Paradise" data-wa-eur="40" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/eden-island/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-orangebay-1.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy"><img src="/assets/photos/trip-orangebay-2.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy"><img src="/assets/photos/trip-orangebay-3.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="30">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Sea Adventures</span><img src="/assets/photos/trip-orangebay-1.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy" class="active"><img src="/assets/photos/trip-orangebay-2.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy"><img src="/assets/photos/trip-orangebay-3.jpg" alt="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="30">€30</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/orange-bay-giftun-island/">Orange Bay Snorkeling &amp; Beach Day (Giftun Island)</a></h3>
-    <div class="trip-meta"><span>Duration: 7–8 hours</span>
-    <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="30">€30</span> <span class="per">per person</span><span class="egp" data-eur="30"></span></p>
+    <div class="card-meta"><span>Duration: 7–8 hours</span><span>Sea Adventures</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Orange Bay on Giftun Island</li><li>White sandy beach</li><li>Snorkeling stops</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Orange%20Bay%20Snorkeling%20%26%20Beach%20Day%20%28Giftun%20Island%29%0APrice%20from%3A%20%E2%82%AC30">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/orange-bay-giftun-island/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="30"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Orange%20Bay%20Snorkeling%20%26%20Beach%20Day%20%28Giftun%20Island%29%0APrice%20from%3A%20EUR%2030%20per%20person" data-wa-trip="Orange Bay Snorkeling &amp; Beach Day (Giftun Island)" data-wa-eur="30" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/orange-bay-giftun-island/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="80">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Cairo Golden Bus Tour – Grand Egyptian Museum" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="80">€80</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/cairo-golden-bus-gem/">Cairo Golden Bus Tour – Grand Egyptian Museum</a></h3>
-    <div class="trip-meta"><span>Duration: 1 day</span>
-    <span>Cairo</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="80">€80</span> <span class="per">per person</span><span class="egp" data-eur="80"></span></p>
+    <div class="card-meta"><span>Duration: 1 day</span><span>Cairo</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Grand Egyptian Museum</li><li>Full day in Cairo</li><li>Large bus, up to 50 people</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Cairo%20Golden%20Bus%20Tour%20%E2%80%93%20Grand%20Egyptian%20Museum%0APrice%20from%3A%20%E2%82%AC80">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/cairo-golden-bus-gem/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="80"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Cairo%20Golden%20Bus%20Tour%20%E2%80%93%20Grand%20Egyptian%20Museum%0APrice%20from%3A%20EUR%2080%20per%20person" data-wa-trip="Cairo Golden Bus Tour – Grand Egyptian Museum" data-wa-eur="80" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/cairo-golden-bus-gem/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="150">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="150">€150</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/luxor-balloon-overnight/">Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night</a></h3>
-    <div class="trip-meta"><span>Duration: 2 days / 1 night</span>
-    <span>Luxor</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="150">€150</span> <span class="per">per person</span><span class="egp" data-eur="150"></span></p>
+    <div class="card-meta"><span>Duration: 2 days / 1 night</span><span>Luxor</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Hot air balloon flight at sunrise</li><li>Luxor temples and tombs</li><li>Overnight trip, 2 days / 1 night</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Luxor%20Hot%20Air%20Balloon%20Premium%20Minibus%20Tour%20%E2%80%93%201%20Day%20%26%201%20Night%0APrice%20from%3A%20%E2%82%AC150">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/luxor-balloon-overnight/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="150"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Luxor%20Hot%20Air%20Balloon%20Premium%20Minibus%20Tour%20%E2%80%93%201%20Day%20%26%201%20Night%0APrice%20from%3A%20EUR%20150%20per%20person" data-wa-trip="Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night" data-wa-eur="150" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/luxor-balloon-overnight/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="marsa-alam">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="marsa-alam" data-price="90">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Marsa Alam</span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy" class="active"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="90">€90</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/dolphin-house-marsa-alam/">Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching</a></h3>
-    <div class="trip-meta"><span>Duration: 14 hours</span>
-    <span>Marsa Alam</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
+    <div class="card-meta"><span>Duration: 14 hours</span><span>Marsa Alam</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Dolphin House, Marsa Alam</li><li>Wild dolphin watching</li><li>Snorkeling on southern reefs</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Marsa%20Alam%20%E2%80%93%20Snorkeling%20%26%20Dolphin%20Watching%0APrice%20from%3A%20%E2%82%AC90">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/dolphin-house-marsa-alam/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="90"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Marsa%20Alam%20%E2%80%93%20Snorkeling%20%26%20Dolphin%20Watching%0APrice%20from%3A%20EUR%2090%20per%20person" data-wa-trip="Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching" data-wa-eur="90" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/dolphin-house-marsa-alam/">View details →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="desert">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="desert" data-price="50">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Desert Safari</span><img src="/assets/photos/trip-safari-1.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Super Safari – Full Desert Adventure" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="50">€50</b><span>per person</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/trips/super-safari/">Super Safari – Full Desert Adventure</a></h3>
-    <div class="trip-meta"><span>Duration: 5–6 hours</span>
-    <span>Desert Safari</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="50">€50</span> <span class="per">per person</span><span class="egp" data-eur="50"></span></p>
+    <div class="card-meta"><span>Duration: 5–6 hours</span><span>Desert Safari</span><span class="badge-free">✓ Free cancellation</span></div>
+    
     <ul class="trip-highlights"><li>Desert dunes by quad and jeep</li><li>Bedouin village visit</li><li>Dinner and show in the desert</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Super%20Safari%20%E2%80%93%20Full%20Desert%20Adventure%0APrice%20from%3A%20%E2%82%AC50">Book on WhatsApp</a>
-      <a class="details-link" href="/trips/super-safari/">View details →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="50"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Super%20Safari%20%E2%80%93%20Full%20Desert%20Adventure%0APrice%20from%3A%20EUR%2050%20per%20person" data-wa-trip="Super Safari – Full Desert Adventure" data-wa-eur="50" data-wa-unit="per person">Book on WhatsApp</a>
+      <a class="details-link" href="/trips/super-safari/">View details →</a></span>
     </div>
   </div>
 </article>
@@ -270,29 +409,100 @@
   </div>
 </section>
 
-<section class="stats-band">
-  <div class="container stats">
-    <div class="stat"><div class="num" data-count="38">0</div><div class="lbl">Our trips</div></div>
-    <div class="stat"><div class="num" data-count="7">0</div><div class="lbl">Categories</div></div>
-    <div class="stat"><div class="num" data-count="17">0</div><div class="lbl">Transfers</div></div>
-    <div class="stat"><div class="num" data-count="10">0</div><div class="lbl">Languages</div></div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head reveal"><h2>Why book with Farida?</h2></div>
-    <div class="why-grid"><div class="why-card reveal"><h3>How do I book a trip?</h3><p>Pick a trip on the site and tap the WhatsApp button. Tell us the trip, the date and how many people are coming, and we will confirm your booking on WhatsApp.</p></div><div class="why-card reveal"><h3>Is hotel pickup included?</h3><p>Yes. Every trip includes pickup from your hotel in the Hurghada area. Tell us your hotel name when you book on WhatsApp.</p></div><div class="why-card reveal"><h3>Can I cancel for free?</h3><p>Yes. You can cancel free of charge up to 24 hours before the trip starts. This is the Farida Tours cancellation policy.</p></div><div class="why-card reveal"><h3>Which languages do you speak?</h3><p>Our team speaks English, Arabic, German, Russian and more. Tell us your language when you book on WhatsApp and we will do our best to match you with the right guide.</p></div></div>
-  </div>
-</section>
-
-<section id="guides">
+<section id="destinations">
   <div class="container">
     <div class="section-head reveal">
-      <h2>Hurghada guides</h2>
+      <span class="eyebrow">Destinations</span>
+      <h2>Where to next?</h2>
+      <p>Tap a place to see its trips and prices.</p>
+    </div>
+    <div class="dest-grid"><a class="dest" href="/trips/#sea"><img src="/assets/photos/trip-giftun-1.jpg" alt="Giftun Island" loading="lazy"><span class="dest-in"><b>Sea Adventures</b><span>Giftun Island</span><span>13 trips</span></span></a><a class="dest" href="/trips/#cairo"><img src="/assets/photos/trip-cairo-1.jpg" alt="Pyramids of Giza" loading="lazy"><span class="dest-in"><b>Cairo</b><span>Pyramids of Giza</span><span>5 trips</span></span></a><a class="dest" href="/trips/#luxor"><img src="/assets/photos/trip-luxor-1.jpg" alt="Luxor Temples" loading="lazy"><span class="dest-in"><b>Luxor</b><span>Luxor Temples</span><span>6 trips</span></span></a><a class="dest" href="/trips/#desert"><img src="/assets/photos/trip-safari-1.jpg" alt="Eastern Desert" loading="lazy"><span class="dest-in"><b>Desert Safari</b><span>Eastern Desert</span><span>3 trips</span></span></a><a class="dest" href="/trips/#hurghada"><img src="/assets/photos/hero-marina-1.jpg" alt="Hurghada Marina" loading="lazy"><span class="dest-in"><b>Hurghada Fun</b><span>Hurghada Marina</span><span>4 trips</span></span></a><a class="dest" href="/trips/#marsa-alam"><img src="/assets/photos/trip-diving-1.jpg" alt="Red Sea Beach" loading="lazy"><span class="dest-in"><b>Marsa Alam</b><span>Red Sea Beach</span><span>3 trips</span></span></a></div>
+  </div>
+</section>
+
+<section id="transfer-calculator" class="transfers">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Transfers</span>
+      <h2>Transfer price calculator</h2>
+      <p>306 routes across Egypt. Pick your route and vehicle — the price is instant, per vehicle, and round trips save 10%.</p>
+      <p><span class="draft-note">Draft prices — Farida to confirm</span></p>
+    </div>
+    <div class="transfer-layout">
+      <div>
+        <div class="transfer-photo">
+          <img src="/assets/photos/trip-transfer-1.jpg" alt="Hurghada Airport → your hotel" loading="lazy">
+          <div class="caption"><b>Hurghada Airport → your hotel</b><span>Free 60 minutes waiting after landing — driver tracks your flight</span></div>
+        </div>
+        <div class="route-prices"><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Hurghada Hotels">✦ Hurghada Airport → Hurghada Hotels <b class="price-amount" data-eur="15">€15</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="El Gouna">✦ Hurghada Airport → El Gouna <b class="price-amount" data-eur="17">€17</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Makadi Bay">✦ Hurghada Airport → Makadi Bay <b class="price-amount" data-eur="18">€18</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Sahl Hasheesh">✦ Hurghada Airport → Sahl Hasheesh <b class="price-amount" data-eur="18">€18</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Safaga">✦ Hurghada Airport → Safaga <b class="price-amount" data-eur="20">€20</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Soma Bay">✦ Hurghada Airport → Soma Bay <b class="price-amount" data-eur="22">€22</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Marsa Alam">✦ Hurghada Airport → Marsa Alam <b class="price-amount" data-eur="55">€55</b></button><button type="button" class="route-price" data-from="Hurghada Airport" data-to="Al Quseir">✦ Hurghada Airport → Al Quseir <b class="price-amount" data-eur="60">€60</b></button></div>
+      </div>
+      <div class="calc"><form id="transferCalc" data-whatsapp="201000000000">
+        <div class="form-grid">
+          <div class="full swap-row">
+            <div><label for="tc-from">From</label>
+            <select id="tc-from" required><option value="Al Quseir">Al Quseir</option><option value="Alexandria">Alexandria</option><option value="Alexandria Airport">Alexandria Airport</option><option value="Aswan">Aswan</option><option value="Cairo">Cairo</option><option value="El Gouna">El Gouna</option><option value="Fayoum">Fayoum</option><option value="Hurghada">Hurghada</option><option value="Hurghada Airport">Hurghada Airport</option><option value="Hurghada City">Hurghada City</option><option value="Hurghada Hotels">Hurghada Hotels</option><option value="Luxor">Luxor</option><option value="Makadi Bay">Makadi Bay</option><option value="Marsa Alam">Marsa Alam</option><option value="Safaga">Safaga</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Sharm El Sheikh">Sharm El Sheikh</option><option value="Soma Bay">Soma Bay</option></select></div>
+            <button type="button" class="swap-btn" id="tcSwap" aria-label="Swap">⇄</button>
+            <div><label for="tc-to">To</label>
+            <select id="tc-to" required><option value="Al Quseir">Al Quseir</option><option value="Alexandria">Alexandria</option><option value="Alexandria Airport">Alexandria Airport</option><option value="Aswan">Aswan</option><option value="Cairo">Cairo</option><option value="El Gouna">El Gouna</option><option value="Fayoum">Fayoum</option><option value="Hurghada">Hurghada</option><option value="Hurghada Airport">Hurghada Airport</option><option value="Hurghada City">Hurghada City</option><option value="Hurghada Hotels">Hurghada Hotels</option><option value="Luxor">Luxor</option><option value="Makadi Bay">Makadi Bay</option><option value="Marsa Alam">Marsa Alam</option><option value="Safaga">Safaga</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Sharm El Sheikh">Sharm El Sheikh</option><option value="Soma Bay">Soma Bay</option></select></div>
+          </div>
+          <div class="full"><span class="form-label">Trip type</span>
+            <div class="radio-row">
+              <label class="radio-pill"><input type="radio" name="tripType" value="oneway" checked> One way</label>
+              <label class="radio-pill"><input type="radio" name="tripType" value="roundtrip"> Round trip</label>
+            </div></div>
+          <div><label for="tc-date">Travel date</label>
+            <input id="tc-date" type="date" required></div>
+          <div><label for="tc-time">Time</label>
+            <input id="tc-time" type="time"></div>
+          <div><label for="tc-passengers">Passengers</label>
+            <input id="tc-passengers" type="number" min="1" max="32" value="2" required></div>
+          <div><label for="tc-bags">Bags</label>
+            <input id="tc-bags" type="number" min="0" max="15" value="1" required></div>
+          <div class="full"><span class="form-label">Vehicle</span>
+            <div class="radio-row"><label class="radio-pill"><input type="radio" name="vehicle" value="sedan" checked> Sedan</label><label class="radio-pill"><input type="radio" name="vehicle" value="hiace"> Hiace</label><label class="radio-pill"><input type="radio" name="vehicle" value="coaster"> Coaster</label></div></div>
+          <div><label for="tc-flight">Flight number</label>
+            <input id="tc-flight" type="text" placeholder="e.g. MS 123"></div>
+          <div><label for="tc-hotel">Hotel</label>
+            <input id="tc-hotel" type="text"></div>
+          <div class="full"><label for="tc-name">Your name</label>
+            <input id="tc-name" type="text" required></div>
+        </div>
+        <div class="price-result" id="tcResult" aria-live="polite"></div>
+        <p style="margin-top:16px"><button class="btn gold" type="submit">Prepare WhatsApp booking</button></p>
+        <p class="muted">Free 60 minutes waiting after landing — driver tracks your flight</p>
+      </form>
+      <script type="application/json" id="transferRoutes">[{"from": "Al Quseir", "to": "Alexandria", "sedan": 240, "hiace": 350, "coaster": 500}, {"from": "Al Quseir", "to": "Aswan", "sedan": 140, "hiace": 240, "coaster": 375}, {"from": "Al Quseir", "to": "Cairo", "sedan": 180, "hiace": 270, "coaster": 320}, {"from": "Al Quseir", "to": "El Gouna", "sedan": 60, "hiace": 85, "coaster": 150}, {"from": "Al Quseir", "to": "Fayoum", "sedan": 220, "hiace": 245, "coaster": 480}, {"from": "Al Quseir", "to": "Hurghada", "sedan": 55, "hiace": 75, "coaster": 140}, {"from": "Al Quseir", "to": "Luxor", "sedan": 220, "hiace": 245, "coaster": 480}, {"from": "Al Quseir", "to": "Makadi Bay", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Al Quseir", "to": "Marsa Alam", "sedan": 45, "hiace": 60, "coaster": 90}, {"from": "Al Quseir", "to": "Safaga", "sedan": 35, "hiace": 45, "coaster": 55}, {"from": "Al Quseir", "to": "Sahl Hasheesh", "sedan": 45, "hiace": 55, "coaster": 65}, {"from": "Al Quseir", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 350, "coaster": 500}, {"from": "Al Quseir", "to": "Soma Bay", "sedan": 35, "hiace": 45, "coaster": 55}, {"from": "Alexandria", "to": "Al Quseir", "sedan": 240, "hiace": 350, "coaster": 500}, {"from": "Alexandria", "to": "Aswan", "sedan": 260, "hiace": 375, "coaster": 575}, {"from": "Alexandria", "to": "Cairo", "sedan": 70, "hiace": 100, "coaster": 150}, {"from": "Alexandria", "to": "El Gouna", "sedan": 180, "hiace": 210, "coaster": 330}, {"from": "Alexandria", "to": "Fayoum", "sedan": 135, "hiace": 210, "coaster": 420}, {"from": "Alexandria", "to": "Hurghada", "sedan": 200, "hiace": 230, "coaster": 310}, {"from": "Alexandria", "to": "Luxor", "sedan": 210, "hiace": 310, "coaster": 510}, {"from": "Alexandria", "to": "Makadi Bay", "sedan": 230, "hiace": 340, "coaster": 540}, {"from": "Alexandria", "to": "Marsa Alam", "sedan": 260, "hiace": 375, "coaster": 575}, {"from": "Alexandria", "to": "Sahl Hasheesh", "sedan": 230, "hiace": 340, "coaster": 540}, {"from": "Alexandria", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 350, "coaster": 500}, {"from": "Alexandria", "to": "Soma Bay", "sedan": 230, "hiace": 340, "coaster": 540}, {"from": "Alexandria Airport", "to": "Safaga", "sedan": 220, "hiace": 320, "coaster": 520}, {"from": "Aswan", "to": "Al Quseir", "sedan": 140, "hiace": 240, "coaster": 375}, {"from": "Aswan", "to": "Cairo", "sedan": 250, "hiace": 320, "coaster": 520}, {"from": "Aswan", "to": "El Gouna", "sedan": 180, "hiace": 230, "coaster": 250}, {"from": "Aswan", "to": "Fayoum", "sedan": 250, "hiace": 320, "coaster": 520}, {"from": "Aswan", "to": "Hurghada Hotels", "sedan": 130, "hiace": 210, "coaster": 350}, {"from": "Aswan", "to": "Luxor", "sedan": 110, "hiace": 140, "coaster": 200}, {"from": "Aswan", "to": "Makadi Bay", "sedan": 170, "hiace": 220, "coaster": 240}, {"from": "Aswan", "to": "Marsa Alam", "sedan": 150, "hiace": 275, "coaster": 400}, {"from": "Aswan", "to": "Safaga", "sedan": 160, "hiace": 210, "coaster": 230}, {"from": "Aswan", "to": "Sahl Hasheesh", "sedan": 170, "hiace": 220, "coaster": 240}, {"from": "Aswan", "to": "Sharm El Sheikh", "sedan": 400, "hiace": 600, "coaster": 900}, {"from": "Aswan", "to": "Soma Bay", "sedan": 160, "hiace": 210, "coaster": 230}, {"from": "Cairo", "to": "Al Quseir", "sedan": 180, "hiace": 270, "coaster": 320}, {"from": "Cairo", "to": "Alexandria", "sedan": 70, "hiace": 100, "coaster": 150}, {"from": "Cairo", "to": "Aswan", "sedan": 250, "hiace": 320, "coaster": 520}, {"from": "Cairo", "to": "El Gouna", "sedan": 110, "hiace": 150, "coaster": 300}, {"from": "Cairo", "to": "Fayoum", "sedan": 80, "hiace": 100, "coaster": 170}, {"from": "Cairo", "to": "Hurghada", "sedan": 130, "hiace": 170, "coaster": 290}, {"from": "Cairo", "to": "Luxor", "sedan": 180, "hiace": 270, "coaster": 475}, {"from": "Cairo", "to": "Makadi Bay", "sedan": 130, "hiace": 180, "coaster": 325}, {"from": "Cairo", "to": "Marsa Alam", "sedan": 180, "hiace": 250, "coaster": 450}, {"from": "Cairo", "to": "Safaga", "sedan": 140, "hiace": 190, "coaster": 350}, {"from": "Cairo", "to": "Sahl Hasheesh", "sedan": 120, "hiace": 170, "coaster": 300}, {"from": "Cairo", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 330, "coaster": 500}, {"from": "Cairo", "to": "Soma Bay", "sedan": 140, "hiace": 190, "coaster": 350}, {"from": "El Gouna", "to": "Al Quseir", "sedan": 60, "hiace": 85, "coaster": 150}, {"from": "El Gouna", "to": "Alexandria", "sedan": 180, "hiace": 210, "coaster": 330}, {"from": "El Gouna", "to": "Aswan", "sedan": 180, "hiace": 230, "coaster": 250}, {"from": "El Gouna", "to": "Cairo", "sedan": 110, "hiace": 150, "coaster": 300}, {"from": "El Gouna", "to": "Fayoum", "sedan": 195, "hiace": 300, "coaster": 450}, {"from": "El Gouna", "to": "Hurghada Airport", "sedan": 17, "hiace": 24, "coaster": 35}, {"from": "El Gouna", "to": "Hurghada City", "sedan": 17, "hiace": 24, "coaster": 35}, {"from": "El Gouna", "to": "Luxor", "sedan": 130, "hiace": 150, "coaster": 150}, {"from": "El Gouna", "to": "Makadi Bay", "sedan": 45, "hiace": 80, "coaster": 95}, {"from": "El Gouna", "to": "Marsa Alam", "sedan": 75, "hiace": 90, "coaster": 120}, {"from": "El Gouna", "to": "Safaga", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "El Gouna", "to": "Sahl Hasheesh", "sedan": 45, "hiace": 80, "coaster": 95}, {"from": "El Gouna", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 350, "coaster": 600}, {"from": "El Gouna", "to": "Soma Bay", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "Fayoum", "to": "Al Quseir", "sedan": 220, "hiace": 245, "coaster": 480}, {"from": "Fayoum", "to": "Alexandria", "sedan": 135, "hiace": 210, "coaster": 420}, {"from": "Fayoum", "to": "Aswan", "sedan": 300, "hiace": 400, "coaster": 750}, {"from": "Fayoum", "to": "Cairo", "sedan": 80, "hiace": 100, "coaster": 170}, {"from": "Fayoum", "to": "El Gouna", "sedan": 195, "hiace": 300, "coaster": 450}, {"from": "Fayoum", "to": "Hurghada Hotels", "sedan": 175, "hiace": 250, "coaster": 500}, {"from": "Fayoum", "to": "Luxor", "sedan": 260, "hiace": 325, "coaster": 650}, {"from": "Fayoum", "to": "Makadi Bay", "sedan": 270, "hiace": 340, "coaster": 480}, {"from": "Fayoum", "to": "Marsa Alam", "sedan": 260, "hiace": 325, "coaster": 650}, {"from": "Fayoum", "to": "Safaga", "sedan": 275, "hiace": 350, "coaster": 500}, {"from": "Fayoum", "to": "Sahl Hasheesh", "sedan": 250, "hiace": 325, "coaster": 460}, {"from": "Fayoum", "to": "Sharm El Sheikh", "sedan": 280, "hiace": 325, "coaster": 480}, {"from": "Fayoum", "to": "Soma Bay", "sedan": 275, "hiace": 350, "coaster": 500}, {"from": "Hurghada", "to": "Alexandria", "sedan": 200, "hiace": 230, "coaster": 310}, {"from": "Hurghada", "to": "Aswan", "sedan": 130, "hiace": 210, "coaster": 350}, {"from": "Hurghada", "to": "Cairo", "sedan": 130, "hiace": 170, "coaster": 290}, {"from": "Hurghada", "to": "Luxor", "sedan": 110, "hiace": 150, "coaster": 230}, {"from": "Hurghada", "to": "Sharm El Sheikh", "sedan": 175, "hiace": 250, "coaster": 500}, {"from": "Hurghada", "to": "Soma Bay", "sedan": 22, "hiace": 28, "coaster": 30}, {"from": "Hurghada Airport", "to": "Al Quseir", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Hurghada Airport", "to": "El Gouna", "sedan": 17, "hiace": 24, "coaster": 35}, {"from": "Hurghada Airport", "to": "Hurghada Hotels", "sedan": 15, "hiace": 18, "coaster": 15}, {"from": "Hurghada Airport", "to": "Makadi Bay", "sedan": 18, "hiace": 25, "coaster": 50}, {"from": "Hurghada Airport", "to": "Marsa Alam", "sedan": 55, "hiace": 75, "coaster": 140}, {"from": "Hurghada Airport", "to": "Safaga", "sedan": 20, "hiace": 28, "coaster": 30}, {"from": "Hurghada Airport", "to": "Sahl Hasheesh", "sedan": 18, "hiace": 23, "coaster": 25}, {"from": "Hurghada Airport", "to": "Soma Bay", "sedan": 22, "hiace": 28, "coaster": 50}, {"from": "Hurghada City", "to": "El Gouna", "sedan": 17, "hiace": 24, "coaster": 35}, {"from": "Hurghada City", "to": "Marsa Alam", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Hurghada City", "to": "Sahl Hasheesh", "sedan": 18, "hiace": 23, "coaster": 25}, {"from": "Luxor", "to": "Al Quseir", "sedan": 220, "hiace": 245, "coaster": 480}, {"from": "Luxor", "to": "Alexandria", "sedan": 210, "hiace": 310, "coaster": 510}, {"from": "Luxor", "to": "Aswan", "sedan": 110, "hiace": 140, "coaster": 200}, {"from": "Luxor", "to": "Cairo", "sedan": 180, "hiace": 270, "coaster": 475}, {"from": "Luxor", "to": "El Gouna", "sedan": 130, "hiace": 170, "coaster": 240}, {"from": "Luxor", "to": "Fayoum", "sedan": 260, "hiace": 325, "coaster": 650}, {"from": "Luxor", "to": "Hurghada Hotels", "sedan": 110, "hiace": 150, "coaster": 230}, {"from": "Luxor", "to": "Makadi Bay", "sedan": 135, "hiace": 180, "coaster": 285}, {"from": "Luxor", "to": "Marsa Alam", "sedan": 140, "hiace": 210, "coaster": 250}, {"from": "Luxor", "to": "Safaga", "sedan": 130, "hiace": 175, "coaster": 275}, {"from": "Luxor", "to": "Sahl Hasheesh", "sedan": 135, "hiace": 180, "coaster": 285}, {"from": "Luxor", "to": "Sharm El Sheikh", "sedan": 300, "hiace": 500, "coaster": 800}, {"from": "Luxor", "to": "Soma Bay", "sedan": 130, "hiace": 175, "coaster": 275}, {"from": "Makadi Bay", "to": "Al Quseir", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Makadi Bay", "to": "Alexandria", "sedan": 230, "hiace": 340, "coaster": 540}, {"from": "Makadi Bay", "to": "Aswan", "sedan": 170, "hiace": 220, "coaster": 240}, {"from": "Makadi Bay", "to": "Cairo", "sedan": 160, "hiace": 180, "coaster": 325}, {"from": "Makadi Bay", "to": "El Gouna", "sedan": 45, "hiace": 80, "coaster": 95}, {"from": "Makadi Bay", "to": "Hurghada Airport", "sedan": 20, "hiace": 25, "coaster": 50}, {"from": "Makadi Bay", "to": "Hurghada City", "sedan": 17, "hiace": 24, "coaster": 50}, {"from": "Makadi Bay", "to": "Luxor", "sedan": 150, "hiace": 150, "coaster": 150}, {"from": "Makadi Bay", "to": "Marsa Alam", "sedan": 65, "hiace": 85, "coaster": 100}, {"from": "Makadi Bay", "to": "Sahl Hasheesh", "sedan": 25, "hiace": 35, "coaster": 60}, {"from": "Makadi Bay", "to": "Sharm El Sheikh", "sedan": 275, "hiace": 375, "coaster": 625}, {"from": "Makadi Bay", "to": "Soma Bay", "sedan": 30, "hiace": 40, "coaster": 70}, {"from": "Marsa Alam", "to": "Al Quseir", "sedan": 45, "hiace": 60, "coaster": 90}, {"from": "Marsa Alam", "to": "Alexandria", "sedan": 260, "hiace": 375, "coaster": 575}, {"from": "Marsa Alam", "to": "Aswan", "sedan": 150, "hiace": 275, "coaster": 400}, {"from": "Marsa Alam", "to": "Cairo", "sedan": 180, "hiace": 250, "coaster": 450}, {"from": "Marsa Alam", "to": "El Gouna", "sedan": 75, "hiace": 90, "coaster": 120}, {"from": "Marsa Alam", "to": "Hurghada Hotels", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Marsa Alam", "to": "Luxor", "sedan": 140, "hiace": 210, "coaster": 250}, {"from": "Marsa Alam", "to": "Makadi Bay", "sedan": 65, "hiace": 85, "coaster": 100}, {"from": "Marsa Alam", "to": "Safaga", "sedan": 50, "hiace": 80, "coaster": 100}, {"from": "Marsa Alam", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 350, "coaster": 550}, {"from": "Marsa Alam", "to": "Soma Bay", "sedan": 60, "hiace": 80, "coaster": 90}, {"from": "Safaga", "to": "Al Quseir", "sedan": 40, "hiace": 65, "coaster": 100}, {"from": "Safaga", "to": "Alexandria", "sedan": 220, "hiace": 320, "coaster": 520}, {"from": "Safaga", "to": "Aswan", "sedan": 160, "hiace": 210, "coaster": 230}, {"from": "Safaga", "to": "Cairo", "sedan": 140, "hiace": 190, "coaster": 350}, {"from": "Safaga", "to": "El Gouna", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "Safaga", "to": "Hurghada Airport", "sedan": 20, "hiace": 28, "coaster": 30}, {"from": "Safaga", "to": "Hurghada City", "sedan": 19, "hiace": 27, "coaster": 29}, {"from": "Safaga", "to": "Luxor", "sedan": 130, "hiace": 175, "coaster": 275}, {"from": "Safaga", "to": "Makadi Bay", "sedan": 20, "hiace": 25, "coaster": 55}, {"from": "Safaga", "to": "Marsa Alam", "sedan": 65, "hiace": 80, "coaster": 100}, {"from": "Safaga", "to": "Sharm El Sheikh", "sedan": 300, "hiace": 400, "coaster": 650}, {"from": "Safaga", "to": "Soma Bay", "sedan": 20, "hiace": 25, "coaster": 55}, {"from": "Sahl Hasheesh", "to": "Aswan", "sedan": 170, "hiace": 220, "coaster": 240}, {"from": "Sahl Hasheesh", "to": "Cairo", "sedan": 120, "hiace": 170, "coaster": 300}, {"from": "Sahl Hasheesh", "to": "El Gouna", "sedan": 45, "hiace": 80, "coaster": 95}, {"from": "Sahl Hasheesh", "to": "Fayoum", "sedan": 250, "hiace": 325, "coaster": 460}, {"from": "Sahl Hasheesh", "to": "Hurghada Airport", "sedan": 18, "hiace": 23, "coaster": 25}, {"from": "Sahl Hasheesh", "to": "Hurghada Hotels", "sedan": 18, "hiace": 23, "coaster": 25}, {"from": "Sahl Hasheesh", "to": "Luxor", "sedan": 135, "hiace": 180, "coaster": 285}, {"from": "Sahl Hasheesh", "to": "Makadi Bay", "sedan": 45, "hiace": 80, "coaster": 95}, {"from": "Sahl Hasheesh", "to": "Marsa Alam", "sedan": 55, "hiace": 80, "coaster": 110}, {"from": "Sahl Hasheesh", "to": "Safaga", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "Sahl Hasheesh", "to": "Soma Bay", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "Sharm El Sheikh", "to": "Alexandria", "sedan": 250, "hiace": 350, "coaster": 500}, {"from": "Sharm El Sheikh", "to": "Cairo", "sedan": 250, "hiace": 330, "coaster": 500}, {"from": "Sharm El Sheikh", "to": "El Gouna", "sedan": 250, "hiace": 350, "coaster": 600}, {"from": "Sharm El Sheikh", "to": "Fayoum", "sedan": 280, "hiace": 325, "coaster": 480}, {"from": "Sharm El Sheikh", "to": "Hurghada Hotels", "sedan": 175, "hiace": 250, "coaster": 500}, {"from": "Sharm El Sheikh", "to": "Luxor", "sedan": 300, "hiace": 500, "coaster": 800}, {"from": "Sharm El Sheikh", "to": "Makadi Bay", "sedan": 300, "hiace": 400, "coaster": 650}, {"from": "Sharm El Sheikh", "to": "Marsa Alam", "sedan": 250, "hiace": 350, "coaster": 550}, {"from": "Sharm El Sheikh", "to": "Safaga", "sedan": 280, "hiace": 360, "coaster": 685}, {"from": "Sharm El Sheikh", "to": "Sahl Hasheesh", "sedan": 275, "hiace": 375, "coaster": 650}, {"from": "Sharm El Sheikh", "to": "Soma Bay", "sedan": 350, "hiace": 450, "coaster": 700}, {"from": "Soma Bay", "to": "Alexandria", "sedan": 230, "hiace": 340, "coaster": 540}, {"from": "Soma Bay", "to": "Aswan", "sedan": 160, "hiace": 210, "coaster": 230}, {"from": "Soma Bay", "to": "Cairo", "sedan": 140, "hiace": 190, "coaster": 350}, {"from": "Soma Bay", "to": "El Gouna", "sedan": 50, "hiace": 80, "coaster": 95}, {"from": "Soma Bay", "to": "Fayoum", "sedan": 275, "hiace": 350, "coaster": 500}, {"from": "Soma Bay", "to": "Hurghada", "sedan": 22, "hiace": 28, "coaster": 50}, {"from": "Soma Bay", "to": "Luxor", "sedan": 130, "hiace": 175, "coaster": 275}, {"from": "Soma Bay", "to": "Makadi Bay", "sedan": 30, "hiace": 40, "coaster": 70}, {"from": "Soma Bay", "to": "Marsa Alam", "sedan": 50, "hiace": 80, "coaster": 100}, {"from": "Soma Bay", "to": "Safaga", "sedan": 20, "hiace": 25, "coaster": 55}, {"from": "Soma Bay", "to": "Sahl Hasheesh", "sedan": 20, "hiace": 25, "coaster": 55}, {"from": "Soma Bay", "to": "Sharm El Sheikh", "sedan": 300, "hiace": 400, "coaster": 650}, {"from": "Al Quseir", "to": "Alexandria Airport", "sedan": 240, "hiace": 350, "coaster": 500, "source": "estimate", "estimated": true, "base": "Alexandria<->Al Quseir"}, {"from": "Al Quseir", "to": "Hurghada Airport", "sedan": 60, "hiace": 80, "coaster": 90, "source": "mirror", "estimated": false}, {"from": "Al Quseir", "to": "Hurghada City", "sedan": 55, "hiace": 75, "coaster": 140, "source": "zone", "estimated": true, "base": "Al Quseir<->Hurghada"}, {"from": "Al Quseir", "to": "Hurghada Hotels", "sedan": 55, "hiace": 75, "coaster": 140, "source": "zone", "estimated": true, "base": "Al Quseir<->Hurghada"}, {"from": "Alexandria", "to": "Alexandria Airport", "sedan": 25, "hiace": 30, "coaster": 40, "source": "estimate", "estimated": true}, {"from": "Alexandria", "to": "Hurghada Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria", "to": "Hurghada City", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria", "to": "Hurghada Hotels", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria", "to": "Safaga", "sedan": 220, "hiace": 320, "coaster": 520, "source": "mirror", "estimated": false}, {"from": "Alexandria Airport", "to": "Al Quseir", "sedan": 240, "hiace": 350, "coaster": 500, "source": "estimate", "estimated": true, "base": "Alexandria<->Al Quseir"}, {"from": "Alexandria Airport", "to": "Alexandria", "sedan": 25, "hiace": 30, "coaster": 40, "source": "estimate", "estimated": true}, {"from": "Alexandria Airport", "to": "Aswan", "sedan": 260, "hiace": 375, "coaster": 575, "source": "estimate", "estimated": true, "base": "Alexandria<->Aswan"}, {"from": "Alexandria Airport", "to": "Cairo", "sedan": 70, "hiace": 100, "coaster": 150, "source": "estimate", "estimated": true, "base": "Alexandria<->Cairo"}, {"from": "Alexandria Airport", "to": "El Gouna", "sedan": 180, "hiace": 210, "coaster": 330, "source": "estimate", "estimated": true, "base": "Alexandria<->El Gouna"}, {"from": "Alexandria Airport", "to": "Fayoum", "sedan": 135, "hiace": 210, "coaster": 420, "source": "estimate", "estimated": true, "base": "Alexandria<->Fayoum"}, {"from": "Alexandria Airport", "to": "Hurghada", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria Airport", "to": "Hurghada Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria Airport", "to": "Hurghada City", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria Airport", "to": "Hurghada Hotels", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Alexandria Airport", "to": "Luxor", "sedan": 210, "hiace": 310, "coaster": 510, "source": "estimate", "estimated": true, "base": "Alexandria<->Luxor"}, {"from": "Alexandria Airport", "to": "Makadi Bay", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Makadi Bay"}, {"from": "Alexandria Airport", "to": "Marsa Alam", "sedan": 260, "hiace": 375, "coaster": 575, "source": "estimate", "estimated": true, "base": "Alexandria<->Marsa Alam"}, {"from": "Alexandria Airport", "to": "Sahl Hasheesh", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Sahl Hasheesh"}, {"from": "Alexandria Airport", "to": "Sharm El Sheikh", "sedan": 250, "hiace": 350, "coaster": 500, "source": "estimate", "estimated": true, "base": "Alexandria<->Sharm El Sheikh"}, {"from": "Alexandria Airport", "to": "Soma Bay", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Soma Bay"}, {"from": "Aswan", "to": "Alexandria", "sedan": 260, "hiace": 375, "coaster": 575, "source": "mirror", "estimated": false}, {"from": "Aswan", "to": "Alexandria Airport", "sedan": 260, "hiace": 375, "coaster": 575, "source": "estimate", "estimated": true, "base": "Alexandria<->Aswan"}, {"from": "Aswan", "to": "Hurghada", "sedan": 130, "hiace": 210, "coaster": 350, "source": "mirror", "estimated": false}, {"from": "Aswan", "to": "Hurghada Airport", "sedan": 130, "hiace": 210, "coaster": 350, "source": "zone", "estimated": true, "base": "Aswan<->Hurghada"}, {"from": "Aswan", "to": "Hurghada City", "sedan": 130, "hiace": 210, "coaster": 350, "source": "zone", "estimated": true, "base": "Aswan<->Hurghada"}, {"from": "Cairo", "to": "Alexandria Airport", "sedan": 70, "hiace": 100, "coaster": 150, "source": "estimate", "estimated": true, "base": "Alexandria<->Cairo"}, {"from": "Cairo", "to": "Hurghada Airport", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "Cairo", "to": "Hurghada City", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "Cairo", "to": "Hurghada Hotels", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "El Gouna", "to": "Alexandria Airport", "sedan": 180, "hiace": 210, "coaster": 330, "source": "estimate", "estimated": true, "base": "Alexandria<->El Gouna"}, {"from": "El Gouna", "to": "Hurghada", "sedan": 17, "hiace": 24, "coaster": 35, "source": "zone", "estimated": true, "base": "El Gouna<->Hurghada City"}, {"from": "El Gouna", "to": "Hurghada Hotels", "sedan": 17, "hiace": 24, "coaster": 35, "source": "zone", "estimated": true, "base": "El Gouna<->Hurghada City"}, {"from": "Fayoum", "to": "Alexandria Airport", "sedan": 135, "hiace": 210, "coaster": 420, "source": "estimate", "estimated": true, "base": "Alexandria<->Fayoum"}, {"from": "Fayoum", "to": "Hurghada", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Fayoum", "to": "Hurghada Airport", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Fayoum", "to": "Hurghada City", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Hurghada", "to": "Al Quseir", "sedan": 55, "hiace": 75, "coaster": 140, "source": "mirror", "estimated": false}, {"from": "Hurghada", "to": "Alexandria Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada", "to": "El Gouna", "sedan": 17, "hiace": 24, "coaster": 35, "source": "zone", "estimated": true, "base": "El Gouna<->Hurghada City"}, {"from": "Hurghada", "to": "Fayoum", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Hurghada", "to": "Hurghada Airport", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada", "to": "Hurghada City", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada", "to": "Hurghada Hotels", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada", "to": "Makadi Bay", "sedan": 17, "hiace": 24, "coaster": 50, "source": "zone", "estimated": true, "base": "Makadi Bay<->Hurghada City"}, {"from": "Hurghada", "to": "Marsa Alam", "sedan": 60, "hiace": 80, "coaster": 90, "source": "zone", "estimated": true, "base": "Marsa Alam<->Hurghada Hotels"}, {"from": "Hurghada", "to": "Safaga", "sedan": 19, "hiace": 27, "coaster": 29, "source": "zone", "estimated": true, "base": "Safaga<->Hurghada City"}, {"from": "Hurghada", "to": "Sahl Hasheesh", "sedan": 18, "hiace": 23, "coaster": 25, "source": "zone", "estimated": true, "base": "Sahl Hasheesh<->Hurghada Hotels"}, {"from": "Hurghada Airport", "to": "Alexandria", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada Airport", "to": "Alexandria Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada Airport", "to": "Aswan", "sedan": 130, "hiace": 210, "coaster": 350, "source": "zone", "estimated": true, "base": "Aswan<->Hurghada"}, {"from": "Hurghada Airport", "to": "Cairo", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "Hurghada Airport", "to": "Fayoum", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Hurghada Airport", "to": "Hurghada", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada Airport", "to": "Hurghada City", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada Airport", "to": "Luxor", "sedan": 110, "hiace": 150, "coaster": 230, "source": "zone", "estimated": true, "base": "Luxor<->Hurghada"}, {"from": "Hurghada Airport", "to": "Sharm El Sheikh", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Sharm El Sheikh<->Hurghada"}, {"from": "Hurghada City", "to": "Al Quseir", "sedan": 55, "hiace": 75, "coaster": 140, "source": "zone", "estimated": true, "base": "Al Quseir<->Hurghada"}, {"from": "Hurghada City", "to": "Alexandria", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada City", "to": "Alexandria Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada City", "to": "Aswan", "sedan": 130, "hiace": 210, "coaster": 350, "source": "zone", "estimated": true, "base": "Aswan<->Hurghada"}, {"from": "Hurghada City", "to": "Cairo", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "Hurghada City", "to": "Fayoum", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Fayoum<->Hurghada Hotels"}, {"from": "Hurghada City", "to": "Hurghada", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada City", "to": "Hurghada Airport", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada City", "to": "Hurghada Hotels", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada City", "to": "Luxor", "sedan": 110, "hiace": 150, "coaster": 230, "source": "zone", "estimated": true, "base": "Luxor<->Hurghada"}, {"from": "Hurghada City", "to": "Makadi Bay", "sedan": 17, "hiace": 24, "coaster": 50, "source": "mirror", "estimated": false}, {"from": "Hurghada City", "to": "Safaga", "sedan": 19, "hiace": 27, "coaster": 29, "source": "mirror", "estimated": false}, {"from": "Hurghada City", "to": "Sharm El Sheikh", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Sharm El Sheikh<->Hurghada"}, {"from": "Hurghada City", "to": "Soma Bay", "sedan": 22, "hiace": 28, "coaster": 50, "source": "zone", "estimated": true, "base": "Soma Bay<->Hurghada"}, {"from": "Hurghada Hotels", "to": "Al Quseir", "sedan": 55, "hiace": 75, "coaster": 140, "source": "zone", "estimated": true, "base": "Al Quseir<->Hurghada"}, {"from": "Hurghada Hotels", "to": "Alexandria", "sedan": 200, "hiace": 230, "coaster": 310, "source": "zone", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada Hotels", "to": "Alexandria Airport", "sedan": 200, "hiace": 230, "coaster": 310, "source": "estimate", "estimated": true, "base": "Alexandria<->Hurghada"}, {"from": "Hurghada Hotels", "to": "Aswan", "sedan": 130, "hiace": 210, "coaster": 350, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Cairo", "sedan": 130, "hiace": 170, "coaster": 290, "source": "zone", "estimated": true, "base": "Cairo<->Hurghada"}, {"from": "Hurghada Hotels", "to": "El Gouna", "sedan": 17, "hiace": 24, "coaster": 35, "source": "zone", "estimated": true, "base": "El Gouna<->Hurghada City"}, {"from": "Hurghada Hotels", "to": "Fayoum", "sedan": 175, "hiace": 250, "coaster": 500, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Hurghada", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada Hotels", "to": "Hurghada Airport", "sedan": 15, "hiace": 18, "coaster": 15, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Hurghada City", "sedan": 15, "hiace": 18, "coaster": 20, "source": "estimate", "estimated": true}, {"from": "Hurghada Hotels", "to": "Luxor", "sedan": 110, "hiace": 150, "coaster": 230, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Makadi Bay", "sedan": 17, "hiace": 24, "coaster": 50, "source": "zone", "estimated": true, "base": "Makadi Bay<->Hurghada City"}, {"from": "Hurghada Hotels", "to": "Marsa Alam", "sedan": 60, "hiace": 80, "coaster": 90, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Safaga", "sedan": 19, "hiace": 27, "coaster": 29, "source": "zone", "estimated": true, "base": "Safaga<->Hurghada City"}, {"from": "Hurghada Hotels", "to": "Sahl Hasheesh", "sedan": 18, "hiace": 23, "coaster": 25, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Sharm El Sheikh", "sedan": 175, "hiace": 250, "coaster": 500, "source": "mirror", "estimated": false}, {"from": "Hurghada Hotels", "to": "Soma Bay", "sedan": 22, "hiace": 28, "coaster": 50, "source": "zone", "estimated": true, "base": "Soma Bay<->Hurghada"}, {"from": "Luxor", "to": "Alexandria Airport", "sedan": 210, "hiace": 310, "coaster": 510, "source": "estimate", "estimated": true, "base": "Alexandria<->Luxor"}, {"from": "Luxor", "to": "Hurghada", "sedan": 110, "hiace": 150, "coaster": 230, "source": "mirror", "estimated": false}, {"from": "Luxor", "to": "Hurghada Airport", "sedan": 110, "hiace": 150, "coaster": 230, "source": "zone", "estimated": true, "base": "Luxor<->Hurghada"}, {"from": "Luxor", "to": "Hurghada City", "sedan": 110, "hiace": 150, "coaster": 230, "source": "zone", "estimated": true, "base": "Luxor<->Hurghada"}, {"from": "Makadi Bay", "to": "Alexandria Airport", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Makadi Bay"}, {"from": "Makadi Bay", "to": "Fayoum", "sedan": 270, "hiace": 340, "coaster": 480, "source": "mirror", "estimated": false}, {"from": "Makadi Bay", "to": "Hurghada", "sedan": 17, "hiace": 24, "coaster": 50, "source": "zone", "estimated": true, "base": "Makadi Bay<->Hurghada City"}, {"from": "Makadi Bay", "to": "Hurghada Hotels", "sedan": 17, "hiace": 24, "coaster": 50, "source": "zone", "estimated": true, "base": "Makadi Bay<->Hurghada City"}, {"from": "Makadi Bay", "to": "Safaga", "sedan": 20, "hiace": 25, "coaster": 55, "source": "mirror", "estimated": false}, {"from": "Marsa Alam", "to": "Alexandria Airport", "sedan": 260, "hiace": 375, "coaster": 575, "source": "estimate", "estimated": true, "base": "Alexandria<->Marsa Alam"}, {"from": "Marsa Alam", "to": "Fayoum", "sedan": 260, "hiace": 325, "coaster": 650, "source": "mirror", "estimated": false}, {"from": "Marsa Alam", "to": "Hurghada", "sedan": 60, "hiace": 80, "coaster": 90, "source": "zone", "estimated": true, "base": "Marsa Alam<->Hurghada Hotels"}, {"from": "Marsa Alam", "to": "Hurghada Airport", "sedan": 55, "hiace": 75, "coaster": 140, "source": "mirror", "estimated": false}, {"from": "Marsa Alam", "to": "Hurghada City", "sedan": 60, "hiace": 80, "coaster": 90, "source": "mirror", "estimated": false}, {"from": "Marsa Alam", "to": "Sahl Hasheesh", "sedan": 55, "hiace": 80, "coaster": 110, "source": "mirror", "estimated": false}, {"from": "Safaga", "to": "Alexandria Airport", "sedan": 220, "hiace": 320, "coaster": 520, "source": "mirror", "estimated": false}, {"from": "Safaga", "to": "Fayoum", "sedan": 275, "hiace": 350, "coaster": 500, "source": "mirror", "estimated": false}, {"from": "Safaga", "to": "Hurghada", "sedan": 19, "hiace": 27, "coaster": 29, "source": "zone", "estimated": true, "base": "Safaga<->Hurghada City"}, {"from": "Safaga", "to": "Hurghada Hotels", "sedan": 19, "hiace": 27, "coaster": 29, "source": "zone", "estimated": true, "base": "Safaga<->Hurghada City"}, {"from": "Safaga", "to": "Sahl Hasheesh", "sedan": 50, "hiace": 80, "coaster": 95, "source": "mirror", "estimated": false}, {"from": "Sahl Hasheesh", "to": "Al Quseir", "sedan": 45, "hiace": 55, "coaster": 65, "source": "mirror", "estimated": false}, {"from": "Sahl Hasheesh", "to": "Alexandria", "sedan": 230, "hiace": 340, "coaster": 540, "source": "mirror", "estimated": false}, {"from": "Sahl Hasheesh", "to": "Alexandria Airport", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Sahl Hasheesh"}, {"from": "Sahl Hasheesh", "to": "Hurghada", "sedan": 18, "hiace": 23, "coaster": 25, "source": "zone", "estimated": true, "base": "Sahl Hasheesh<->Hurghada Hotels"}, {"from": "Sahl Hasheesh", "to": "Hurghada City", "sedan": 18, "hiace": 23, "coaster": 25, "source": "mirror", "estimated": false}, {"from": "Sahl Hasheesh", "to": "Sharm El Sheikh", "sedan": 275, "hiace": 375, "coaster": 650, "source": "mirror", "estimated": false}, {"from": "Sharm El Sheikh", "to": "Al Quseir", "sedan": 250, "hiace": 350, "coaster": 500, "source": "mirror", "estimated": false}, {"from": "Sharm El Sheikh", "to": "Alexandria Airport", "sedan": 250, "hiace": 350, "coaster": 500, "source": "estimate", "estimated": true, "base": "Alexandria<->Sharm El Sheikh"}, {"from": "Sharm El Sheikh", "to": "Aswan", "sedan": 400, "hiace": 600, "coaster": 900, "source": "mirror", "estimated": false}, {"from": "Sharm El Sheikh", "to": "Hurghada", "sedan": 175, "hiace": 250, "coaster": 500, "source": "mirror", "estimated": false}, {"from": "Sharm El Sheikh", "to": "Hurghada Airport", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Sharm El Sheikh<->Hurghada"}, {"from": "Sharm El Sheikh", "to": "Hurghada City", "sedan": 175, "hiace": 250, "coaster": 500, "source": "zone", "estimated": true, "base": "Sharm El Sheikh<->Hurghada"}, {"from": "Soma Bay", "to": "Al Quseir", "sedan": 35, "hiace": 45, "coaster": 55, "source": "mirror", "estimated": false}, {"from": "Soma Bay", "to": "Alexandria Airport", "sedan": 230, "hiace": 340, "coaster": 540, "source": "estimate", "estimated": true, "base": "Alexandria<->Soma Bay"}, {"from": "Soma Bay", "to": "Hurghada Airport", "sedan": 22, "hiace": 28, "coaster": 50, "source": "mirror", "estimated": false}, {"from": "Soma Bay", "to": "Hurghada City", "sedan": 22, "hiace": 28, "coaster": 50, "source": "zone", "estimated": true, "base": "Soma Bay<->Hurghada"}, {"from": "Soma Bay", "to": "Hurghada Hotels", "sedan": 22, "hiace": 28, "coaster": 50, "source": "zone", "estimated": true, "base": "Soma Bay<->Hurghada"}]</script></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Farida Tours</span>
+      <h2>Why book with Farida?</h2>
     </div>
     <div class="why-grid">
-      <div class="why-card reveal"><h3>Hurghada Airport Transfer Guide</h3><p>Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.</p><p><a href="/guides/hurghada-airport-transfer-guide/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Giftun Island vs Orange Bay</h3><p>Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.</p><p><a href="/guides/giftun-vs-orange-bay/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Best Time to Visit Hurghada</h3><p>Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.</p><p><a href="/guides/best-time-to-visit-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Cairo in one day from Hurghada</h3><p>The pyramids and the Grand Egyptian Museum in one long, unforgettable day.</p><p><a href="/guides/cairo-in-one-day-from-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Luxor in one day from Hurghada</h3><p>Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.</p><p><a href="/guides/luxor-in-one-day-from-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Best months to visit Hurghada</h3><p>Warm sea, kind sun and calm water — here is how the year feels.</p><p><a href="/guides/best-months-to-visit-hurghada/">Read the guide →</a></p></div>
+      <article class="why reveal"><div class="icon">🏨</div><h3>Hotel pickup included</h3><p>Every trip starts at your hotel door in the Hurghada area — no meeting points, no taxis.</p></article>
+      <article class="why reveal"><div class="icon">✈️</div><h3>Flight tracked, driver waiting</h3><p>Give us your flight number and your driver follows delays, with 60 minutes free waiting after landing.</p></article>
+      <article class="why reveal"><div class="icon">💶</div><h3>Price before you ride</h3><p>Instant transfer prices per vehicle, in euros and pounds together. No surprises at the kerb.</p></article>
+      <article class="why reveal"><div class="icon">🌐</div><h3>10 languages</h3><p>Book in your own language — the site and Farida herself speak ten, and detect yours automatically.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="steps-wrap">
+  <div class="container">
+    <div class="steps">
+      <div class="section-head reveal">
+        <span class="eyebrow">Farida Tours</span>
+        <h2>Booking takes one message</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal"><div class="step-num">1</div><h3>Pick your trip or transfer</h3><p>Choose from all 38 trips, or price your transfer instantly per vehicle.</p></div>
+        <div class="step reveal"><div class="step-num">2</div><h3>Tell Farida the details</h3><p>Date, hotel and how many people — by voice or typing, in your language.</p></div>
+        <div class="step reveal"><div class="step-num">3</div><h3>Confirm on WhatsApp</h3><p>Your booking arrives as one ready message. Hotel pickup is included.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -314,29 +524,24 @@
   </div>
 </section>
 
-<section>
+<section id="guides">
   <div class="container">
     <div class="section-head reveal">
-      <h2>What our guests say</h2>
-      <p>No reviews yet — be the first to share your trip.</p>
+      <span class="eyebrow">Hurghada guides</span>
+      <h2>Plan the big days</h2>
+      <p>Cairo, Luxor and when to come — the three questions every Hurghada visitor asks.</p>
     </div>
-    <p style="text-align:center"><a class="btn" href="https://www.google.com/maps/search/Farida+Tours+Hurghada" target="_blank" rel="noopener">See all reviews on Google →</a></p>
-    <p class="muted" style="text-align:center">Google Maps search — Farida Tours has no Google Business Profile yet, so no reviews can be shown here. No ratings or testimonials on this page are real until that listing exists.</p>
+    <div class="guide-grid"><article class="guide reveal"><img src="/assets/photos/trip-transfer-1.jpg" alt="Hurghada Airport Transfer Guide" loading="lazy"><div class="guide-in"><h3>Hurghada Airport Transfer Guide</h3><p>Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.</p><p><a class="btn small" href="/guides/hurghada-airport-transfer-guide/">Read the guide →</a> <a class="btn gold small" href="/transfers/">Book a transfer →</a></p></div></article><article class="guide reveal"><img src="/assets/photos/trip-giftun-1.jpg" alt="Giftun Island vs Orange Bay" loading="lazy"><div class="guide-in"><h3>Giftun Island vs Orange Bay</h3><p>Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.</p><p><a class="btn small" href="/guides/giftun-vs-orange-bay/">Read the guide →</a> <a class="btn gold small" href="/trips/#sea">See sea trips →</a></p></div></article><article class="guide reveal"><img src="/assets/photos/hero-sunset-1.jpg" alt="Best Time to Visit Hurghada" loading="lazy"><div class="guide-in"><h3>Best Time to Visit Hurghada</h3><p>Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.</p><p><a class="btn small" href="/guides/best-time-to-visit-hurghada/">Read the guide →</a> <a class="btn gold small" href="/trips/">See all trips →</a></p></div></article><article class="guide reveal"><img src="/assets/photos/trip-cairo-1.jpg" alt="Cairo in one day from Hurghada" loading="lazy"><div class="guide-in"><h3>Cairo in one day from Hurghada</h3><p>The pyramids and the Grand Egyptian Museum in one long, unforgettable day.</p><p><a class="btn small" href="/guides/cairo-in-one-day-from-hurghada/">Read the guide →</a> <a class="btn gold small" href="/trips/#cairo">See Cairo trips →</a></p></div></article><article class="guide reveal"><img src="/assets/photos/trip-luxor-1.jpg" alt="Luxor in one day from Hurghada" loading="lazy"><div class="guide-in"><h3>Luxor in one day from Hurghada</h3><p>Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.</p><p><a class="btn small" href="/guides/luxor-in-one-day-from-hurghada/">Read the guide →</a> <a class="btn gold small" href="/trips/#luxor">See Luxor trips →</a></p></div></article><article class="guide reveal"><img src="/assets/photos/hero-beach-1.jpg" alt="Best months to visit Hurghada" loading="lazy"><div class="guide-in"><h3>Best months to visit Hurghada</h3><p>Warm sea, kind sun and calm water — here is how the year feels.</p><p><a class="btn small" href="/guides/best-months-to-visit-hurghada/">Read the guide →</a> <a class="btn gold small" href="/trips/#sea">See sea trips →</a></p></div></article></div>
   </div>
 </section>
 
-<section>
-  <div class="container">
+<section id="faq">
+  <div class="container" style="max-width:820px">
     <div class="section-head reveal">
-      <h2>Find Farida Tours</h2>
-      <p>Find us in Hurghada — full address coming soon.</p>
+      <span class="eyebrow">FAQ</span>
+      <h2>Good questions, straight answers</h2>
     </div>
-    <p style="text-align:center">
-      <a class="btn small" href="https://www.getyourguide.com/s/?q=Farida+Tours+Hurghada" target="_blank" rel="noopener">GetYourGuide</a>
-      <a class="btn small" href="https://www.viator.com/searchResults/all?text=Farida+Tours+Hurghada" target="_blank" rel="noopener">Viator</a>
-      <a class="btn small" href="https://www.google.com/maps/search/Farida+Tours+Hurghada" target="_blank" rel="noopener">Google Maps</a>
-    </p>
-    <p class="muted" style="text-align:center">Links go to platform searches — Farida Tours is not yet listed on GetYourGuide or Viator, and has no Google Maps listing yet.</p>
+    <div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a0">How do I book a trip?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a0" hidden><p>Pick a trip on the site and tap the WhatsApp button. Tell us the trip, the date and how many people are coming, and we will confirm your booking on WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1">Is hotel pickup included?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a1" hidden><p>Yes. Every trip includes pickup from your hotel in the Hurghada area. Tell us your hotel name when you book on WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2">Can I cancel for free?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a2" hidden><p>Yes. You can cancel free of charge up to 24 hours before the trip starts. This is the Farida Tours cancellation policy.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3">How do I pay?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a3" hidden><p>You pay on the day of your trip, in cash or by card. Payment details are confirmed when you book.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4">Which languages do you speak?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a4" hidden><p>Our team speaks English, Arabic, German, Russian and more. Tell us your language when you book on WhatsApp and we will do our best to match you with the right guide.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5">Can children join the trips?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a5" hidden><p>Yes, children are welcome on most trips. Tell us the ages of your children when you book on WhatsApp and we will advise you on the best trip for your family.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6">What should I bring?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a6" hidden><p>Bring sun protection, a hat, swimwear and a towel for sea trips, and comfortable shoes for city and temple trips. We will tell you exactly what to bring for your trip when you book.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a7">Do you offer airport transfers?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a7" hidden><p>Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a8">Can I reserve free and pay on the day?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a8" hidden><p>That is the plan: reserve now, pay cash or card at pickup. Farida is confirming this — ask on WhatsApp before you book.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a9">What is the child price?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a9" hidden><p>Child rates are being confirmed. Tell us your children&#x27;s ages when you book and we will quote the child price before you confirm.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a10">What if the sea is too rough?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a10" hidden><p>The plan is a free move to another day for sea trips when the sea is too rough. Farida is confirming this promise.</p></div></div>
   </div>
 </section>
 
@@ -366,41 +571,23 @@
     </div>
   </div>
 </section>
-
-<section>
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>Transfers</h2>
-      <p>Transfer price calculator — Round trips cost double minus 10%.</p>
-    </div>
-    <div class="trips-grid">
-      <div class="trip-card reveal"><div class="route-photo" style="aspect-ratio:16/9;overflow:hidden"><img src="/assets/photos/trip-transfer-1.jpg" alt="Transfer" style="width:100%;height:100%;object-fit:cover"></div></div><div class="trip-card reveal"><div class="route-photo" style="aspect-ratio:16/9;overflow:hidden"><img src="/assets/photos/trip-transfer-2.jpg" alt="Transfer" style="width:100%;height:100%;object-fit:cover"></div></div><div class="trip-card reveal"><div class="route-photo" style="aspect-ratio:16/9;overflow:hidden"><img src="/assets/photos/trip-transfer-3.jpg" alt="Transfer" style="width:100%;height:100%;object-fit:cover"></div></div>
-    </div>
-    <p style="text-align:center;margin-top:28px"><a class="btn" href="/transfers/">Book your transfer →</a></p>
-  </div>
-</section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div>
-      <a class="brand" href="/">Farida <b>Tours</b></a>
-      <p>Farida Tours is your local team in Hurghada. Sea trips, Cairo, Luxor, desert safaris and airport transfers — all booked simply on WhatsApp, with hotel pickup included.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
+        <p>Farida Tours is your local team in Hurghada. Sea trips, Cairo, Luxor, desert safaris and airport transfers — all booked simply on WhatsApp, with hotel pickup included.</p>
+      </div>
+      <div>
+        <h3>Find Farida Tours</h3>
+        <p>Find us in Hurghada — full address coming soon.</p>
+        <p><button class="btn gold" type="button" data-open-concierge>Ask Farida</button>
+        <a class="btn" href="/contact/">Contact</a></p>
+      </div>
     </div>
-    <div>
-      <h3>Contact</h3>
-      <p><a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21">WhatsApp</a></p>
-      <p>Hurghada, Egypt</p>
-    </div>
-    <div>
-      <h3>Trips</h3>
-      <p><a href="/trips/">Our trips</a><br>
-      <a href="/transfers/">Transfers</a><br>
-      <a href="/faq/">FAQ</a></p>
-      <h3>Hurghada guides</h3>
-      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br><a href="/guides/cairo-in-one-day-from-hurghada/">Cairo in one day from Hurghada</a><br><a href="/guides/luxor-in-one-day-from-hurghada/">Luxor in one day from Hurghada</a><br><a href="/guides/best-months-to-visit-hurghada/">Best months to visit Hurghada</a><br></p>
-    </div>
+    <div class="fine"><span>© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></span><span>Draft prices — WhatsApp number to be added</span></div>
   </div>
-  <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 <button class="wa-fab" id="waFab" type="button" aria-label="Book on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>
