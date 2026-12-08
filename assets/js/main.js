@@ -686,9 +686,28 @@
   /* ---------- back to top ---------- */
   var btt = $('#backToTop');
   if (btt) {
-    window.addEventListener('scroll', function () {
-      btt.classList.toggle('show', window.scrollY > 600);
-    }, { passive: true });
+    var bttIdleTimer = null;
+    /* On phones the button must never cover text while the user is
+       scrolling: hide it during scroll, show it (small + faint, see
+       CSS) only once scrolling has stopped for a second. Desktop
+       behaviour is unchanged. */
+    var bttNarrow = function () {
+      return window.matchMedia ? window.matchMedia('(max-width: 600px)').matches : false;
+    };
+    var bttUpdate = function () {
+      var show = window.scrollY > 600;
+      btt.classList.toggle('show', show);
+      if (show && bttNarrow()) {
+        btt.classList.remove('btt-idle');
+        if (bttIdleTimer) window.clearTimeout(bttIdleTimer);
+        bttIdleTimer = window.setTimeout(function () { btt.classList.add('btt-idle'); }, 1000);
+      } else {
+        if (bttIdleTimer) window.clearTimeout(bttIdleTimer);
+        btt.classList.add('btt-idle');
+      }
+    };
+    window.addEventListener('scroll', bttUpdate, { passive: true });
+    bttUpdate();
     btt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }
 
