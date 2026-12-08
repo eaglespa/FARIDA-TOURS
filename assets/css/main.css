@@ -199,6 +199,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sea);outline-off
 .site-footer a{color:#9fd8e8}
 .site-footer .brand{color:#fff}
 .site-footer .fine{border-top:1px solid rgba(255,255,255,.15);padding:16px 20px;text-align:center;font-size:.85rem;color:#9fb8c2}
+.site-footer .fine .credit{position:relative;cursor:pointer;color:#fff;border-bottom:1px dotted #9fb8c2}
+.site-footer .fine .credit-nums{display:none;position:absolute;bottom:140%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#0b2233;color:#fff;padding:8px 12px;border-radius:8px;font-size:.85rem;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:5}
+.site-footer .fine .credit-nums a{color:#9fd8e8;text-decoration:none}
+.site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums{display:block}
 
 /* ---------- floating bits ---------- */
 .back-to-top{position:fixed;bottom:96px;inset-inline-end:18px;z-index:90;width:44px;height:44px;border-radius:50%;
