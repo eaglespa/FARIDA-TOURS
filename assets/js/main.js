@@ -147,27 +147,39 @@
 
   /* ---------- animated counters ---------- */
   var counters = $$('[data-count]');
-  if (counters.length && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        cio.unobserve(en.target);
-        var target = parseInt(en.target.getAttribute('data-count'), 10) || 0;
-        var start = null, dur = 1100;
-        function step(ts) {
-          if (!start) start = ts;
-          var p = Math.min((ts - start) / dur, 1);
-          en.target.textContent = Math.round(target * (0.2 + 0.8 * p * (2 - p) / 1.0 * 1) * 1) >= target
-            ? String(target) : String(Math.round(target * p));
-          if (p < 1) window.requestAnimationFrame(step);
-          else en.target.textContent = String(target);
-        }
-        window.requestAnimationFrame(step);
+  function runCounter(el) {
+    if (el.getAttribute('data-done')) return;
+    el.setAttribute('data-done', '1');
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var start = null, dur = 1100;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 2);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) window.requestAnimationFrame(step);
+      else el.textContent = String(target);
+    }
+    window.requestAnimationFrame(step);
+  }
+  if (counters.length) {
+    if ('IntersectionObserver' in window) {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { cio.unobserve(en.target); runCounter(en.target); }
+        });
+      }, { threshold: 0.15 });
+      counters.forEach(function (el) { cio.observe(el); });
+    } else {
+      counters.forEach(runCounter);
+    }
+    /* Safety net: never leave a counter stuck at 0 — if the observer
+       never fires for any reason, fill the number in anyway. */
+    window.setTimeout(function () {
+      counters.forEach(function (el) {
+        if (el.textContent === '0') runCounter(el);
       });
-    }, { threshold: 0.4 });
-    counters.forEach(function (el) { cio.observe(el); });
-  } else {
-    counters.forEach(function (el) { el.textContent = el.getAttribute('data-count'); });
+    }, 2500);
   }
 
   /* ---------- mobile menu ---------- */
