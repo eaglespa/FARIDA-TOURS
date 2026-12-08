@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it" dir="ltr" data-theme="light">
+<html lang="it" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le nostre escursioni — Farida Tours</title>
-<meta name="description" content="Dal Mar Rosso alle piramidi — ogni escursione inizia alla porta del tuo hotel.">
+<meta name="description" content="Cerca ogni escursione Farida — mare, Il Cairo, Luxor, Assuan, Marsa Alam, deserto e Hurghada — con il prezzo prima di prenotare.">
 <link rel="canonical" href="https://faridatours.com/it/trips/">
 <link rel="alternate" hreflang="en" href="https://faridatours.com/trips/">
   <link rel="alternate" hreflang="ar" href="https://faridatours.com/ar/trips/">
@@ -20,624 +20,647 @@
 <meta property="og:site_name" content="Farida Tours">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Le nostre escursioni — Farida Tours">
-<meta property="og:description" content="Dal Mar Rosso alle piramidi — ogni escursione inizia alla porta del tuo hotel.">
+<meta property="og:description" content="Cerca ogni escursione Farida — mare, Il Cairo, Luxor, Assuan, Marsa Alam, deserto e Hurghada — con il prezzo prima di prenotare.">
 <meta property="og:url" content="https://faridatours.com/it/trips/">
 <meta property="og:locale" content="it">
 <meta property="og:image" content="https://faridatours.com/assets/photos/hero-marina-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Le nostre escursioni — Farida Tours">
-<meta name="twitter:description" content="Dal Mar Rosso alle piramidi — ogni escursione inizia alla porta del tuo hotel.">
+<meta name="twitter:description" content="Cerca ogni escursione Farida — mare, Il Cairo, Luxor, Assuan, Marsa Alam, deserto e Hurghada — con il prezzo prima di prenotare.">
 <meta name="twitter:image" content="https://faridatours.com/assets/photos/hero-marina-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{var t=localStorage.getItem('farida-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
+<div class="utility">
+  <div class="container utility-in">
+    <span class="u-items">
+      <span>☀️ <span>Meteo a Hurghada</span> <b id="wxStripTemp"></b> · <span id="wxStripHiLo"></span></span>
+      <span>€1 = <b>E£ 58.68</b></span>
+      <span>$1 = <b>E£ 54.00</b></span>
+      <span>£1 = <b>E£ 70.22</b></span>
+    </span>
+    <span class="u-right">
+      <label class="currency-wrap"><span>Prezzi in</span>
+        <select id="currencySelect" class="currency-select" aria-label="Prezzi in">
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="USD">$ USD</option>
+          <option value="EGP">E£ EGP</option>
+        </select>
+      </label>
+      <span class="currency-note">Istantanea · 8 dic 2026</span>
+    </span>
+  </div>
+</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="/it/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
+  <div class="container header-in">
+    <a class="brand" href="/it/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
-      <ul><li><a href="/it/">Home</a></li><li><a href="/it/trips/" aria-current="page">Escursioni</a></li><li><a href="/it/transfers/">Trasferimenti</a></li><li><a href="/it/about/">Chi siamo</a></li><li><a href="/it/faq/">FAQ</a></li><li><a href="/it/contact/">Contatti</a></li></ul>
+      <ul><li><a href="/it/trips/" aria-current="page">Escursioni</a></li><li><a href="/it/transfers/">Trasferimenti</a></li><li><a href="/it/#today">Oggi</a></li><li><a href="/it/about/">Chi siamo</a></li><li><a href="/it/guides/">Guide</a></li><li><a href="/it/faq/">FAQ</a></li><li><a href="/it/contact/">Contatti</a></li></ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false"
+      <select class="lang-select" id="langSelect" aria-label="Scegli la tua lingua"><option value="/trips/">English</option><option value="/ar/trips/">العربية</option><option value="/de/trips/">Deutsch</option><option value="/ru/trips/">Русский</option><option value="/fr/trips/">Français</option><option value="/it/trips/" selected>Italiano</option><option value="/pl/trips/">Polski</option><option value="/nl/trips/">Nederlands</option><option value="/es/trips/">Español</option><option value="/cs/trips/">Čeština</option></select>
+      <button class="theme-toggle theme-key" type="button" aria-pressed="true"
         data-dark-label="Scuro" data-light-label="Chiaro"
-        aria-label="Toggle theme"><span class="theme-icon">🌙</span> <span class="theme-label">Scuro</span></button>
+        aria-label="Toggle theme"><span class="theme-label">Chiaro</span><span class="track"><span class="theme-icon knob">🌙</span></span></button>
+      <button class="btn gold header-ask" type="button" data-open-concierge>Chiedi a Farida</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
-  </div>
-  <div class="container header-sub"><div class="lang-switch"><span>Scegli la tua lingua:</span> <a href="/trips/" hreflang="en">English</a> <a href="/ar/trips/" hreflang="ar">العربية</a> <a href="/de/trips/" hreflang="de">Deutsch</a> <a href="/ru/trips/" hreflang="ru">Русский</a> <a href="/fr/trips/" hreflang="fr">Français</a> <a href="/it/trips/" hreflang="it" aria-current="true">Italiano</a> <a href="/pl/trips/" hreflang="pl">Polski</a> <a href="/nl/trips/" hreflang="nl">Nederlands</a> <a href="/es/trips/" hreflang="es">Español</a> <a href="/cs/trips/" hreflang="cs">Čeština</a></div>
-    <label class="currency-wrap"><span>Prezzi in</span>
-      <select id="currencySelect" aria-label="Prezzi in">
-        <option value="EUR">€ EUR</option>
-        <option value="GBP">£ GBP</option>
-        <option value="USD">$ USD</option>
-        <option value="EGP">E£ EGP</option>
-      </select>
-      <span class="currency-note">Istantanea · 8 dic 2026</span>
-    </label>
   </div>
 </header>
 <main id="main">
 <section>
   <div class="container">
-    <div class="section-head"><h1>Le nostre escursioni</h1>
-    <p>Dal Mar Rosso alle piramidi — ogni escursione inizia alla porta del tuo hotel.</p></div>
-    <div class="filters"><button type="button" data-filter="all" class="active">Escursioni</button><button type="button" data-filter="sea">Avventure in mare</button><button type="button" data-filter="cairo">Il Cairo</button><button type="button" data-filter="luxor">Luxor</button><button type="button" data-filter="aswan">Assuan</button><button type="button" data-filter="marsa-alam">Marsa Alam</button><button type="button" data-filter="desert">Safari nel deserto</button><button type="button" data-filter="hurghada">Divertimento a Hurghada</button></div>
+    <div class="section-head"><h1>Tutte le 38 escursioni, una lista</h1>
+    <p>Cerca ogni escursione Farida — mare, Il Cairo, Luxor, Assuan, Marsa Alam, deserto e Hurghada — con il prezzo prima di prenotare.</p>
+    <p><span class="draft-note">Prezzi provvisori — Farida confermerà</span></p></div>
+    <div class="filters"><button type="button" data-filter="all" class="active">Tutte</button><button type="button" data-filter="sea">Avventure in mare</button><button type="button" data-filter="cairo">Il Cairo</button><button type="button" data-filter="luxor">Luxor</button><button type="button" data-filter="aswan">Assuan</button><button type="button" data-filter="marsa-alam">Marsa Alam</button><button type="button" data-filter="desert">Safari nel deserto</button><button type="button" data-filter="hurghada">Divertimento a Hurghada</button></div>
+    <div class="trips-tools">
+      <input type="search" id="tripSearch" placeholder="Cerca escursioni… es. delfino, Il Cairo, quad" aria-label="Cerca escursioni… es. delfino, Il Cairo, quad">
+      <select id="tripSort" aria-label="Consigliate">
+        <option value="rec">Consigliate</option>
+        <option value="low">Prezzo: crescente</option>
+        <option value="high">Prezzo: decrescente</option>
+      </select>
+    </div>
+    <p class="muted" id="tripCount" data-format="{n} escursioni"></p>
+    <p class="muted" id="tripNoResults" hidden>Nessuna escursione corrisponde. Prova «mare» o «Il Cairo» — o chiedi a Farida.</p>
     <div class="trips-grid">
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-submarine-1.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy"><img src="/assets/photos/trip-submarine-2.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy"><img src="/assets/photos/trip-submarine-3.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="90">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-submarine-1.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy" class="active"><img src="/assets/photos/trip-submarine-2.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy"><img src="/assets/photos/trip-submarine-3.jpg" alt="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="90">€90</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/nefertari-luxury-sea-trip/">Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena</a></h3>
-    <div class="trip-meta"><span>Durata: Durata su richiesta</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">a persona</span><span class="egp" data-eur="90"></span></p>
+    <div class="card-meta"><span>Durata su richiesta</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Giro in sottomarino fino alle barriere coralline</li><li>Soste per lo snorkeling nel Mar Rosso</li><li>Cena a bordo</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Escursione%20di%20lusso%20in%20mare%20Nefertari%3A%20sottomarino%2C%20snorkeling%20e%20cena%0APrice%20from%3A%20%E2%82%AC90">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/nefertari-luxury-sea-trip/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="90"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Escursione%20di%20lusso%20in%20mare%20Nefertari%3A%20sottomarino%2C%20snorkeling%20e%20cena%0APrice%20from%3A%20EUR%2090%20a%20persona" data-wa-trip="Escursione di lusso in mare Nefertari: sottomarino, snorkeling e cena" data-wa-eur="90" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/nefertari-luxury-sea-trip/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/hero-giftun-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy"><img src="/assets/photos/hero-marina-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy"><img src="/assets/photos/hero-beach-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="200">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/hero-giftun-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy" class="active"><img src="/assets/photos/hero-marina-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy"><img src="/assets/photos/hero-beach-1.jpg" alt="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="200">€200</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/elite-vip-yacht/">Yacht VIP Elite: esperienza di lusso nel Mar Rosso</a></h3>
-    <div class="trip-meta"><span>Durata: 4–6 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="200">€200</span> <span class="per">a persona</span><span class="egp" data-eur="200"></span></p>
+    <div class="card-meta"><span>Durata: 4–6 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Yacht VIP sul Mar Rosso</li><li>Soste per nuotare</li><li>Giornata di lusso e relax in mare</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Yacht%20VIP%20Elite%3A%20esperienza%20di%20lusso%20nel%20Mar%20Rosso%0APrice%20from%3A%20%E2%82%AC200">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/elite-vip-yacht/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="200"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Yacht%20VIP%20Elite%3A%20esperienza%20di%20lusso%20nel%20Mar%20Rosso%0APrice%20from%3A%20EUR%20200%20a%20persona" data-wa-trip="Yacht VIP Elite: esperienza di lusso nel Mar Rosso" data-wa-eur="200" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/elite-vip-yacht/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="25">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy" class="active"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Tour di snorkeling a Dolphin House" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="25">€25</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/dolphin-house-snorkeling/">Tour di snorkeling a Dolphin House</a></h3>
-    <div class="trip-meta"><span>Durata: 6–7 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="25">€25</span> <span class="per">a persona</span><span class="egp" data-eur="25"></span></p>
+    <div class="card-meta"><span>Durata: 6–7 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Barriera di Dolphin House</li><li>Avvistamento dei delfini selvatici</li><li>Soste per lo snorkeling</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20di%20snorkeling%20a%20Dolphin%20House%0APrice%20from%3A%20%E2%82%AC25">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/dolphin-house-snorkeling/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="25"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20di%20snorkeling%20a%20Dolphin%20House%0APrice%20from%3A%20EUR%2025%20a%20persona" data-wa-trip="Tour di snorkeling a Dolphin House" data-wa-eur="25" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/dolphin-house-snorkeling/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-diving-1.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy"><img src="/assets/photos/trip-diving-2.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-diving-1.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy" class="active"><img src="/assets/photos/trip-diving-2.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Avventura subacquea — scopri il Mar Rosso" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/diving-adventure-red-sea/">Avventura subacquea — scopri il Mar Rosso</a></h3>
-    <div class="trip-meta"><span>Durata: 6–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 6–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Immersioni guidate sulle barriere del Mar Rosso</li><li>Barriere coralline e pesci di barriera</li><li>Giornata intera in barca</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20subacquea%20%E2%80%94%20scopri%20il%20Mar%20Rosso%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/diving-adventure-red-sea/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20subacquea%20%E2%80%94%20scopri%20il%20Mar%20Rosso%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Avventura subacquea — scopri il Mar Rosso" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/diving-adventure-red-sea/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Eden — snorkeling e paradiso in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/eden-island/">Isola Eden — snorkeling e paradiso in spiaggia</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia dell&#x27;isola Eden</li><li>Snorkeling sopra la barriera</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Eden%20%E2%80%94%20snorkeling%20e%20paradiso%20in%20spiaggia%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/eden-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Eden%20%E2%80%94%20snorkeling%20e%20paradiso%20in%20spiaggia%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Isola Eden — snorkeling e paradiso in spiaggia" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/eden-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="35">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Hula-Hula — giornata di snorkeling e spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="35">€35</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/hula-hula-island/">Isola Hula-Hula — giornata di snorkeling e spiaggia</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="35">€35</span> <span class="per">a persona</span><span class="egp" data-eur="35"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia dell&#x27;isola Hula-Hula</li><li>Soste per lo snorkeling</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Hula-Hula%20%E2%80%94%20giornata%20di%20snorkeling%20e%20spiaggia%0APrice%20from%3A%20%E2%82%AC35">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/hula-hula-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="35"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Hula-Hula%20%E2%80%94%20giornata%20di%20snorkeling%20e%20spiaggia%0APrice%20from%3A%20EUR%2035%20a%20persona" data-wa-trip="Isola Hula-Hula — giornata di snorkeling e spiaggia" data-wa-eur="35" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/hula-hula-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="35">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Magawish — snorkeling e giornata in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="35">€35</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/magawish-island/">Isola Magawish — snorkeling e giornata in spiaggia</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="35">€35</span> <span class="per">a persona</span><span class="egp" data-eur="35"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia dell&#x27;isola Magawish</li><li>Soste per lo snorkeling</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Magawish%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%0APrice%20from%3A%20%E2%82%AC35">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/magawish-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="35"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Magawish%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%0APrice%20from%3A%20EUR%2035%20a%20persona" data-wa-trip="Isola Magawish — snorkeling e giornata in spiaggia" data-wa-eur="35" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/magawish-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Mahmya — snorkeling e giornata in spiaggia premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/mahmya-island/">Isola Mahmya — snorkeling e giornata in spiaggia premium</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia dell&#x27;isola Mahmya</li><li>Giornata in spiaggia premium</li><li>Snorkeling sopra la barriera</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Mahmya%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%20premium%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/mahmya-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Mahmya%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%20premium%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Isola Mahmya — snorkeling e giornata in spiaggia premium" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/mahmya-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-orangebay-1.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy"><img src="/assets/photos/trip-orangebay-2.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy"><img src="/assets/photos/trip-orangebay-3.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="30">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-orangebay-1.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy" class="active"><img src="/assets/photos/trip-orangebay-2.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy"><img src="/assets/photos/trip-orangebay-3.jpg" alt="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="30">€30</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/orange-bay-giftun-island/">Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="30">€30</span> <span class="per">a persona</span><span class="egp" data-eur="30"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Orange Bay sull&#x27;isola Giftun</li><li>Spiaggia di sabbia bianca</li><li>Soste per lo snorkeling</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Giornata%20di%20snorkeling%20e%20spiaggia%20a%20Orange%20Bay%20%28isola%20Giftun%29%0APrice%20from%3A%20%E2%82%AC30">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/orange-bay-giftun-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="30"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Giornata%20di%20snorkeling%20e%20spiaggia%20a%20Orange%20Bay%20%28isola%20Giftun%29%0APrice%20from%3A%20EUR%2030%20a%20persona" data-wa-trip="Giornata di snorkeling e spiaggia a Orange Bay (isola Giftun)" data-wa-eur="30" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/orange-bay-giftun-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Isola Ozirea — snorkeling e giornata in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/ozirea-island/">Isola Ozirea — snorkeling e giornata in spiaggia</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia dell&#x27;isola Ozirea</li><li>Soste per lo snorkeling</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Ozirea%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/ozirea-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Isola%20Ozirea%20%E2%80%94%20snorkeling%20e%20giornata%20in%20spiaggia%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Isola Ozirea — snorkeling e giornata in spiaggia" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/ozirea-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-diving-1.jpg" alt="Avventura in parasailing sul mare" loading="lazy"><img src="/assets/photos/trip-diving-2.jpg" alt="Avventura in parasailing sul mare" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Avventura in parasailing sul mare" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-diving-1.jpg" alt="Avventura in parasailing sul mare" loading="lazy" class="active"><img src="/assets/photos/trip-diving-2.jpg" alt="Avventura in parasailing sul mare" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Avventura in parasailing sul mare" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/parasailing-sea-adventure/">Avventura in parasailing sul mare</a></h3>
-    <div class="trip-meta"><span>Durata: 3–4 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 3–4 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Volo in parasailing sopra il Mar Rosso</li><li>Vista sulla costa di Hurghada</li><li>Avventura breve, mezza giornata</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20in%20parasailing%20sul%20mare%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/parasailing-sea-adventure/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20in%20parasailing%20sul%20mare%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Avventura in parasailing sul mare" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/parasailing-sea-adventure/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="White Island — snorkeling e paradiso in spiaggia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/white-island/">White Island — snorkeling e paradiso in spiaggia</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Banco di sabbia di White Island</li><li>Soste per lo snorkeling</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20White%20Island%20%E2%80%94%20snorkeling%20e%20paradiso%20in%20spiaggia%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/white-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20White%20Island%20%E2%80%94%20snorkeling%20e%20paradiso%20in%20spiaggia%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="White Island — snorkeling e paradiso in spiaggia" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/white-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="sea">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-giftun-1.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy"><img src="/assets/photos/trip-giftun-2.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="sea" data-price="35">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Avventure in mare</span><img src="/assets/photos/trip-giftun-1.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy" class="active"><img src="/assets/photos/trip-giftun-2.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy"><img src="/assets/photos/trip-giftun-3.jpg" alt="Tour di snorkeling a Paradise Island" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="35">€35</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/paradise-island/">Tour di snorkeling a Paradise Island</a></h3>
-    <div class="trip-meta"><span>Durata: 7–8 ore</span>
-    <span>Avventure in mare</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="35">€35</span> <span class="per">a persona</span><span class="egp" data-eur="35"></span></p>
+    <div class="card-meta"><span>Durata: 7–8 ore</span><span>Avventure in mare</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia di Paradise Island</li><li>Soste per lo snorkeling</li><li>Giornata intera in spiaggia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20di%20snorkeling%20a%20Paradise%20Island%0APrice%20from%3A%20%E2%82%AC35">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/paradise-island/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="35"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20di%20snorkeling%20a%20Paradise%20Island%0APrice%20from%3A%20EUR%2035%20a%20persona" data-wa-trip="Tour di snorkeling a Paradise Island" data-wa-eur="35" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/paradise-island/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="80">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour Il Cairo in bus Golden — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="80">€80</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/cairo-golden-bus-gem/">Tour Il Cairo in bus Golden — Grande Museo Egizio</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Il Cairo</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="80">€80</span> <span class="per">a persona</span><span class="egp" data-eur="80"></span></p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Il Cairo</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Grande Museo Egizio</li><li>Giornata intera al Cairo</li><li>Bus grande, fino a 50 persone</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Il%20Cairo%20in%20bus%20Golden%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20%E2%82%AC80">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/cairo-golden-bus-gem/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="80"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Il%20Cairo%20in%20bus%20Golden%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20EUR%2080%20a%20persona" data-wa-trip="Tour Il Cairo in bus Golden — Grande Museo Egizio" data-wa-eur="80" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/cairo-golden-bus-gem/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="60">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="60">€60</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/cairo-classic-bus-nmec/">Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Il Cairo</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="60">€60</span> <span class="per">a persona</span><span class="egp" data-eur="60"></span></p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Il Cairo</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Museo Nazionale della Civiltà Egizia</li><li>Giornata intera al Cairo</li><li>Bus grande</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20classico%20Il%20Cairo%20in%20bus%20%E2%80%94%20Museo%20Nazionale%20della%20Civilt%C3%A0%20Egizia%0APrice%20from%3A%20%E2%82%AC60">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/cairo-classic-bus-nmec/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="60"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20classico%20Il%20Cairo%20in%20bus%20%E2%80%94%20Museo%20Nazionale%20della%20Civilt%C3%A0%20Egizia%0APrice%20from%3A%20EUR%2060%20a%20persona" data-wa-trip="Tour classico Il Cairo in bus — Museo Nazionale della Civiltà Egizia" data-wa-eur="60" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/cairo-classic-bus-nmec/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="85">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour Il Cairo in minibus premium — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="85">€85</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/cairo-premium-minibus-gem/">Tour Il Cairo in minibus premium — Grande Museo Egizio</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Il Cairo</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="85">€85</span> <span class="per">a persona</span><span class="egp" data-eur="85"></span></p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Il Cairo</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Grande Museo Egizio</li><li>Piccolo gruppo, fino a 8 persone</li><li>Minibus premium</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Il%20Cairo%20in%20minibus%20premium%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20%E2%82%AC85">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/cairo-premium-minibus-gem/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="85"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Il%20Cairo%20in%20minibus%20premium%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20EUR%2085%20a%20persona" data-wa-trip="Tour Il Cairo in minibus premium — Grande Museo Egizio" data-wa-eur="85" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/cairo-premium-minibus-gem/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="300">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato VIP Il Cairo — NMEC" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="300">€300</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/cairo-private-vip-nmec/">Tour privato VIP Il Cairo — NMEC</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Il Cairo</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="300">€300</span> <span class="per">per auto</span><span class="egp" data-eur="300"></span> — per auto, fino a 3 persone</p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Il Cairo</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    <p class="price-note-line">fino a 3 persone</p>
     <ul class="trip-highlights"><li>Museo Nazionale della Civiltà Egizia</li><li>Auto privata, fino a 3 persone</li><li>I tuoi ritmi, nessun gruppo</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Il%20Cairo%20%E2%80%94%20NMEC%0APrice%20from%3A%20%E2%82%AC300">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/cairo-private-vip-nmec/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="300"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Il%20Cairo%20%E2%80%94%20NMEC%0APrice%20from%3A%20EUR%20300%20per%20auto" data-wa-trip="Tour privato VIP Il Cairo — NMEC" data-wa-eur="300" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/cairo-private-vip-nmec/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="cairo">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="cairo" data-price="350">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="350">€350</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/cairo-private-car-gem/">Tour privato Il Cairo in auto — Grande Museo Egizio</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Il Cairo</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="350">€350</span> <span class="per">per auto</span><span class="egp" data-eur="350"></span> — per auto, fino a 3 persone</p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Il Cairo</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    <p class="price-note-line">fino a 3 persone</p>
     <ul class="trip-highlights"><li>Grande Museo Egizio</li><li>Auto privata, fino a 3 persone</li><li>I tuoi ritmi, nessun gruppo</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20%E2%82%AC350">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/cairo-private-car-gem/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="350"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20EUR%20350%20per%20auto" data-wa-trip="Tour privato Il Cairo in auto — Grande Museo Egizio" data-wa-eur="350" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/cairo-private-car-gem/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="150">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="150">€150</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/luxor-balloon-overnight/">Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte</a></h3>
-    <div class="trip-meta"><span>Durata: 2 giorni / 1 notte</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="150">€150</span> <span class="per">a persona</span><span class="egp" data-eur="150"></span></p>
+    <div class="card-meta"><span>Durata: 2 giorni / 1 notte</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Volo in mongolfiera all&#x27;alba</li><li>Templi e tombe di Luxor</li><li>Escursione di una notte, 2 giorni / 1 notte</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20mongolfiera%20in%20minibus%20premium%20%E2%80%94%201%20giorno%20e%201%20notte%0APrice%20from%3A%20%E2%82%AC150">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/luxor-balloon-overnight/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="150"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20mongolfiera%20in%20minibus%20premium%20%E2%80%94%201%20giorno%20e%201%20notte%0APrice%20from%3A%20EUR%20150%20a%20persona" data-wa-trip="Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte" data-wa-eur="150" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/luxor-balloon-overnight/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Luxor" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Luxor" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Luxor" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="350">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Luxor" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Luxor" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Luxor" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="350">€350</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/luxor-private-vip/">Tour privato VIP Luxor</a></h3>
-    <div class="trip-meta"><span>Durata: 18 ore</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="350">€350</span> <span class="per">per auto</span><span class="egp" data-eur="350"></span> — per auto, fino a 3 persone</p>
+    <div class="card-meta"><span>Durata: 18 ore</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    <p class="price-note-line">fino a 3 persone</p>
     <ul class="trip-highlights"><li>Templi e tombe di Luxor</li><li>Auto privata, fino a 3 persone</li><li>I tuoi ritmi, nessun gruppo</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Luxor%0APrice%20from%3A%20%E2%82%AC350">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/luxor-private-vip/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="350"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Luxor%0APrice%20from%3A%20EUR%20350%20per%20auto" data-wa-trip="Tour privato VIP Luxor" data-wa-eur="350" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/luxor-private-vip/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="80">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abydos e Dendera in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="80">€80</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/abydos-dendera-minibus/">Tour Abydos e Dendera in minibus premium</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="80">€80</span> <span class="per">a persona</span><span class="egp" data-eur="80"></span></p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Tempio di Abydos</li><li>Tempio di Dendera</li><li>Piccolo gruppo, minibus premium</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abydos%20e%20Dendera%20in%20minibus%20premium%0APrice%20from%3A%20%E2%82%AC80">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/abydos-dendera-minibus/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="80"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abydos%20e%20Dendera%20in%20minibus%20premium%0APrice%20from%3A%20EUR%2080%20a%20persona" data-wa-trip="Tour Abydos e Dendera in minibus premium" data-wa-eur="80" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/abydos-dendera-minibus/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="300">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abydos e Dendera in auto privata" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="300">€300</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/abydos-dendera-private-car/">Tour Abydos e Dendera in auto privata</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="300">€300</span> <span class="per">per auto</span><span class="egp" data-eur="300"></span> — per auto</p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Tempio di Abydos</li><li>Tempio di Dendera</li><li>Auto privata, ai tuoi ritmi</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abydos%20e%20Dendera%20in%20auto%20privata%0APrice%20from%3A%20%E2%82%AC300">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/abydos-dendera-private-car/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="300"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abydos%20e%20Dendera%20in%20auto%20privata%0APrice%20from%3A%20EUR%20300%20per%20auto" data-wa-trip="Tour Abydos e Dendera in auto privata" data-wa-eur="300" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/abydos-dendera-private-car/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in bus Golden" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in bus Golden" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in bus Golden" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="75">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in bus Golden" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in bus Golden" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in bus Golden" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="75">€75</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/luxor-golden-bus/">Tour Luxor in bus Golden</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="75">€75</span> <span class="per">a persona</span><span class="egp" data-eur="75"></span></p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Templi e tombe di Luxor</li><li>Giornata intera a Luxor</li><li>Bus grande</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20bus%20Golden%0APrice%20from%3A%20%E2%82%AC75">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/luxor-golden-bus/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="75"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20bus%20Golden%0APrice%20from%3A%20EUR%2075%20a%20persona" data-wa-trip="Tour Luxor in bus Golden" data-wa-eur="75" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/luxor-golden-bus/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="luxor">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="luxor" data-price="85">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Luxor</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Luxor in minibus premium" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Luxor in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Luxor in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="85">€85</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/luxor-premium-minibus/">Tour Luxor in minibus premium</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Luxor</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="85">€85</span> <span class="per">a persona</span><span class="egp" data-eur="85"></span></p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Luxor</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Templi e tombe di Luxor</li><li>Piccolo gruppo, fino a 8 persone</li><li>Minibus premium</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20minibus%20premium%0APrice%20from%3A%20%E2%82%AC85">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/luxor-premium-minibus/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="85"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Luxor%20in%20minibus%20premium%0APrice%20from%3A%20EUR%2085%20a%20persona" data-wa-trip="Tour Luxor in minibus premium" data-wa-eur="85" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/luxor-premium-minibus/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="aswan">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="aswan" data-price="250">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Assuan</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="250">€250</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/abu-simbel-minibus/">Tour Abu Simbel in minibus premium — 3 giorni / 2 notti</a></h3>
-    <div class="trip-meta"><span>Durata: 3 giorni / 2 notti</span>
-    <span>Assuan</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="250">€250</span> <span class="per">a persona</span><span class="egp" data-eur="250"></span></p>
+    <div class="card-meta"><span>Durata: 3 giorni / 2 notti</span><span>Assuan</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Templi di Abu Simbel</li><li>Assuan</li><li>3 giorni / 2 notti, minibus premium</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abu%20Simbel%20in%20minibus%20premium%20%E2%80%94%203%20giorni%20/%202%20notti%0APrice%20from%3A%20%E2%82%AC250">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/abu-simbel-minibus/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="250"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Abu%20Simbel%20in%20minibus%20premium%20%E2%80%94%203%20giorni%20/%202%20notti%0APrice%20from%3A%20EUR%20250%20a%20persona" data-wa-trip="Tour Abu Simbel in minibus premium — 3 giorni / 2 notti" data-wa-eur="250" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/abu-simbel-minibus/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="aswan">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="aswan" data-price="800">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Assuan</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="800">€800</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/abu-simbel-private-vip/">Tour privato VIP Abu Simbel — 3 giorni / 2 notti</a></h3>
-    <div class="trip-meta"><span>Durata: 3 giorni / 2 notti</span>
-    <span>Assuan</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="800">€800</span> <span class="per">per auto</span><span class="egp" data-eur="800"></span> — per auto</p>
+    <div class="card-meta"><span>Durata: 3 giorni / 2 notti</span><span>Assuan</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Templi di Abu Simbel</li><li>Assuan</li><li>Auto privata, 3 giorni / 2 notti</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Abu%20Simbel%20%E2%80%94%203%20giorni%20/%202%20notti%0APrice%20from%3A%20%E2%82%AC800">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/abu-simbel-private-vip/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="800"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Abu%20Simbel%20%E2%80%94%203%20giorni%20/%202%20notti%0APrice%20from%3A%20EUR%20800%20per%20auto" data-wa-trip="Tour privato VIP Abu Simbel — 3 giorni / 2 notti" data-wa-eur="800" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/abu-simbel-private-vip/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="aswan">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Assuan in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Assuan in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Assuan in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="aswan" data-price="250">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Assuan</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour Assuan in minibus premium" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour Assuan in minibus premium" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour Assuan in minibus premium" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="250">€250</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/aswan-premium-minibus/">Tour Assuan in minibus premium</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Assuan</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="250">€250</span> <span class="per">a persona</span><span class="egp" data-eur="250"></span></p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Assuan</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Assuan e il Nilo</li><li>Giornata intera ad Assuan</li><li>Minibus premium</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Assuan%20in%20minibus%20premium%0APrice%20from%3A%20%E2%82%AC250">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/aswan-premium-minibus/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="250"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20Assuan%20in%20minibus%20premium%0APrice%20from%3A%20EUR%20250%20a%20persona" data-wa-trip="Tour Assuan in minibus premium" data-wa-eur="250" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/aswan-premium-minibus/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="aswan">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Assuan" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Assuan" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Assuan" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="aswan" data-price="800">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Assuan</span><img src="/assets/photos/trip-luxor-1.jpg" alt="Tour privato VIP Assuan" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Tour privato VIP Assuan" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Tour privato VIP Assuan" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="800">€800</b><span>per auto</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/aswan-private-vip/">Tour privato VIP Assuan</a></h3>
-    <div class="trip-meta"><span>Durata: 1 giorno</span>
-    <span>Assuan</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="800">€800</span> <span class="per">per auto</span><span class="egp" data-eur="800"></span> — per auto</p>
+    <div class="card-meta"><span>Durata: 1 giorno</span><span>Assuan</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Assuan e il Nilo</li><li>Auto privata, ai tuoi ritmi</li><li>Giornata intera ad Assuan</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Assuan%0APrice%20from%3A%20%E2%82%AC800">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/aswan-private-vip/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="800"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20VIP%20Assuan%0APrice%20from%3A%20EUR%20800%20per%20auto" data-wa-trip="Tour privato VIP Assuan" data-wa-eur="800" data-wa-unit="per auto">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/aswan-private-vip/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="marsa-alam">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="marsa-alam" data-price="90">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Marsa Alam</span><img src="/assets/photos/trip-dolphin-1.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy" class="active"><img src="/assets/photos/trip-dolphin-2.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy"><img src="/assets/photos/trip-dolphin-3.jpg" alt="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="90">€90</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/dolphin-house-marsa-alam/">Dolphin House Marsa Alam — snorkeling e avvistamento delfini</a></h3>
-    <div class="trip-meta"><span>Durata: 14 ore</span>
-    <span>Marsa Alam</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">a persona</span><span class="egp" data-eur="90"></span></p>
+    <div class="card-meta"><span>Durata: 14 ore</span><span>Marsa Alam</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Dolphin House, Marsa Alam</li><li>Avvistamento dei delfini selvatici</li><li>Snorkeling sulle barriere del sud</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Marsa%20Alam%20%E2%80%94%20snorkeling%20e%20avvistamento%20delfini%0APrice%20from%3A%20%E2%82%AC90">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/dolphin-house-marsa-alam/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="90"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Dolphin%20House%20Marsa%20Alam%20%E2%80%94%20snorkeling%20e%20avvistamento%20delfini%0APrice%20from%3A%20EUR%2090%20a%20persona" data-wa-trip="Dolphin House Marsa Alam — snorkeling e avvistamento delfini" data-wa-eur="90" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/dolphin-house-marsa-alam/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="marsa-alam">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-diving-1.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy"><img src="/assets/photos/trip-diving-2.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="marsa-alam" data-price="75">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Marsa Alam</span><img src="/assets/photos/trip-diving-1.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy" class="active"><img src="/assets/photos/trip-diving-2.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="75">€75</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/abu-dabbab-beach/">Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Marsa Alam</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="75">€75</span> <span class="per">a persona</span><span class="egp" data-eur="75"></span></p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Marsa Alam</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Spiaggia di Abu Dabbab</li><li>Tartarughe marine</li><li>Snorkeling nella baia</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Gita%20di%20un%20giorno%20alla%20spiaggia%20di%20Abu%20Dabbab%20a%20Marsa%20Alam%0APrice%20from%3A%20%E2%82%AC75">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/abu-dabbab-beach/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="75"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Gita%20di%20un%20giorno%20alla%20spiaggia%20di%20Abu%20Dabbab%20a%20Marsa%20Alam%0APrice%20from%3A%20EUR%2075%20a%20persona" data-wa-trip="Gita di un giorno alla spiaggia di Abu Dabbab a Marsa Alam" data-wa-eur="75" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/abu-dabbab-beach/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="marsa-alam">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy"><img src="/assets/photos/hero-desert-1.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="marsa-alam" data-price="75">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Marsa Alam</span><img src="/assets/photos/trip-safari-1.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy"><img src="/assets/photos/hero-desert-1.jpg" alt="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="75">€75</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/wadi-el-gemal/">Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura</a></h3>
-    <div class="trip-meta"><span>Durata: 12 ore</span>
-    <span>Marsa Alam</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="75">€75</span> <span class="per">a persona</span><span class="egp" data-eur="75"></span></p>
+    <div class="card-meta"><span>Durata: 12 ore</span><span>Marsa Alam</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Parco Nazionale di Wadi El Gemal</li><li>Spiagge selvagge e natura</li><li>Giornata intera</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Parco%20Nazionale%20di%20Wadi%20El%20Gemal%20%E2%80%94%20giornata%20intera%20spiaggia%20e%20natura%0APrice%20from%3A%20%E2%82%AC75">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/wadi-el-gemal/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="75"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Parco%20Nazionale%20di%20Wadi%20El%20Gemal%20%E2%80%94%20giornata%20intera%20spiaggia%20e%20natura%0APrice%20from%3A%20EUR%2075%20a%20persona" data-wa-trip="Parco Nazionale di Wadi El Gemal — giornata intera spiaggia e natura" data-wa-eur="75" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/wadi-el-gemal/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="desert">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="desert" data-price="50">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Safari nel deserto</span><img src="/assets/photos/trip-safari-1.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Super Safari — avventura completa nel deserto" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="50">€50</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/super-safari/">Super Safari — avventura completa nel deserto</a></h3>
-    <div class="trip-meta"><span>Durata: 5–6 ore</span>
-    <span>Safari nel deserto</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="50">€50</span> <span class="per">a persona</span><span class="egp" data-eur="50"></span></p>
+    <div class="card-meta"><span>Durata: 5–6 ore</span><span>Safari nel deserto</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Dune del deserto in quad e jeep</li><li>Visita a un villaggio beduino</li><li>Cena e spettacolo nel deserto</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Super%20Safari%20%E2%80%94%20avventura%20completa%20nel%20deserto%0APrice%20from%3A%20%E2%82%AC50">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/super-safari/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="50"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Super%20Safari%20%E2%80%94%20avventura%20completa%20nel%20deserto%0APrice%20from%3A%20EUR%2050%20a%20persona" data-wa-trip="Super Safari — avventura completa nel deserto" data-wa-eur="50" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/super-safari/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="desert">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="Safari a cavallo — avventura" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="Safari a cavallo — avventura" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Safari a cavallo — avventura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="desert" data-price="40">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Safari nel deserto</span><img src="/assets/photos/trip-safari-1.jpg" alt="Safari a cavallo — avventura" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="Safari a cavallo — avventura" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Safari a cavallo — avventura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="40">€40</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/horse-riding-safari/">Safari a cavallo — avventura</a></h3>
-    <div class="trip-meta"><span>Durata: 3–4 ore</span>
-    <span>Safari nel deserto</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">a persona</span><span class="egp" data-eur="40"></span></p>
+    <div class="card-meta"><span>Durata: 3–4 ore</span><span>Safari nel deserto</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Equitazione nel deserto</li><li>Cavalcata in spiaggia</li><li>Adatta ai principianti</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Safari%20a%20cavallo%20%E2%80%94%20avventura%0APrice%20from%3A%20%E2%82%AC40">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/horse-riding-safari/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="40"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Safari%20a%20cavallo%20%E2%80%94%20avventura%0APrice%20from%3A%20EUR%2040%20a%20persona" data-wa-trip="Safari a cavallo — avventura" data-wa-eur="40" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/horse-riding-safari/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="desert">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="desert" data-price="30">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Safari nel deserto</span><img src="/assets/photos/trip-safari-1.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="Avventura in quad — mini safari nel deserto" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="30">€30</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/quad-adventure-mini-safari/">Avventura in quad — mini safari nel deserto</a></h3>
-    <div class="trip-meta"><span>Durata: 2,5–3,5 ore</span>
-    <span>Safari nel deserto</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="30">€30</span> <span class="per">a persona</span><span class="egp" data-eur="30"></span></p>
+    <div class="card-meta"><span>Durata: 2,5–3,5 ore</span><span>Safari nel deserto</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Giro guidato in quad</li><li>Dune del deserto</li><li>Safari breve, mezza giornata o meno</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20in%20quad%20%E2%80%94%20mini%20safari%20nel%20deserto%0APrice%20from%3A%20%E2%82%AC30">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/quad-adventure-mini-safari/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="30"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Avventura%20in%20quad%20%E2%80%94%20mini%20safari%20nel%20deserto%0APrice%20from%3A%20EUR%2030%20a%20persona" data-wa-trip="Avventura in quad — mini safari nel deserto" data-wa-eur="30" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/quad-adventure-mini-safari/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="hurghada">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/hero-marina-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy"><img src="/assets/photos/hero-sunset-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy"><img src="/assets/photos/hero-beach-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="hurghada" data-price="10">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Divertimento a Hurghada</span><img src="/assets/photos/hero-marina-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy" class="active"><img src="/assets/photos/hero-sunset-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy"><img src="/assets/photos/hero-beach-1.jpg" alt="Tour della città di Hurghada — scopri la vera Hurghada" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="10">€10</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/hurghada-city-tour/">Tour della città di Hurghada — scopri la vera Hurghada</a></h3>
-    <div class="trip-meta"><span>Durata: 3–4 ore</span>
-    <span>Divertimento a Hurghada</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="10">€10</span> <span class="per">a persona</span><span class="egp" data-eur="10"></span> — €10 / €15 / €20 a seconda della zona di ritiro</p>
+    <div class="card-meta"><span>Durata: 3–4 ore</span><span>Divertimento a Hurghada</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    <p class="price-note-line">€10 / €15 / €20 a seconda della zona di ritiro</p>
     <ul class="trip-highlights"><li>Marina di Hurghada</li><li>Città vecchia e moschea</li><li>Mercati locali</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20della%20citt%C3%A0%20di%20Hurghada%20%E2%80%94%20scopri%20la%20vera%20Hurghada%0APrice%20from%3A%20%E2%82%AC10">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/hurghada-city-tour/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="10"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20della%20citt%C3%A0%20di%20Hurghada%20%E2%80%94%20scopri%20la%20vera%20Hurghada%0APrice%20from%3A%20EUR%2010%20a%20persona" data-wa-trip="Tour della città di Hurghada — scopri la vera Hurghada" data-wa-eur="10" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/hurghada-city-tour/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="hurghada">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-diving-1.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy"><img src="/assets/photos/trip-diving-2.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="hurghada" data-price="45">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Divertimento a Hurghada</span><img src="/assets/photos/trip-diving-1.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy" class="active"><img src="/assets/photos/trip-diving-2.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy"><img src="/assets/photos/trip-diving-3.jpg" alt="Grande Acquario Hurghada — avventura nel mondo sottomarino" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="45">€45</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/grand-aquarium-hurghada/">Grande Acquario Hurghada — avventura nel mondo sottomarino</a></h3>
-    <div class="trip-meta"><span>Durata: 3–4 ore</span>
-    <span>Divertimento a Hurghada</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="45">€45</span> <span class="per">a persona</span><span class="egp" data-eur="45"></span></p>
+    <div class="card-meta"><span>Durata: 3–4 ore</span><span>Divertimento a Hurghada</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Pesci di barriera, squali e razze del Mar Rosso</li><li>Tunnel sottomarino da attraversare</li><li>Ottimo per le famiglie</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Grande%20Acquario%20Hurghada%20%E2%80%94%20avventura%20nel%20mondo%20sottomarino%0APrice%20from%3A%20%E2%82%AC45">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/grand-aquarium-hurghada/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="45"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Grande%20Acquario%20Hurghada%20%E2%80%94%20avventura%20nel%20mondo%20sottomarino%0APrice%20from%3A%20EUR%2045%20a%20persona" data-wa-trip="Grande Acquario Hurghada — avventura nel mondo sottomarino" data-wa-eur="45" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/grand-aquarium-hurghada/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="hurghada">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/hero-luxor-1.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy"><img src="/assets/photos/trip-luxor-2.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="hurghada" data-price="35">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Divertimento a Hurghada</span><img src="/assets/photos/hero-luxor-1.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy" class="active"><img src="/assets/photos/trip-luxor-2.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy"><img src="/assets/photos/trip-luxor-3.jpg" alt="Museo di Hurghada — giornata di storia e cultura" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="35">€35</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/hurghada-museum/">Museo di Hurghada — giornata di storia e cultura</a></h3>
-    <div class="trip-meta"><span>Durata: 3–4 ore</span>
-    <span>Divertimento a Hurghada</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="35">€35</span> <span class="per">a persona</span><span class="egp" data-eur="35"></span></p>
+    <div class="card-meta"><span>Durata: 3–4 ore</span><span>Divertimento a Hurghada</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Storia e cultura egizia</li><li>Museo moderno a Hurghada</li><li>Facile mezza giornata</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Museo%20di%20Hurghada%20%E2%80%94%20giornata%20di%20storia%20e%20cultura%0APrice%20from%3A%20%E2%82%AC35">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/hurghada-museum/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="35"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Museo%20di%20Hurghada%20%E2%80%94%20giornata%20di%20storia%20e%20cultura%0APrice%20from%3A%20EUR%2035%20a%20persona" data-wa-trip="Museo di Hurghada — giornata di storia e cultura" data-wa-eur="35" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/hurghada-museum/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
-<article class="trip-card reveal" data-category="hurghada">
-  <div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-safari-1.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy"><img src="/assets/photos/trip-safari-2.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div>
+<article class="trip-card reveal" data-category="hurghada" data-price="45">
+  <div class="card-slideshow" data-slide="0"><span class="card-cat">Divertimento a Hurghada</span><img src="/assets/photos/trip-safari-1.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy" class="active"><img src="/assets/photos/trip-safari-2.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy"><img src="/assets/photos/trip-safari-3.jpg" alt="La Tenda Lights — notte beduina magica (cena e spettacolo)" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span><span class="card-price"><b class="price-amount" data-eur="45">€45</b><span>a persona</span></span></div>
   <div class="trip-card-body">
     <h3><a href="/it/trips/la-tenda-lights/">La Tenda Lights — notte beduina magica (cena e spettacolo)</a></h3>
-    <div class="trip-meta"><span>Durata: 4–5 ore</span>
-    <span>Divertimento a Hurghada</span> <span class="badge-free">✓ Cancellazione gratuita</span></div>
-    <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="45">€45</span> <span class="per">a persona</span><span class="egp" data-eur="45"></span></p>
+    <div class="card-meta"><span>Durata: 4–5 ore</span><span>Divertimento a Hurghada</span><span class="badge-free">✓ Cancellazione gratuita</span></div>
+    
     <ul class="trip-highlights"><li>Cena nel campo beduino</li><li>Musica tradizionale e spettacolo</li><li>Serata nel deserto sotto le luci</li></ul>
     <p class="included-line">Inclusioni complete confermate su WhatsApp</p>
-    <div class="trip-card-actions">
-      <a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20La%20Tenda%20Lights%20%E2%80%94%20notte%20beduina%20magica%20%28cena%20e%20spettacolo%29%0APrice%20from%3A%20%E2%82%AC45">Prenota su WhatsApp</a>
-      <a class="details-link" href="/it/trips/la-tenda-lights/">Vedi i dettagli →</a>
+    <div class="card-foot">
+      <span class="egp" data-eur="45"></span>
+      <span class="card-actions"><a class="btn whatsapp small wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20La%20Tenda%20Lights%20%E2%80%94%20notte%20beduina%20magica%20%28cena%20e%20spettacolo%29%0APrice%20from%3A%20EUR%2045%20a%20persona" data-wa-trip="La Tenda Lights — notte beduina magica (cena e spettacolo)" data-wa-eur="45" data-wa-unit="a persona">Prenota su WhatsApp</a>
+      <a class="details-link" href="/it/trips/la-tenda-lights/">Vedi i dettagli →</a></span>
     </div>
   </div>
 </article>
@@ -647,25 +670,20 @@
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div>
-      <a class="brand" href="/it/">Farida <b>Tours</b></a>
-      <p>Farida Tours è il tuo team locale a Hurghada. Escursioni in mare, Il Cairo, Luxor, safari nel deserto e trasferimenti aeroportuali — tutto prenotabile facilmente su WhatsApp, con ritiro in hotel incluso.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/it/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
+        <p>Farida Tours è il tuo team locale a Hurghada. Escursioni in mare, Il Cairo, Luxor, safari nel deserto e trasferimenti aeroportuali — tutto prenotabile facilmente su WhatsApp, con ritiro in hotel incluso.</p>
+      </div>
+      <div>
+        <h3>Trova Farida Tours</h3>
+        <p>Trovaci a Hurghada — l’indirizzo completo arriverà presto.</p>
+        <p><button class="btn gold" type="button" data-open-concierge>Chiedi a Farida</button>
+        <a class="btn" href="/it/contact/">Contatti</a></p>
+      </div>
     </div>
-    <div>
-      <h3>Contatti</h3>
-      <p><a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21">WhatsApp</a></p>
-      <p>Hurghada, Egypt</p>
-    </div>
-    <div>
-      <h3>Escursioni</h3>
-      <p><a href="/it/trips/">Le nostre escursioni</a><br>
-      <a href="/it/transfers/">Trasferimenti</a><br>
-      <a href="/it/faq/">FAQ</a></p>
-      <h3>Guide di Hurghada</h3>
-      <p><a href="/it/guides/hurghada-airport-transfer-guide/">Guida ai trasferimenti dall’aeroporto di Hurghada</a><br><a href="/it/guides/giftun-vs-orange-bay/">Isola Giftun vs Orange Bay</a><br><a href="/it/guides/best-time-to-visit-hurghada/">Il periodo migliore per visitare Hurghada</a><br><a href="/it/guides/cairo-in-one-day-from-hurghada/">Il Cairo in un giorno da Hurghada</a><br><a href="/it/guides/luxor-in-one-day-from-hurghada/">Luxor in un giorno da Hurghada</a><br><a href="/it/guides/best-months-to-visit-hurghada/">Mesi migliori per visitare Hurghada</a><br></p>
-    </div>
+    <div class="fine"><span>© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></span><span>Prezzi provvisori — numero WhatsApp in arrivo</span></div>
   </div>
-  <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 <button class="wa-fab" id="waFab" type="button" aria-label="Prenota su WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>

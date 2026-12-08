@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" dir="ltr" data-theme="light">
+<html lang="it" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,10 +30,10 @@
 <meta name="twitter:image" content="https://faridatours.com/assets/photos/trip-cairo-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{var t=localStorage.getItem('farida-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,7 +70,7 @@
       "@type": "PriceSpecification",
       "priceCurrency": "EUR",
       "price": 350,
-      "description": "From price — per car. per car, up to 3 persons"
+      "description": "A partire da €350 per auto. fino a 3 persone"
     },
     "availability": "https://schema.org/InStock",
     "url": "https://faridatours.com/it/trips/cairo-private-car-gem/"
@@ -87,29 +87,41 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
+<div class="utility">
+  <div class="container utility-in">
+    <span class="u-items">
+      <span>☀️ <span>Meteo a Hurghada</span> <b id="wxStripTemp"></b> · <span id="wxStripHiLo"></span></span>
+      <span>€1 = <b>E£ 58.68</b></span>
+      <span>$1 = <b>E£ 54.00</b></span>
+      <span>£1 = <b>E£ 70.22</b></span>
+    </span>
+    <span class="u-right">
+      <label class="currency-wrap"><span>Prezzi in</span>
+        <select id="currencySelect" class="currency-select" aria-label="Prezzi in">
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="USD">$ USD</option>
+          <option value="EGP">E£ EGP</option>
+        </select>
+      </label>
+      <span class="currency-note">Istantanea · 8 dic 2026</span>
+    </span>
+  </div>
+</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="/it/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
+  <div class="container header-in">
+    <a class="brand" href="/it/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
-      <ul><li><a href="/it/">Home</a></li><li><a href="/it/trips/" aria-current="page">Escursioni</a></li><li><a href="/it/transfers/">Trasferimenti</a></li><li><a href="/it/about/">Chi siamo</a></li><li><a href="/it/faq/">FAQ</a></li><li><a href="/it/contact/">Contatti</a></li></ul>
+      <ul><li><a href="/it/trips/" aria-current="page">Escursioni</a></li><li><a href="/it/transfers/">Trasferimenti</a></li><li><a href="/it/#today">Oggi</a></li><li><a href="/it/about/">Chi siamo</a></li><li><a href="/it/guides/">Guide</a></li><li><a href="/it/faq/">FAQ</a></li><li><a href="/it/contact/">Contatti</a></li></ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false"
+      <select class="lang-select" id="langSelect" aria-label="Scegli la tua lingua"><option value="/trips/cairo-private-car-gem/">English</option><option value="/ar/trips/cairo-private-car-gem/">العربية</option><option value="/de/trips/cairo-private-car-gem/">Deutsch</option><option value="/ru/trips/cairo-private-car-gem/">Русский</option><option value="/fr/trips/cairo-private-car-gem/">Français</option><option value="/it/trips/cairo-private-car-gem/" selected>Italiano</option><option value="/pl/trips/cairo-private-car-gem/">Polski</option><option value="/nl/trips/cairo-private-car-gem/">Nederlands</option><option value="/es/trips/cairo-private-car-gem/">Español</option><option value="/cs/trips/cairo-private-car-gem/">Čeština</option></select>
+      <button class="theme-toggle theme-key" type="button" aria-pressed="true"
         data-dark-label="Scuro" data-light-label="Chiaro"
-        aria-label="Toggle theme"><span class="theme-icon">🌙</span> <span class="theme-label">Scuro</span></button>
+        aria-label="Toggle theme"><span class="theme-label">Chiaro</span><span class="track"><span class="theme-icon knob">🌙</span></span></button>
+      <button class="btn gold header-ask" type="button" data-open-concierge>Chiedi a Farida</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
-  </div>
-  <div class="container header-sub"><div class="lang-switch"><span>Scegli la tua lingua:</span> <a href="/trips/cairo-private-car-gem/" hreflang="en">English</a> <a href="/ar/trips/cairo-private-car-gem/" hreflang="ar">العربية</a> <a href="/de/trips/cairo-private-car-gem/" hreflang="de">Deutsch</a> <a href="/ru/trips/cairo-private-car-gem/" hreflang="ru">Русский</a> <a href="/fr/trips/cairo-private-car-gem/" hreflang="fr">Français</a> <a href="/it/trips/cairo-private-car-gem/" hreflang="it" aria-current="true">Italiano</a> <a href="/pl/trips/cairo-private-car-gem/" hreflang="pl">Polski</a> <a href="/nl/trips/cairo-private-car-gem/" hreflang="nl">Nederlands</a> <a href="/es/trips/cairo-private-car-gem/" hreflang="es">Español</a> <a href="/cs/trips/cairo-private-car-gem/" hreflang="cs">Čeština</a></div>
-    <label class="currency-wrap"><span>Prezzi in</span>
-      <select id="currencySelect" aria-label="Prezzi in">
-        <option value="EUR">€ EUR</option>
-        <option value="GBP">£ GBP</option>
-        <option value="USD">$ USD</option>
-        <option value="EGP">E£ EGP</option>
-      </select>
-      <span class="currency-note">Istantanea · 8 dic 2026</span>
-    </label>
   </div>
 </header>
 <main id="main">
@@ -120,9 +132,8 @@
     <div class="trip-detail">
       <div>
         <h1>Tour privato Il Cairo in auto — Grande Museo Egizio</h1>
-        <div class="trip-gallery"><div class="card-slideshow"><span class="card-cat"></span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button><button type="button" aria-label="Photo"></button></span></div></div>
+        <div class="trip-gallery"><div class="card-slideshow" data-slide="0"><span class="card-cat">Il Cairo</span><img src="/assets/photos/trip-cairo-1.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy" class="active"><img src="/assets/photos/trip-cairo-2.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><img src="/assets/photos/trip-cairo-3.jpg" alt="Tour privato Il Cairo in auto — Grande Museo Egizio" loading="lazy"><button class="cs-btn cs-prev" type="button" aria-label="Previous photo">‹</button><button class="cs-btn cs-next" type="button" aria-label="Next photo">›</button><span class="cs-dots"><button type="button" data-slide="0" aria-label="Photo 1 of 3" class="active" aria-current="true"><span></span></button><button type="button" data-slide="1" aria-label="Photo 2 of 3"><span></span></button><button type="button" data-slide="2" aria-label="Photo 3 of 3"><span></span></button></span></div></div>
         <p style="margin-top:18px">Viaggia al Cairo con la tua auto privata per massimo 3 persone e trascorri la giornata al Grande Museo Egizio ai tuoi ritmi. È il modo più flessibile per vedere la capitale, senza un gruppo da seguire. Ritiro alle 01:00 e rientro intorno alle 23:00.</p>
-        <p><span class="badge-free">✓ Cancellazione gratuita</span></p>
         <h2>Punti salienti</h2>
         <ul class="trip-highlights"><li>Grande Museo Egizio</li><li>Auto privata, fino a 3 persone</li><li>I tuoi ritmi, nessun gruppo</li></ul>
         <h3>Cosa è incluso</h3><p>Inclusioni complete confermate su WhatsApp</p><h3>Non incluso</h3><p>Inclusioni complete confermate su WhatsApp</p>
@@ -138,14 +149,14 @@
         </div>
         <div class="trip-child"><b>Prezzo bambino:</b> Chiedi a Farida — indica le età e ti diremo il prezzo prima della conferma. Tariffe bambini da confermare.</div>
         <div class="trip-badges"><span>Prenota gratis, paga il giorno stesso*</span><span>Guide autorizzate · Giubbotti · Assicurazione*</span></div>
-        <p class="muted">Da confermare con Farida</p>
+        <p class="footnote">* Da confermare con Farida</p>
         <div class="trip-meta" style="margin-top:14px"><span>Durata: 1 giorno</span>
         <span>Ritiro in hotel incluso</span></div>
       </div>
       <aside class="price-box">
-        <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="350">€350</span> <span class="per">per auto</span><span class="egp" data-eur="350"></span> — per auto, fino a 3 persone</p>
+        <p class="trip-price"><span class="from">A partire da</span> <span class="price-amount" data-eur="350">€350</span> <span class="per">per auto</span><span class="egp" data-eur="350"></span><span class="price-note">fino a 3 persone</span></p>
         <p><span class="badge-free">✓ Cancellazione gratuita</span></p>
-        <a class="btn whatsapp" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20%E2%82%AC350">Prenota su WhatsApp</a>
+        <a class="btn whatsapp wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20EUR%20350%20per%20auto" data-wa-trip="Tour privato Il Cairo in auto — Grande Museo Egizio" data-wa-eur="350" data-wa-unit="per auto">Prenota su WhatsApp</a>
         <a href="/it/trips/">← Torna a tutte le escursioni</a>
       </aside>
     </div>
@@ -153,30 +164,25 @@
 </section>
 <div class="sticky-price" id="stickyPrice" aria-hidden="true">
   <div><span class="sp-amount price-amount" data-eur="350">€350</span><span class="sp-sub">A partire da · per auto · <span class="egp" data-eur="350"></span></span></div>
-  <a class="btn gold" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20%E2%82%AC350">Prenota su WhatsApp</a>
+  <a class="btn gold wa-book" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20Tour%20privato%20Il%20Cairo%20in%20auto%20%E2%80%94%20Grande%20Museo%20Egizio%0APrice%20from%3A%20EUR%20350%20per%20auto" data-wa-trip="Tour privato Il Cairo in auto — Grande Museo Egizio" data-wa-eur="350" data-wa-unit="per auto">Prenota su WhatsApp</a>
 </div>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div>
-      <a class="brand" href="/it/">Farida <b>Tours</b></a>
-      <p>Farida Tours è il tuo team locale a Hurghada. Escursioni in mare, Il Cairo, Luxor, safari nel deserto e trasferimenti aeroportuali — tutto prenotabile facilmente su WhatsApp, con ritiro in hotel incluso.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/it/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
+        <p>Farida Tours è il tuo team locale a Hurghada. Escursioni in mare, Il Cairo, Luxor, safari nel deserto e trasferimenti aeroportuali — tutto prenotabile facilmente su WhatsApp, con ritiro in hotel incluso.</p>
+      </div>
+      <div>
+        <h3>Trova Farida Tours</h3>
+        <p>Trovaci a Hurghada — l’indirizzo completo arriverà presto.</p>
+        <p><button class="btn gold" type="button" data-open-concierge>Chiedi a Farida</button>
+        <a class="btn" href="/it/contact/">Contatti</a></p>
+      </div>
     </div>
-    <div>
-      <h3>Contatti</h3>
-      <p><a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21">WhatsApp</a></p>
-      <p>Hurghada, Egypt</p>
-    </div>
-    <div>
-      <h3>Escursioni</h3>
-      <p><a href="/it/trips/">Le nostre escursioni</a><br>
-      <a href="/it/transfers/">Trasferimenti</a><br>
-      <a href="/it/faq/">FAQ</a></p>
-      <h3>Guide di Hurghada</h3>
-      <p><a href="/it/guides/hurghada-airport-transfer-guide/">Guida ai trasferimenti dall’aeroporto di Hurghada</a><br><a href="/it/guides/giftun-vs-orange-bay/">Isola Giftun vs Orange Bay</a><br><a href="/it/guides/best-time-to-visit-hurghada/">Il periodo migliore per visitare Hurghada</a><br><a href="/it/guides/cairo-in-one-day-from-hurghada/">Il Cairo in un giorno da Hurghada</a><br><a href="/it/guides/luxor-in-one-day-from-hurghada/">Luxor in un giorno da Hurghada</a><br><a href="/it/guides/best-months-to-visit-hurghada/">Mesi migliori per visitare Hurghada</a><br></p>
-    </div>
+    <div class="fine"><span>© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></span><span>Prezzi provvisori — numero WhatsApp in arrivo</span></div>
   </div>
-  <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 <button class="wa-fab" id="waFab" type="button" aria-label="Prenota su WhatsApp" data-trip="Tour privato Il Cairo in auto — Grande Museo Egizio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" dir="ltr" data-theme="light">
+<html lang="es" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,10 +30,10 @@
 <meta name="twitter:image" content="https://faridatours.com/assets/photos/hero-marina-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{var t=localStorage.getItem('farida-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -102,6 +102,30 @@
         "@type": "Answer",
         "text": "Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reservar gratis y pagar el día?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ese es el plan: reserva ahora, paga en efectivo o con tarjeta al recoger. Farida lo está confirmando — pregunta en WhatsApp antes de reservar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el precio infantil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las tarifas infantiles se están confirmando. Indica la edad de tus hijos al reservar y te diremos el precio infantil antes de confirmar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y si el mar está demasiado agitado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El plan es cambio gratis a otro día para salidas al mar con mar agitado. Farida confirma esta promesa."
+      }
     }
   ]
 }
@@ -111,29 +135,41 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
+<div class="utility">
+  <div class="container utility-in">
+    <span class="u-items">
+      <span>☀️ <span>Tiempo en Hurghada</span> <b id="wxStripTemp"></b> · <span id="wxStripHiLo"></span></span>
+      <span>€1 = <b>E£ 58.68</b></span>
+      <span>$1 = <b>E£ 54.00</b></span>
+      <span>£1 = <b>E£ 70.22</b></span>
+    </span>
+    <span class="u-right">
+      <label class="currency-wrap"><span>Precios en</span>
+        <select id="currencySelect" class="currency-select" aria-label="Precios en">
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+          <option value="USD">$ USD</option>
+          <option value="EGP">E£ EGP</option>
+        </select>
+      </label>
+      <span class="currency-note">Instantánea · 8 dic 2026</span>
+    </span>
+  </div>
+</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="/es/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
+  <div class="container header-in">
+    <a class="brand" href="/es/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
-      <ul><li><a href="/es/">Inicio</a></li><li><a href="/es/trips/">Excursiones</a></li><li><a href="/es/transfers/">Traslados</a></li><li><a href="/es/about/">Nosotros</a></li><li><a href="/es/faq/" aria-current="page">FAQ</a></li><li><a href="/es/contact/">Contacto</a></li></ul>
+      <ul><li><a href="/es/trips/">Excursiones</a></li><li><a href="/es/transfers/">Traslados</a></li><li><a href="/es/#today">Hoy</a></li><li><a href="/es/about/">Nosotros</a></li><li><a href="/es/guides/">Guías</a></li><li><a href="/es/faq/" aria-current="page">FAQ</a></li><li><a href="/es/contact/">Contacto</a></li></ul>
     </nav>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false"
+      <select class="lang-select" id="langSelect" aria-label="Elige tu idioma"><option value="/faq/">English</option><option value="/ar/faq/">العربية</option><option value="/de/faq/">Deutsch</option><option value="/ru/faq/">Русский</option><option value="/fr/faq/">Français</option><option value="/it/faq/">Italiano</option><option value="/pl/faq/">Polski</option><option value="/nl/faq/">Nederlands</option><option value="/es/faq/" selected>Español</option><option value="/cs/faq/">Čeština</option></select>
+      <button class="theme-toggle theme-key" type="button" aria-pressed="true"
         data-dark-label="Oscuro" data-light-label="Claro"
-        aria-label="Toggle theme"><span class="theme-icon">🌙</span> <span class="theme-label">Oscuro</span></button>
+        aria-label="Toggle theme"><span class="theme-label">Claro</span><span class="track"><span class="theme-icon knob">🌙</span></span></button>
+      <button class="btn gold header-ask" type="button" data-open-concierge>Pregunta a Farida</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
-  </div>
-  <div class="container header-sub"><div class="lang-switch"><span>Elige tu idioma:</span> <a href="/faq/" hreflang="en">English</a> <a href="/ar/faq/" hreflang="ar">العربية</a> <a href="/de/faq/" hreflang="de">Deutsch</a> <a href="/ru/faq/" hreflang="ru">Русский</a> <a href="/fr/faq/" hreflang="fr">Français</a> <a href="/it/faq/" hreflang="it">Italiano</a> <a href="/pl/faq/" hreflang="pl">Polski</a> <a href="/nl/faq/" hreflang="nl">Nederlands</a> <a href="/es/faq/" hreflang="es" aria-current="true">Español</a> <a href="/cs/faq/" hreflang="cs">Čeština</a></div>
-    <label class="currency-wrap"><span>Precios en</span>
-      <select id="currencySelect" aria-label="Precios en">
-        <option value="EUR">€ EUR</option>
-        <option value="GBP">£ GBP</option>
-        <option value="USD">$ USD</option>
-        <option value="EGP">E£ EGP</option>
-      </select>
-      <span class="currency-note">Instantánea · 8 dic 2026</span>
-    </label>
   </div>
 </header>
 <main id="main">
@@ -141,31 +177,26 @@
   <div class="container" style="max-width:820px">
     <div class="section-head"><h1>FAQ</h1>
     <p><span class="badge-free">✓ Cancelación gratuita</span></p></div>
-    <div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a0">¿Cómo reservo una excursión?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a0" hidden><p>Elige una excursión en la web y toca el botón de WhatsApp. Dinos la excursión, la fecha y cuántas personas vienen, y confirmaremos tu reserva por WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1">¿La recogida en el hotel está incluida?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a1" hidden><p>Sí. Todas las excursiones incluyen la recogida en tu hotel en la zona de Hurghada. Dinos el nombre de tu hotel cuando reserves por WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2">¿Puedo cancelar gratis?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a2" hidden><p>Sí. Puedes cancelar gratis hasta 24 horas antes de que empiece la excursión. Esta es la política de cancelación de Farida Tours.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3">¿Cómo pago?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a3" hidden><p>Pagas el día de tu excursión, en efectivo o con tarjeta. Los datos de pago se confirman al reservar.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4">¿Qué idiomas habláis?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a4" hidden><p>Nuestro equipo habla inglés, árabe, alemán, ruso y más. Dinos tu idioma cuando reserves por WhatsApp y haremos todo lo posible por asignarte el guía adecuado.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5">¿Pueden venir los niños a las excursiones?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a5" hidden><p>Sí, los niños son bienvenidos en la mayoría de las excursiones. Dinos las edades de tus hijos cuando reserves por WhatsApp y te aconsejaremos sobre la mejor excursión para tu familia.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6">¿Qué debo llevar?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a6" hidden><p>Lleva protección solar, un sombrero, bañador y una toalla para las excursiones por mar, y calzado cómodo para las excursiones por la ciudad y los templos. Te diremos exactamente qué llevar para tu excursión cuando reserves.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a7">¿Ofrecéis traslados al aeropuerto?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a7" hidden><p>Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio.</p></div></div>
+    <div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a0">¿Cómo reservo una excursión?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a0" hidden><p>Elige una excursión en la web y toca el botón de WhatsApp. Dinos la excursión, la fecha y cuántas personas vienen, y confirmaremos tu reserva por WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1">¿La recogida en el hotel está incluida?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a1" hidden><p>Sí. Todas las excursiones incluyen la recogida en tu hotel en la zona de Hurghada. Dinos el nombre de tu hotel cuando reserves por WhatsApp.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2">¿Puedo cancelar gratis?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a2" hidden><p>Sí. Puedes cancelar gratis hasta 24 horas antes de que empiece la excursión. Esta es la política de cancelación de Farida Tours.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3">¿Cómo pago?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a3" hidden><p>Pagas el día de tu excursión, en efectivo o con tarjeta. Los datos de pago se confirman al reservar.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4">¿Qué idiomas habláis?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a4" hidden><p>Nuestro equipo habla inglés, árabe, alemán, ruso y más. Dinos tu idioma cuando reserves por WhatsApp y haremos todo lo posible por asignarte el guía adecuado.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5">¿Pueden venir los niños a las excursiones?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a5" hidden><p>Sí, los niños son bienvenidos en la mayoría de las excursiones. Dinos las edades de tus hijos cuando reserves por WhatsApp y te aconsejaremos sobre la mejor excursión para tu familia.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6">¿Qué debo llevar?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a6" hidden><p>Lleva protección solar, un sombrero, bañador y una toalla para las excursiones por mar, y calzado cómodo para las excursiones por la ciudad y los templos. Te diremos exactamente qué llevar para tu excursión cuando reserves.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a7">¿Ofrecéis traslados al aeropuerto?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a7" hidden><p>Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a8">¿Puedo reservar gratis y pagar el día?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a8" hidden><p>Ese es el plan: reserva ahora, paga en efectivo o con tarjeta al recoger. Farida lo está confirmando — pregunta en WhatsApp antes de reservar.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a9">¿Cuál es el precio infantil?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a9" hidden><p>Las tarifas infantiles se están confirmando. Indica la edad de tus hijos al reservar y te diremos el precio infantil antes de confirmar.</p></div></div><div class="faq-item reveal"><h2 style="margin:0"><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a10">¿Y si el mar está demasiado agitado?<span aria-hidden="true">+</span></button></h2><div class="faq-a" id="faq-a10" hidden><p>El plan es cambio gratis a otro día para salidas al mar con mar agitado. Farida confirma esta promesa.</p></div></div>
   </div>
 </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div>
-      <a class="brand" href="/es/">Farida <b>Tours</b></a>
-      <p>Farida Tours es tu equipo local en Hurghada. Excursiones por mar, El Cairo, Luxor, safaris por el desierto y traslados al aeropuerto — todo se reserva fácilmente por WhatsApp, con recogida en el hotel incluida.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/es/"><span class="brand-mark">F</span><span><span class="brand-name">FARIDA</span><br><span class="brand-sub">Tours · Hurghada</span></span></a>
+        <p>Farida Tours es tu equipo local en Hurghada. Excursiones por mar, El Cairo, Luxor, safaris por el desierto y traslados al aeropuerto — todo se reserva fácilmente por WhatsApp, con recogida en el hotel incluida.</p>
+      </div>
+      <div>
+        <h3>Encuentra Farida Tours</h3>
+        <p>Encuéntranos en Hurghada — la dirección completa, próximamente.</p>
+        <p><button class="btn gold" type="button" data-open-concierge>Pregunta a Farida</button>
+        <a class="btn" href="/es/contact/">Contacto</a></p>
+      </div>
     </div>
-    <div>
-      <h3>Contacto</h3>
-      <p><a class="btn whatsapp small" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21">WhatsApp</a></p>
-      <p>Hurghada, Egypt</p>
-    </div>
-    <div>
-      <h3>Excursiones</h3>
-      <p><a href="/es/trips/">Nuestras excursiones</a><br>
-      <a href="/es/transfers/">Traslados</a><br>
-      <a href="/es/faq/">FAQ</a></p>
-      <h3>Guías de Hurghada</h3>
-      <p><a href="/es/guides/hurghada-airport-transfer-guide/">Guía de traslados al aeropuerto de Hurghada</a><br><a href="/es/guides/giftun-vs-orange-bay/">Isla Giftun vs Orange Bay</a><br><a href="/es/guides/best-time-to-visit-hurghada/">Mejor época para visitar Hurghada</a><br><a href="/es/guides/cairo-in-one-day-from-hurghada/">El Cairo en un día desde Hurghada</a><br><a href="/es/guides/luxor-in-one-day-from-hurghada/">Luxor en un día desde Hurghada</a><br><a href="/es/guides/best-months-to-visit-hurghada/">Mejores meses para visitar Hurghada</a><br></p>
-    </div>
+    <div class="fine"><span>© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></span><span>Precios provisionales — número de WhatsApp pronto</span></div>
   </div>
-  <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 <button class="wa-fab" id="waFab" type="button" aria-label="Reserva por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>
