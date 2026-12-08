@@ -72,6 +72,8 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
+<div class="site-veil" aria-hidden="true"></div>
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/ar/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
@@ -85,7 +87,17 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
   </div>
-  <div class="container"><div class="lang-switch"><span>اختر لغتك:</span> <a href="/" hreflang="en">English</a> <a href="/ar/" hreflang="ar" aria-current="true">العربية</a> <a href="/de/" hreflang="de">Deutsch</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/fr/" hreflang="fr">Français</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/nl/" hreflang="nl">Nederlands</a> <a href="/es/" hreflang="es">Español</a> <a href="/cs/" hreflang="cs">Čeština</a></div></div>
+  <div class="container header-sub"><div class="lang-switch"><span>اختر لغتك:</span> <a href="/" hreflang="en">English</a> <a href="/ar/" hreflang="ar" aria-current="true">العربية</a> <a href="/de/" hreflang="de">Deutsch</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/fr/" hreflang="fr">Français</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/nl/" hreflang="nl">Nederlands</a> <a href="/es/" hreflang="es">Español</a> <a href="/cs/" hreflang="cs">Čeština</a></div>
+    <label class="currency-wrap"><span>الأسعار بـ</span>
+      <select id="currencySelect" aria-label="الأسعار بـ">
+        <option value="EUR">€ EUR</option>
+        <option value="GBP">£ GBP</option>
+        <option value="USD">$ USD</option>
+        <option value="EGP">E£ EGP</option>
+      </select>
+      <span class="currency-note">لقطة · 8 ديسمبر 2026</span>
+    </label>
+  </div>
 </header>
 <main id="main">
 <section class="hero" data-trip-names="[&quot;رحلة نيفرتاري البحرية الفاخرة: غواصة، غطس سطحي وعشاء&quot;, &quot;يخت النخبة VIP: تجربة فاخرة في البحر الأحمر&quot;, &quot;جولة الغطس السطحي في بيت الدلافين&quot;, &quot;مغامرة الغوص – اكتشف البحر الأحمر&quot;, &quot;جزيرة عدن – غطس سطحي وشاطئ مثالي&quot;, &quot;يوم الغطس السطحي والشاطئ في جزيرة هولا-هولا&quot;, &quot;جزيرة ماجاويش – غطس سطحي ويوم شاطئ&quot;, &quot;جزيرة محمية – غطس سطحي ويوم شاطئ مميز&quot;]">
@@ -139,7 +151,7 @@
     <h3><a href="/ar/trips/nefertari-luxury-sea-trip/">رحلة نيفرتاري البحرية الفاخرة: غواصة، غطس سطحي وعشاء</a></h3>
     <div class="trip-meta"><span>المدة: المدة عند الطلب</span>
     <span>مغامرات البحر</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €90 <span class="per">للشخص</span><span class="egp" data-eur="90"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">للشخص</span><span class="egp" data-eur="90"></span></p>
     <ul class="trip-highlights"><li>رحلة غواصة إلى الشعاب المرجانية</li><li>محطات للغطس السطحي في البحر الأحمر</li><li>عشاء على متن القارب</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -154,7 +166,7 @@
     <h3><a href="/ar/trips/dolphin-house-snorkeling/">جولة الغطس السطحي في بيت الدلافين</a></h3>
     <div class="trip-meta"><span>المدة: 6–7 ساعات</span>
     <span>مغامرات البحر</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €25 <span class="per">للشخص</span><span class="egp" data-eur="25"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="25">€25</span> <span class="per">للشخص</span><span class="egp" data-eur="25"></span></p>
     <ul class="trip-highlights"><li>شعاب بيت الدلافين</li><li>مشاهدة الدلافين البرية</li><li>محطات للغطس السطحي</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -169,7 +181,7 @@
     <h3><a href="/ar/trips/eden-island/">جزيرة عدن – غطس سطحي وشاطئ مثالي</a></h3>
     <div class="trip-meta"><span>المدة: 7–8 ساعات</span>
     <span>مغامرات البحر</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €40 <span class="per">للشخص</span><span class="egp" data-eur="40"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">للشخص</span><span class="egp" data-eur="40"></span></p>
     <ul class="trip-highlights"><li>شاطئ جزيرة عدن</li><li>غطس سطحي فوق الشعاب</li><li>يوم شاطئ كامل</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -184,7 +196,7 @@
     <h3><a href="/ar/trips/orange-bay-giftun-island/">يوم الغطس السطحي والشاطئ في أورانج باي (جزيرة جفتون)</a></h3>
     <div class="trip-meta"><span>المدة: 7–8 ساعات</span>
     <span>مغامرات البحر</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €30 <span class="per">للشخص</span><span class="egp" data-eur="30"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="30">€30</span> <span class="per">للشخص</span><span class="egp" data-eur="30"></span></p>
     <ul class="trip-highlights"><li>أورانج باي في جزيرة جفتون</li><li>شاطئ رملي أبيض</li><li>محطات للغطس السطحي</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -199,7 +211,7 @@
     <h3><a href="/ar/trips/cairo-golden-bus-gem/">جولة القاهرة بالحافلة الذهبية – المتحف المصري الكبير</a></h3>
     <div class="trip-meta"><span>المدة: يوم واحد</span>
     <span>القاهرة</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €80 <span class="per">للشخص</span><span class="egp" data-eur="80"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="80">€80</span> <span class="per">للشخص</span><span class="egp" data-eur="80"></span></p>
     <ul class="trip-highlights"><li>المتحف المصري الكبير</li><li>يوم كامل في القاهرة</li><li>حافلة كبيرة، حتى 50 شخصاً</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -214,7 +226,7 @@
     <h3><a href="/ar/trips/luxor-balloon-overnight/">جولة الأقصر بالمنطاد بالحافلة الصغيرة المميزة – يوم وليلة</a></h3>
     <div class="trip-meta"><span>المدة: يومان / ليلة واحدة</span>
     <span>الأقصر</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €150 <span class="per">للشخص</span><span class="egp" data-eur="150"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="150">€150</span> <span class="per">للشخص</span><span class="egp" data-eur="150"></span></p>
     <ul class="trip-highlights"><li>رحلة منطاد هواء ساخن عند شروق الشمس</li><li>معابد الأقصر ومقابرها</li><li>رحلة ليلية، يومان / ليلة واحدة</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -229,7 +241,7 @@
     <h3><a href="/ar/trips/dolphin-house-marsa-alam/">بيت الدلافين في مرسى علم – غطس سطحي ومشاهدة الدلافين</a></h3>
     <div class="trip-meta"><span>المدة: 14 ساعة</span>
     <span>مرسى علم</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €90 <span class="per">للشخص</span><span class="egp" data-eur="90"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">للشخص</span><span class="egp" data-eur="90"></span></p>
     <ul class="trip-highlights"><li>بيت الدلافين، مرسى علم</li><li>مشاهدة الدلافين البرية</li><li>غطس سطحي على الشعاب الجنوبية</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -244,7 +256,7 @@
     <h3><a href="/ar/trips/super-safari/">سوبر سفاري – مغامرة صحراوية كاملة</a></h3>
     <div class="trip-meta"><span>المدة: 5–6 ساعات</span>
     <span>رحلة الصحراء</span> <span class="badge-free">✓ إلغاء مجاني</span></div>
-    <p class="trip-price"><span class="from">ابتداءً من</span> €50 <span class="per">للشخص</span><span class="egp" data-eur="50"></span></p>
+    <p class="trip-price"><span class="from">ابتداءً من</span> <span class="price-amount" data-eur="50">€50</span> <span class="per">للشخص</span><span class="egp" data-eur="50"></span></p>
     <ul class="trip-highlights"><li>كثبان الصحراء بالدراجات الرباعية والجيب</li><li>زيارة قرية بدوية</li><li>عشاء وعرض في الصحراء</li></ul>
     <p class="included-line">تُؤكَّد جميع المشمولات عبر WhatsApp</p>
     <div class="trip-card-actions">
@@ -280,7 +292,24 @@
       <h2>أدلة الغردقة</h2>
     </div>
     <div class="why-grid">
-      <div class="why-card reveal"><h3>دليل المواصلات من مطار الغردقة</h3><p>كل ما تحتاج معرفته عن الوصول من مطار الغردقة الدولي إلى فندقك: كيف تعمل المواصلة الخاصة، وكم تكلف، وماذا يحدث إذا تأخرت رحلتك.</p><p><a href="/ar/guides/hurghada-airport-transfer-guide/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>جزيرة جفتون مقابل أورانج باي</h3><p>أورانج باي شاطئ في جزيرة جفتون، لذا فهما ليسا متنافسين — إنهما الجزيرة نفسها، تُرى بطريقتين. إليك كيف يختلفان وكيف تختار بينهما.</p><p><a href="/ar/guides/giftun-vs-orange-bay/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>أفضل وقت لزيارة الغردقة</h3><p>الغردقة دافئة طوال العام، لكن الفصول تبدو مختلفة جداً. إليك متى تأتي لأدفأ بحر وألطف طقس وأهدأ الشواطئ.</p><p><a href="/ar/guides/best-time-to-visit-hurghada/">اقرأ الدليل →</a></p></div>
+      <div class="why-card reveal"><h3>دليل المواصلات من مطار الغردقة</h3><p>كل ما تحتاج معرفته عن الوصول من مطار الغردقة الدولي إلى فندقك: كيف تعمل المواصلة الخاصة، وكم تكلف، وماذا يحدث إذا تأخرت رحلتك.</p><p><a href="/ar/guides/hurghada-airport-transfer-guide/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>جزيرة جفتون مقابل أورانج باي</h3><p>أورانج باي شاطئ في جزيرة جفتون، لذا فهما ليسا متنافسين — إنهما الجزيرة نفسها، تُرى بطريقتين. إليك كيف يختلفان وكيف تختار بينهما.</p><p><a href="/ar/guides/giftun-vs-orange-bay/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>أفضل وقت لزيارة الغردقة</h3><p>الغردقة دافئة طوال العام، لكن الفصول تبدو مختلفة جداً. إليك متى تأتي لأدفأ بحر وألطف طقس وأهدأ الشواطئ.</p><p><a href="/ar/guides/best-time-to-visit-hurghada/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>القاهرة في يوم واحد من الغردقة</h3><p>الأهرامات والمتحف المصري الكبير في يوم طويل لا يُنسى.</p><p><a href="/ar/guides/cairo-in-one-day-from-hurghada/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>الأقصر في يوم واحد من الغردقة</h3><p>الكرنك ووادي الملوك والنيل — أقرب من القاهرة وبنفس العظمة.</p><p><a href="/ar/guides/luxor-in-one-day-from-hurghada/">اقرأ الدليل →</a></p></div><div class="why-card reveal"><h3>أفضل شهور زيارة الغردقة</h3><p>بحر دافئ وشمس لطيفة وماء هادئ — هكذا يبدو العام.</p><p><a href="/ar/guides/best-months-to-visit-hurghada/">اقرأ الدليل →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="promises">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">معلومات مهمة</span>
+      <h2>احجز بثقة</h2>
+      <p>الوعود التي يسأل عنها السياح أكثر — وكل واحد مُعلّم حتى تؤكده فريدة.</p>
+    </div>
+    <div class="promise-grid">
+      <article class="promise reveal"><div class="promise-icon">💶</div><h3>احجز مجانًا وادفع في نفس اليوم</h3><p>احجز الآن وادفع نقدًا أو بالبطاقة عند الاستلام — بدون دفع اليوم.</p><span class="confirm-badge">بانتظار تأكيد فريدة</span></article>
+      <article class="promise reveal"><div class="promise-icon">👨‍👩‍👧</div><h3>أسعار الأطفال للعائلات</h3><p>أخبرنا بأعمار أطفالك عند الحجز وسنخبرك بسعر الطفل قبل التأكيد.</p><span class="confirm-badge">بانتظار تأكيد فريدة</span></article>
+      <article class="promise reveal"><div class="promise-icon">🦺</div><h3>مرشدون مرخّصون وسلامة</h3><p>مرشدون مرخّصون، سترات نجاة في رحلات البحر، وتأمين مشمول.</p><span class="confirm-badge">بانتظار تأكيد فريدة</span></article>
+      <article class="promise reveal"><div class="promise-icon">🌊</div><h3>وعد سوء الطقس</h3><p>إذا كان البحر هائجًا، انقل رحلتك البحرية ليوم آخر مجانًا.</p><span class="confirm-badge">بانتظار تأكيد فريدة</span></article>
+      <article class="promise reveal"><div class="promise-icon">💬</div><h3>رد سريع على واتساب</h3><p>نرد على واتساب خلال 15 دقيقة، 8:00–22:00.</p><span class="confirm-badge">بانتظار تأكيد فريدة</span></article>
     </div>
   </div>
 </section>
@@ -308,6 +337,33 @@
       <a class="btn small" href="https://www.google.com/maps/search/Farida+Tours+Hurghada" target="_blank" rel="noopener">Google Maps</a>
     </p>
     <p class="muted" style="text-align:center">Links go to platform searches — Farida Tours is not yet listed on GetYourGuide or Viator, and has no Google Maps listing yet.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">اتصل بنا</span>
+      <h2>اعثر على فريدة تورز</h2>
+      <p>مقرّنا في الغردقة ونستلمك من فنادق المنطقة.</p>
+    </div>
+    <div class="contact-layout">
+      <article class="contact-card reveal">
+        <h3>Farida Tours · Hurghada, Egypt</h3>
+        <p>العنوان الدقيق وملف Google التجاري سيُضافان — حتى ذلك الحين راسلنا ونأتي إلى فندقك.</p>
+        <p>نرد على واتساب خلال 15 دقيقة، 8:00–22:00.</p>
+        <span class="confirm-badge">بانتظار تأكيد فريدة</span>
+        <div class="contact-actions">
+          <button class="btn gold" type="button" data-open-concierge>اسأل فريدة</button>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hurghada%2C%20Egypt" target="_blank" rel="noopener">افتح في الخرائط</a>
+        </div>
+      </article>
+      <div class="contact-map reveal">
+        <img src="/assets/photos/hero-marina-1.jpg" alt="Hurghada Marina, Egypt" loading="lazy">
+        <div class="contact-map-in"><b>Hurghada, Egypt</b><span>استلام من الفنادق في الغردقة والجونة ومكادي باي وسهل حشيش وسفاجا.</span>
+        <a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=Hurghada%2C%20Egypt" target="_blank" rel="noopener">افتح في الخرائط</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -341,12 +397,13 @@
       <a href="/ar/transfers/">المواصلات</a><br>
       <a href="/ar/faq/">الأسئلة الشائعة</a></p>
       <h3>أدلة الغردقة</h3>
-      <p><a href="/ar/guides/hurghada-airport-transfer-guide/">دليل المواصلات من مطار الغردقة</a><br><a href="/ar/guides/giftun-vs-orange-bay/">جزيرة جفتون مقابل أورانج باي</a><br><a href="/ar/guides/best-time-to-visit-hurghada/">أفضل وقت لزيارة الغردقة</a><br></p>
+      <p><a href="/ar/guides/hurghada-airport-transfer-guide/">دليل المواصلات من مطار الغردقة</a><br><a href="/ar/guides/giftun-vs-orange-bay/">جزيرة جفتون مقابل أورانج باي</a><br><a href="/ar/guides/best-time-to-visit-hurghada/">أفضل وقت لزيارة الغردقة</a><br><a href="/ar/guides/cairo-in-one-day-from-hurghada/">القاهرة في يوم واحد من الغردقة</a><br><a href="/ar/guides/luxor-in-one-day-from-hurghada/">الأقصر في يوم واحد من الغردقة</a><br><a href="/ar/guides/best-months-to-visit-hurghada/">أفضل شهور زيارة الغردقة</a><br></p>
     </div>
   </div>
   <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+<button class="wa-fab" id="waFab" type="button" aria-label="احجز عبر WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>واتساب</span></button>
 <script src="/assets/js/concierge.js" data-knowledge="/assets/data/knowledge.json" data-whatsapp="+201000000000"></script>
 <script src="/assets/js/widgets.js"></script>
 <script src="/assets/js/main.js"></script>
