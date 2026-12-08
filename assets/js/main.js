@@ -686,25 +686,31 @@
   /* ---------- back to top ---------- */
   var btt = $('#backToTop');
   if (btt) {
-    var bttIdleTimer = null;
-    /* On phones the button must never cover text while the user is
-       scrolling: hide it during scroll, show it (small + faint, see
-       CSS) only once scrolling has stopped for a second. Desktop
-       behaviour is unchanged. */
+    var bttHideTimer = null;
+    var bttLastY = window.scrollY || 0;
+    /* On phones the button must never sit over text while the user
+       reads: it appears only while the user scrolls UP (past 600px),
+       hides the moment they scroll down, and hides again 1.5s after
+       scrolling stops. Desktop behaviour is unchanged. */
     var bttNarrow = function () {
       return window.matchMedia ? window.matchMedia('(max-width: 600px)').matches : false;
     };
     var bttUpdate = function () {
-      var show = window.scrollY > 600;
-      btt.classList.toggle('show', show);
-      if (show && bttNarrow()) {
-        btt.classList.remove('btt-idle');
-        if (bttIdleTimer) window.clearTimeout(bttIdleTimer);
-        bttIdleTimer = window.setTimeout(function () { btt.classList.add('btt-idle'); }, 1000);
-      } else {
-        if (bttIdleTimer) window.clearTimeout(bttIdleTimer);
-        btt.classList.add('btt-idle');
+      var y = window.scrollY || 0;
+      if (!bttNarrow()) {
+        btt.classList.toggle('show', y > 600);
+        bttLastY = y;
+        return;
       }
+      if (y > 600 && y < bttLastY) {
+        btt.classList.add('show');
+        if (bttHideTimer) window.clearTimeout(bttHideTimer);
+        bttHideTimer = window.setTimeout(function () { btt.classList.remove('show'); }, 1500);
+      } else {
+        if (bttHideTimer) window.clearTimeout(bttHideTimer);
+        btt.classList.remove('show');
+      }
+      bttLastY = y;
     };
     window.addEventListener('scroll', bttUpdate, { passive: true });
     bttUpdate();
