@@ -7,6 +7,7 @@
   --gold:#c9a227; --gold-soft:#f7efce;
   --navy:#0b1e2e; --shadow:0 10px 30px rgba(11,30,46,.10);
   --radius:16px; --header-h:64px;
+  --veil:rgba(255,255,255,.80);
 }
 html[data-theme="dark"]{
   --bg:#0b1e2e; --surface:#10293d; --surface-2:#0e2536; --card:#122c40;
@@ -14,6 +15,7 @@ html[data-theme="dark"]{
   --sea:#38b6d3; --sea-dark:#7fd4e8; --sea-soft:#12394a;
   --gold:#e3c15a; --gold-soft:#2a230f;
   --shadow:0 10px 30px rgba(0,0,0,.45);
+  --veil:rgba(7,23,28,.85);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -76,6 +78,11 @@ section{padding:56px 0}
   width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:1.2rem;backdrop-filter:blur(4px)}
 .hero-nav:hover{background:rgba(255,255,255,.32)}
 .hero-prev{inset-inline-start:16px}.hero-next{inset-inline-end:16px}
+/* Below 1100px the mid-height arrows can sit on top of the hero subtitle,
+   so park them just above the dots instead of at the middle of the hero. */
+@media (max-width:1100px){
+  .hero-nav{top:auto;bottom:86px;transform:none}
+}
 .hero-dots{position:absolute;z-index:5;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
 .hero-dots button{width:10px;height:10px;border-radius:50%;border:1px solid #fff;background:transparent;cursor:pointer;padding:0}
 .hero-dots button.active{background:var(--gold);border-color:var(--gold)}
@@ -199,6 +206,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sea);outline-off
 .site-footer a{color:#9fd8e8}
 .site-footer .brand{color:#fff}
 .site-footer .fine{border-top:1px solid rgba(255,255,255,.15);padding:16px 20px;text-align:center;font-size:.85rem;color:#9fb8c2}
+.site-footer .fine .credit{position:relative;cursor:pointer;color:#fff;border-bottom:1px dotted #9fb8c2}
+.site-footer .fine .credit-nums{display:none;position:absolute;bottom:140%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#0b2233;color:#fff;padding:8px 12px;border-radius:8px;font-size:.85rem;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:5}
+.site-footer .fine .credit-nums a{color:#9fd8e8;text-decoration:none}
+.site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums{display:block}
 
 /* ---------- floating bits ---------- */
 .back-to-top{position:fixed;bottom:96px;inset-inline-end:18px;z-index:90;width:44px;height:44px;border-radius:50%;
@@ -255,3 +266,82 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sea);outline-off
 .price-table thead th{background:var(--surface);position:sticky;top:0;font-weight:700}
 .price-table tbody tr:hover{background:var(--surface-2)}
 .guide-card h3{margin:0 0 6px}
+
+/* ===== Preview port (Dec 2026) — site video, gold arrow, WA float,
+   sticky price bar, currency switcher, promises, contact, trip extras ===== */
+
+/* Page background must stay see-through so the fixed site video shows. */
+body{background:transparent}
+html{background:var(--bg)}
+
+/* Site-wide Egypt video background (below the hero, never inside it). */
+.site-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;pointer-events:none}
+.site-veil{position:fixed;inset:0;background:var(--veil);z-index:-1;pointer-events:none}
+
+/* Header sub-row: language switch + currency switcher side by side. */
+.header-sub{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.currency-wrap{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--muted)}
+.currency-wrap select{border:1px solid var(--border);border-radius:999px;padding:7px 10px;background:var(--card);color:var(--text);font-weight:700;font-size:.92rem}
+.currency-note{font-size:.8rem;color:var(--muted)}
+
+/* Gold jump-up arrow (bottom-left, like the preview). */
+.back-to-top{inset-inline-start:22px;inset-inline-end:auto;bottom:22px;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#d4a017,#a67c00);color:#fff;box-shadow:0 10px 26px rgba(212,160,23,.45);display:flex;align-items:center;justify-content:center;padding:0;border:none;opacity:0;pointer-events:none;transform:translateY(8px)}
+.back-to-top.show{opacity:1;pointer-events:auto;transform:none;display:flex}
+.back-to-top:hover{transform:translateY(-3px);background:linear-gradient(135deg,#e0aa1a,#b88900)}
+.back-to-top svg{width:26px;height:26px}
+
+/* Floating WhatsApp button (bottom-right, above the concierge fab). */
+.wa-fab{position:fixed;inset-inline-end:22px;bottom:92px;z-index:1200;display:inline-flex;align-items:center;gap:8px;background:#128c4b;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-weight:800;font-size:.95rem;box-shadow:0 10px 26px rgba(18,140,75,.42);cursor:pointer}
+.wa-fab:hover{background:#0f7a40}
+.wa-fab svg{width:24px;height:24px;flex:0 0 auto}
+
+/* Sticky price + Book bar — trip pages, phones only. */
+.sticky-price{display:none}
+@media(max-width:760px){
+  .sticky-price{position:fixed;left:0;right:0;bottom:0;z-index:1200;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);color:var(--text);border-top:1px solid var(--border);box-shadow:0 -10px 28px rgba(0,0,0,.18);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+  .sticky-price .sp-amount{font-weight:900;font-size:1.25rem}
+  .sticky-price .sp-sub{color:var(--muted);font-size:.86rem;margin-inline-start:8px}
+  .sticky-price .btn{white-space:nowrap}
+  body.trip-page{padding-bottom:92px}
+  body.trip-page .wa-fab{bottom:168px}
+  body.trip-page .farida-fab{bottom:92px}
+  body.trip-page .back-to-top{bottom:104px}
+}
+
+/* Section eyebrow (small gold label above headings). */
+.eyebrow{display:block;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+
+/* Promises section. */
+.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.promise{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 16px}
+.promise h3{margin:4px 0 6px;font-size:1.05rem}
+.promise p{color:var(--muted);margin:0 0 10px}
+.promise-icon{font-size:1.5rem}
+.confirm-badge{display:inline-block;background:linear-gradient(135deg,#d4a017,#a67c00);color:#fff;font-weight:800;font-size:.78rem;border-radius:999px;padding:5px 10px}
+
+/* Trip page extras. */
+.trip-practical{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.trip-practical h3{margin:0 0 8px;font-size:1rem}
+.trip-practical p{margin:6px 0;color:var(--muted)}
+.trip-practical ul{margin:0;padding-inline-start:18px;color:var(--muted)}
+.pickup-time{font-weight:800;font-size:1.05rem}
+.trip-child{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-top:16px}
+.trip-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.trip-badges span{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 12px;font-size:.9rem;font-weight:700}
+.price-amount{font-weight:900}
+
+/* Contact section. */
+.contact-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:stretch}
+.contact-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.contact-card h3{margin-top:0}
+.contact-card p{color:var(--muted)}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.contact-map{border-radius:16px;overflow:hidden;position:relative;min-height:260px}
+.contact-map img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.contact-map-in{position:absolute;inset-inline:0;bottom:0;padding:14px;background:rgba(5,20,28,.78);color:#fff}
+.contact-map-in b{display:block;font-size:1.05rem}
+.contact-map-in span{display:block;font-size:.92rem;opacity:.92;margin:2px 0 10px}
+@media(max-width:760px){
+  .contact-layout{grid-template-columns:1fr}
+  .trip-practical{grid-template-columns:1fr}
+}

@@ -45,18 +45,9 @@
       if (eurEl && rates.EGP) eurEl.textContent = 'E£ ' + Number(rates.EGP).toFixed(2);
       if (usdEl && rates.USD_EGP) usdEl.textContent = 'E£ ' + Number(rates.USD_EGP).toFixed(2);
       if (updEl && whenText) updEl.textContent = whenText;
-      // Live EGP next to every trip price: each [data-eur] span shows
-      // "≈ E£ N". If the rate fetch failed, the spans stay empty (EUR only)
-      // — never a made-up rate.
-      if (rates.EGP) updateEgpPrices(Number(rates.EGP));
-    }
-    function updateEgpPrices(ratePerEur) {
-      document.querySelectorAll('[data-eur]').forEach(function (el) {
-        var eur = parseFloat(el.getAttribute('data-eur'));
-        if (isNaN(eur)) return;
-        var egp = Math.round(eur * ratePerEur);
-        el.textContent = '≈ E£ ' + egp.toLocaleString(undefined);
-      });
+      // NOTE: price amounts ([data-eur]) are NOT touched here any more.
+      // The currency switcher in main.js owns them and converts from the
+      // dated 8 Dec 2026 snapshot rates (labelled as a snapshot).
     }
     function showFail() { fxBox.innerHTML = '<p class="error">' + failFx + '</p>'; }
     // Primary: exchangerate-api (base EUR). Fallback: frankfurter.app (base EUR).

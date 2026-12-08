@@ -119,7 +119,7 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 - Home: https://faridatours.com/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
 - All trips: https://faridatours.com/trips/
 - Trip pages: https://faridatours.com/trips/<slug>/
-- Guide pages: https://faridatours.com/guides/<slug>/ (3 guides)
+- Guide pages: https://faridatours.com/guides/<slug>/ (6 guides)
 - Transfers: https://faridatours.com/transfers/
 - About: https://faridatours.com/about/
 - FAQ: https://faridatours.com/faq/

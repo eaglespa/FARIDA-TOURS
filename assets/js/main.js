@@ -76,6 +76,103 @@
     }
   }
 
+  /* ---------- site video background: whole site below the hero ---------- */
+  var siteVideo = $('#siteVideo');
+  if (siteVideo) {
+    var siteReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    function heroOnScreen() {
+      var hero = $('.hero');
+      if (!hero) return false;
+      var r = hero.getBoundingClientRect();
+      return r.bottom > 0 && r.top < window.innerHeight;
+    }
+    function sitePlayPause() {
+      if (document.hidden || heroOnScreen()) { try { siteVideo.pause(); } catch (e) {} return; }
+      var p = siteVideo.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    siteVideo.addEventListener('error', function () { siteVideo.style.display = 'none'; });
+    if (!siteReduced && !saveData) {
+      var ssrc = siteVideo.getAttribute('data-src');
+      if (ssrc) {
+        var sEl = document.createElement('source');
+        sEl.src = ssrc; sEl.type = 'video/mp4';
+        siteVideo.appendChild(sEl);
+        siteVideo.load();
+        if ('IntersectionObserver' in window) {
+          var heroEl2 = $('.hero');
+          if (heroEl2) {
+            var io = new IntersectionObserver(function (entries) {
+              entries.forEach(function (en) {
+                if (en.isIntersecting) { try { siteVideo.pause(); } catch (e) {} }
+                else if (!document.hidden) sitePlayPause();
+              });
+            }, { threshold: 0.12 });
+            io.observe(heroEl2);
+          }
+        }
+        document.addEventListener('visibilitychange', sitePlayPause);
+        sitePlayPause();
+      }
+    } else {
+      siteVideo.style.display = 'none';
+    }
+  }
+
+  /* ---------- currency switcher: dated snapshot rates, never live ---------- */
+  // Rates are a Finnhub snapshot from 8 Dec 2026 (same as the preview).
+  // The switcher labels them as a snapshot in every language; the live
+  // FX widget in widgets.js stays separate and shows its own update date.
+  var FX = { EUR_EGP: 58.68, USD_EGP: 54.00, GBP_EGP: 70.22 };
+  var CUR_SYM = { EUR: '€', GBP: '£', USD: '$', EGP: 'E£ ' };
+  function fmtNum(n) { return Math.round(n).toLocaleString('en-US'); }
+  function money(eur) {
+    var cur = window.__faridaCurrency || 'EUR';
+    if (cur === 'EUR') return '€' + eur;
+    if (cur === 'GBP') return '£' + fmtNum(eur * FX.EUR_EGP / FX.GBP_EGP);
+    if (cur === 'USD') return '$' + fmtNum(eur * FX.EUR_EGP / FX.USD_EGP);
+    return 'E£ ' + fmtNum(eur * FX.EUR_EGP);
+  }
+  function moneyAlt(eur) {
+    var cur = window.__faridaCurrency || 'EUR';
+    if (cur === 'EUR') return '≈ E£' + fmtNum(eur * FX.EUR_EGP);
+    if (cur === 'EGP') return '≈ €' + eur;
+    return '≈ €' + eur + ' · E£' + fmtNum(eur * FX.EUR_EGP);
+  }
+  function applyCurrency(cur) {
+    window.__faridaCurrency = cur;
+    $$('.price-amount[data-eur]').forEach(function (el) {
+      el.textContent = money(parseFloat(el.getAttribute('data-eur')));
+    });
+    $$('.egp[data-eur]').forEach(function (el) {
+      el.textContent = moneyAlt(parseFloat(el.getAttribute('data-eur')));
+    });
+    $$('.price-cell[data-eur]').forEach(function (el) {
+      var v = parseFloat(el.getAttribute('data-eur'));
+      el.textContent = money(v) + (el.getAttribute('data-est') ? ' *' : '');
+    });
+    $$('.tbl-cur').forEach(function (el) { el.textContent = CUR_SYM[cur].trim(); });
+  }
+  var currencySelect = $('#currencySelect');
+  if (currencySelect) {
+    var savedCur = 'EUR';
+    try { savedCur = window.localStorage.getItem('farida-currency') || 'EUR'; } catch (e) {}
+    if (!CUR_SYM[savedCur]) savedCur = 'EUR';
+    currencySelect.value = savedCur;
+    applyCurrency(savedCur);
+    currencySelect.addEventListener('change', function () {
+      var cur = currencySelect.value;
+      try { window.localStorage.setItem('farida-currency', cur); } catch (e) {}
+      applyCurrency(cur);
+      // Re-render the transfer calculator result in the new currency.
+      var calcForm = $('#transferCalc');
+      if (calcForm) calcForm.dispatchEvent(new Event('change'));
+    });
+  } else {
+    applyCurrency('EUR');
+  }
+
   /* ---------- hero slideshow: 6s/slide, dots + arrows, pause on hover ---------- */
   var heroEl = $('.hero');
   var slides = $$('.hero-slide');
@@ -147,27 +244,39 @@
 
   /* ---------- animated counters ---------- */
   var counters = $$('[data-count]');
-  if (counters.length && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        cio.unobserve(en.target);
-        var target = parseInt(en.target.getAttribute('data-count'), 10) || 0;
-        var start = null, dur = 1100;
-        function step(ts) {
-          if (!start) start = ts;
-          var p = Math.min((ts - start) / dur, 1);
-          en.target.textContent = Math.round(target * (0.2 + 0.8 * p * (2 - p) / 1.0 * 1) * 1) >= target
-            ? String(target) : String(Math.round(target * p));
-          if (p < 1) window.requestAnimationFrame(step);
-          else en.target.textContent = String(target);
-        }
-        window.requestAnimationFrame(step);
+  function runCounter(el) {
+    if (el.getAttribute('data-done')) return;
+    el.setAttribute('data-done', '1');
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var start = null, dur = 1100;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 2);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) window.requestAnimationFrame(step);
+      else el.textContent = String(target);
+    }
+    window.requestAnimationFrame(step);
+  }
+  if (counters.length) {
+    if ('IntersectionObserver' in window) {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { cio.unobserve(en.target); runCounter(en.target); }
+        });
+      }, { threshold: 0.15 });
+      counters.forEach(function (el) { cio.observe(el); });
+    } else {
+      counters.forEach(runCounter);
+    }
+    /* Safety net: never leave a counter stuck at 0 — if the observer
+       never fires for any reason, fill the number in anyway. */
+    window.setTimeout(function () {
+      counters.forEach(function (el) {
+        if (el.textContent === '0') runCounter(el);
       });
-    }, { threshold: 0.4 });
-    counters.forEach(function (el) { cio.observe(el); });
-  } else {
-    counters.forEach(function (el) { el.textContent = el.getAttribute('data-count'); });
+    }, 2500);
   }
 
   /* ---------- mobile menu ---------- */
@@ -267,10 +376,10 @@
         ? ' <span class="muted">Estimated price — confirmed on WhatsApp before booking.</span>' : '';
       var total = tripType() === 'roundtrip' ? Math.round(oneWay * 2 * 0.9 * 100) / 100 : oneWay;
       var typeLabel = tripType() === 'roundtrip' ? 'Round trip' : 'One way';
-      resultEl.innerHTML = '<p class="price-big">Your price: <strong>€' + total + '</strong>' + (found.estimated ? ' *' : '') + ' ' +
+      resultEl.innerHTML = '<p class="price-big">Your price: <strong>' + money(total) + '</strong>' + (found.estimated ? ' *' : '') + ' ' +
         '<span class="muted">(' + typeLabel + ', ' + vehicleLabel() + ', per vehicle)</span></p>' + estNote +
         (tripType() === 'roundtrip'
-          ? '<p class="muted">One-way €' + oneWay + ' × 2 − 10% = €' + total + '</p>' : '');
+          ? '<p class="muted">One-way ' + money(oneWay) + ' × 2 − 10% = ' + money(total) + '</p>' : '');
     }
     calc.addEventListener('change', updatePrice);
     calc.addEventListener('input', updatePrice);
@@ -282,7 +391,7 @@
       var dep = fromEl ? fromEl.value : '', dest = toEl ? toEl.value : '';
       var found = oneWayPrice(dep, dest, vehicle());
       var total = found === null ? 'to confirm on WhatsApp'
-        : '€' + (tripType() === 'roundtrip' ? Math.round(found.price * 2 * 0.9 * 100) / 100 : found.price)
+        : money(tripType() === 'roundtrip' ? Math.round(found.price * 2 * 0.9 * 100) / 100 : found.price)
           + (found.estimated ? ' (estimated — to confirm on WhatsApp)' : '');
       var lines = [
         'Hello Farida Tours!',
@@ -331,4 +440,27 @@
     }, { passive: true });
     btt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }
+
+  /* ---------- floating WhatsApp button: opens the concierge ---------- */
+  var waFab = $('#waFab');
+  if (waFab) {
+    waFab.addEventListener('click', function () {
+      var fab = $('.farida-fab');
+      if (fab) fab.click();
+      var trip = waFab.getAttribute('data-trip');
+      if (trip) {
+        setTimeout(function () {
+          var inst = window.FaridaConcierge && window.FaridaConcierge.getInstance
+            ? window.FaridaConcierge.getInstance() : null;
+          if (inst && inst.handleUserText) inst.handleUserText('I want to book ' + trip);
+        }, 400);
+      }
+    });
+  }
+  $$('[data-open-concierge]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var fab = $('.farida-fab');
+      if (fab) fab.click();
+    });
+  });
 })();

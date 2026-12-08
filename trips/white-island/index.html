@@ -83,8 +83,10 @@
 }
   </script>
 </head>
-<body>
+<body class="trip-page">
 <a class="skip-link" href="#main">Skip to content</a>
+<video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
+<div class="site-veil" aria-hidden="true"></div>
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
@@ -98,7 +100,17 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
   </div>
-  <div class="container"><div class="lang-switch"><span>Choose your language:</span> <a href="/trips/white-island/" hreflang="en" aria-current="true">English</a> <a href="/ar/trips/white-island/" hreflang="ar">العربية</a> <a href="/de/trips/white-island/" hreflang="de">Deutsch</a> <a href="/ru/trips/white-island/" hreflang="ru">Русский</a> <a href="/fr/trips/white-island/" hreflang="fr">Français</a> <a href="/it/trips/white-island/" hreflang="it">Italiano</a> <a href="/pl/trips/white-island/" hreflang="pl">Polski</a> <a href="/nl/trips/white-island/" hreflang="nl">Nederlands</a> <a href="/es/trips/white-island/" hreflang="es">Español</a> <a href="/cs/trips/white-island/" hreflang="cs">Čeština</a></div></div>
+  <div class="container header-sub"><div class="lang-switch"><span>Choose your language:</span> <a href="/trips/white-island/" hreflang="en" aria-current="true">English</a> <a href="/ar/trips/white-island/" hreflang="ar">العربية</a> <a href="/de/trips/white-island/" hreflang="de">Deutsch</a> <a href="/ru/trips/white-island/" hreflang="ru">Русский</a> <a href="/fr/trips/white-island/" hreflang="fr">Français</a> <a href="/it/trips/white-island/" hreflang="it">Italiano</a> <a href="/pl/trips/white-island/" hreflang="pl">Polski</a> <a href="/nl/trips/white-island/" hreflang="nl">Nederlands</a> <a href="/es/trips/white-island/" hreflang="es">Español</a> <a href="/cs/trips/white-island/" hreflang="cs">Čeština</a></div>
+    <label class="currency-wrap"><span>Prices in</span>
+      <select id="currencySelect" aria-label="Prices in">
+        <option value="EUR">€ EUR</option>
+        <option value="GBP">£ GBP</option>
+        <option value="USD">$ USD</option>
+        <option value="EGP">E£ EGP</option>
+      </select>
+      <span class="currency-note">Snapshot · 8 Dec 2026</span>
+    </label>
+  </div>
 </header>
 <main id="main">
 <section>
@@ -114,11 +126,24 @@
         <h2>Highlights</h2>
         <ul class="trip-highlights"><li>White Island sandbank</li><li>Snorkeling stops</li><li>Full beach day</li></ul>
         <h3>What&#x27;s included</h3><p>Full inclusions confirmed on WhatsApp</p><h3>Not included</h3><p>Full inclusions confirmed on WhatsApp</p>
+        <div class="trip-practical">
+          <div><h3>◷ Pickup time</h3>
+            <span class="pickup-time">08:00–08:30</span>
+            <p>Typical pickup from Hurghada hotels. Your exact time is confirmed on WhatsApp the evening before.</p>
+            <span class="confirm-badge">To confirm with Farida</span>
+          </div>
+          <div><h3>What to bring</h3>
+            <ul><li>Swimwear and towel</li><li>Sunscreen and sunglasses</li><li>Cash for extras</li><li>A light layer for the boat ride back</li></ul>
+          </div>
+        </div>
+        <div class="trip-child"><b>Child price:</b> Ask Farida — tell us the ages and we quote it before you confirm. Child rates to confirm.</div>
+        <div class="trip-badges"><span>Reserve free, pay on the day*</span><span>Bad weather? Free move to another day*</span><span>Licensed guides · Life jackets · Insurance*</span></div>
+        <p class="muted">To confirm with Farida</p>
         <div class="trip-meta" style="margin-top:14px"><span>Duration: 7–8 hours</span>
         <span>Hotel pickup included</span></div>
       </div>
       <aside class="price-box">
-        <p class="trip-price"><span class="from">From</span> €40 <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
+        <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
         <p><span class="badge-free">✓ Free cancellation</span></p>
         <a class="btn whatsapp" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20White%20Island%20%E2%80%93%20Snorkeling%20%26%20Beach%20Paradise%0APrice%20from%3A%20%E2%82%AC40">Book on WhatsApp</a>
         <a href="/trips/">← Back to all trips</a>
@@ -126,6 +151,10 @@
     </div>
   </div>
 </section>
+<div class="sticky-price" id="stickyPrice" aria-hidden="true">
+  <div><span class="sp-amount price-amount" data-eur="40">€40</span><span class="sp-sub">From · per person · <span class="egp" data-eur="40"></span></span></div>
+  <a class="btn gold" href="https://wa.me/201000000000?text=Hello%20Farida%20Tours%21%0AI%20would%20like%20to%20book%3A%0ATrip%3A%20White%20Island%20%E2%80%93%20Snorkeling%20%26%20Beach%20Paradise%0APrice%20from%3A%20%E2%82%AC40">Book on WhatsApp</a>
+</div>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -144,12 +173,13 @@
       <a href="/transfers/">Transfers</a><br>
       <a href="/faq/">FAQ</a></p>
       <h3>Hurghada guides</h3>
-      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br></p>
+      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br><a href="/guides/cairo-in-one-day-from-hurghada/">Cairo in one day from Hurghada</a><br><a href="/guides/luxor-in-one-day-from-hurghada/">Luxor in one day from Hurghada</a><br><a href="/guides/best-months-to-visit-hurghada/">Best months to visit Hurghada</a><br></p>
     </div>
   </div>
   <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+<button class="wa-fab" id="waFab" type="button" aria-label="Book on WhatsApp" data-trip="White Island – Snorkeling &amp; Beach Paradise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>
 <script src="/assets/js/concierge.js" data-knowledge="/assets/data/knowledge.json" data-whatsapp="+201000000000"></script>
 <script src="/assets/js/widgets.js"></script>
 <script src="/assets/js/main.js"></script>

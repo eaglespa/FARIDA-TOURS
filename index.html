@@ -72,6 +72,8 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
+<div class="site-veil" aria-hidden="true"></div>
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/">Farida <b>Tours</b> <span class="brand-gold">☀</span></a>
@@ -85,7 +87,17 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>
   </div>
-  <div class="container"><div class="lang-switch"><span>Choose your language:</span> <a href="/" hreflang="en" aria-current="true">English</a> <a href="/ar/" hreflang="ar">العربية</a> <a href="/de/" hreflang="de">Deutsch</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/fr/" hreflang="fr">Français</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/nl/" hreflang="nl">Nederlands</a> <a href="/es/" hreflang="es">Español</a> <a href="/cs/" hreflang="cs">Čeština</a></div></div>
+  <div class="container header-sub"><div class="lang-switch"><span>Choose your language:</span> <a href="/" hreflang="en" aria-current="true">English</a> <a href="/ar/" hreflang="ar">العربية</a> <a href="/de/" hreflang="de">Deutsch</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/fr/" hreflang="fr">Français</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/nl/" hreflang="nl">Nederlands</a> <a href="/es/" hreflang="es">Español</a> <a href="/cs/" hreflang="cs">Čeština</a></div>
+    <label class="currency-wrap"><span>Prices in</span>
+      <select id="currencySelect" aria-label="Prices in">
+        <option value="EUR">€ EUR</option>
+        <option value="GBP">£ GBP</option>
+        <option value="USD">$ USD</option>
+        <option value="EGP">E£ EGP</option>
+      </select>
+      <span class="currency-note">Snapshot · 8 Dec 2026</span>
+    </label>
+  </div>
 </header>
 <main id="main">
 <section class="hero" data-trip-names="[&quot;Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner&quot;, &quot;Elite VIP Yacht: Luxury Red Sea Experience&quot;, &quot;Dolphin House Snorkeling Tour&quot;, &quot;Diving Adventure – Discover the Red Sea&quot;, &quot;Eden Island – Snorkeling &amp; Beach Paradise&quot;, &quot;Hula-Hula Island Snorkeling &amp; Beach Day&quot;, &quot;Magawish Island – Snorkeling &amp; Beach Day&quot;, &quot;Mahmya Island – Premium Snorkeling &amp; Beach Day&quot;]">
@@ -139,7 +151,7 @@
     <h3><a href="/trips/nefertari-luxury-sea-trip/">Nefertari Luxury Sea Trip: Submarine, Snorkeling &amp; Dinner</a></h3>
     <div class="trip-meta"><span>Duration: Duration on request</span>
     <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €90 <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
     <ul class="trip-highlights"><li>Submarine ride to the coral reefs</li><li>Snorkeling stops in the Red Sea</li><li>Dinner on board</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -154,7 +166,7 @@
     <h3><a href="/trips/dolphin-house-snorkeling/">Dolphin House Snorkeling Tour</a></h3>
     <div class="trip-meta"><span>Duration: 6–7 hours</span>
     <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €25 <span class="per">per person</span><span class="egp" data-eur="25"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="25">€25</span> <span class="per">per person</span><span class="egp" data-eur="25"></span></p>
     <ul class="trip-highlights"><li>Dolphin House reef</li><li>Wild dolphin watching</li><li>Snorkeling stops</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -169,7 +181,7 @@
     <h3><a href="/trips/eden-island/">Eden Island – Snorkeling &amp; Beach Paradise</a></h3>
     <div class="trip-meta"><span>Duration: 7–8 hours</span>
     <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €40 <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="40">€40</span> <span class="per">per person</span><span class="egp" data-eur="40"></span></p>
     <ul class="trip-highlights"><li>Eden Island beach</li><li>Snorkeling over the reef</li><li>Full beach day</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -184,7 +196,7 @@
     <h3><a href="/trips/orange-bay-giftun-island/">Orange Bay Snorkeling &amp; Beach Day (Giftun Island)</a></h3>
     <div class="trip-meta"><span>Duration: 7–8 hours</span>
     <span>Sea Adventures</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €30 <span class="per">per person</span><span class="egp" data-eur="30"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="30">€30</span> <span class="per">per person</span><span class="egp" data-eur="30"></span></p>
     <ul class="trip-highlights"><li>Orange Bay on Giftun Island</li><li>White sandy beach</li><li>Snorkeling stops</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -199,7 +211,7 @@
     <h3><a href="/trips/cairo-golden-bus-gem/">Cairo Golden Bus Tour – Grand Egyptian Museum</a></h3>
     <div class="trip-meta"><span>Duration: 1 day</span>
     <span>Cairo</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €80 <span class="per">per person</span><span class="egp" data-eur="80"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="80">€80</span> <span class="per">per person</span><span class="egp" data-eur="80"></span></p>
     <ul class="trip-highlights"><li>Grand Egyptian Museum</li><li>Full day in Cairo</li><li>Large bus, up to 50 people</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -214,7 +226,7 @@
     <h3><a href="/trips/luxor-balloon-overnight/">Luxor Hot Air Balloon Premium Minibus Tour – 1 Day &amp; 1 Night</a></h3>
     <div class="trip-meta"><span>Duration: 2 days / 1 night</span>
     <span>Luxor</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €150 <span class="per">per person</span><span class="egp" data-eur="150"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="150">€150</span> <span class="per">per person</span><span class="egp" data-eur="150"></span></p>
     <ul class="trip-highlights"><li>Hot air balloon flight at sunrise</li><li>Luxor temples and tombs</li><li>Overnight trip, 2 days / 1 night</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -229,7 +241,7 @@
     <h3><a href="/trips/dolphin-house-marsa-alam/">Dolphin House Marsa Alam – Snorkeling &amp; Dolphin Watching</a></h3>
     <div class="trip-meta"><span>Duration: 14 hours</span>
     <span>Marsa Alam</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €90 <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="90">€90</span> <span class="per">per person</span><span class="egp" data-eur="90"></span></p>
     <ul class="trip-highlights"><li>Dolphin House, Marsa Alam</li><li>Wild dolphin watching</li><li>Snorkeling on southern reefs</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -244,7 +256,7 @@
     <h3><a href="/trips/super-safari/">Super Safari – Full Desert Adventure</a></h3>
     <div class="trip-meta"><span>Duration: 5–6 hours</span>
     <span>Desert Safari</span> <span class="badge-free">✓ Free cancellation</span></div>
-    <p class="trip-price"><span class="from">From</span> €50 <span class="per">per person</span><span class="egp" data-eur="50"></span></p>
+    <p class="trip-price"><span class="from">From</span> <span class="price-amount" data-eur="50">€50</span> <span class="per">per person</span><span class="egp" data-eur="50"></span></p>
     <ul class="trip-highlights"><li>Desert dunes by quad and jeep</li><li>Bedouin village visit</li><li>Dinner and show in the desert</li></ul>
     <p class="included-line">Full inclusions confirmed on WhatsApp</p>
     <div class="trip-card-actions">
@@ -280,7 +292,24 @@
       <h2>Hurghada guides</h2>
     </div>
     <div class="why-grid">
-      <div class="why-card reveal"><h3>Hurghada Airport Transfer Guide</h3><p>Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.</p><p><a href="/guides/hurghada-airport-transfer-guide/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Giftun Island vs Orange Bay</h3><p>Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.</p><p><a href="/guides/giftun-vs-orange-bay/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Best Time to Visit Hurghada</h3><p>Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.</p><p><a href="/guides/best-time-to-visit-hurghada/">Read the guide →</a></p></div>
+      <div class="why-card reveal"><h3>Hurghada Airport Transfer Guide</h3><p>Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.</p><p><a href="/guides/hurghada-airport-transfer-guide/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Giftun Island vs Orange Bay</h3><p>Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.</p><p><a href="/guides/giftun-vs-orange-bay/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Best Time to Visit Hurghada</h3><p>Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.</p><p><a href="/guides/best-time-to-visit-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Cairo in one day from Hurghada</h3><p>The pyramids and the Grand Egyptian Museum in one long, unforgettable day.</p><p><a href="/guides/cairo-in-one-day-from-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Luxor in one day from Hurghada</h3><p>Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.</p><p><a href="/guides/luxor-in-one-day-from-hurghada/">Read the guide →</a></p></div><div class="why-card reveal"><h3>Best months to visit Hurghada</h3><p>Warm sea, kind sun and calm water — here is how the year feels.</p><p><a href="/guides/best-months-to-visit-hurghada/">Read the guide →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="promises">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Good to know</span>
+      <h2>Book with confidence</h2>
+      <p>The promises tourists ask about most — each one marked until Farida confirms it.</p>
+    </div>
+    <div class="promise-grid">
+      <article class="promise reveal"><div class="promise-icon">💶</div><h3>Reserve free, pay on the day</h3><p>Reserve now and pay cash or card at pickup — no payment today.</p><span class="confirm-badge">To confirm with Farida</span></article>
+      <article class="promise reveal"><div class="promise-icon">👨‍👩‍👧</div><h3>Child prices for families</h3><p>Tell us your children&#x27;s ages when you book and we will quote the child price before you confirm.</p><span class="confirm-badge">To confirm with Farida</span></article>
+      <article class="promise reveal"><div class="promise-icon">🦺</div><h3>Licensed guides &amp; safety</h3><p>Licensed guides, life jackets on sea trips and insurance included.</p><span class="confirm-badge">To confirm with Farida</span></article>
+      <article class="promise reveal"><div class="promise-icon">🌊</div><h3>Bad-weather promise</h3><p>If the sea is too rough, move your sea trip to another day free of charge.</p><span class="confirm-badge">To confirm with Farida</span></article>
+      <article class="promise reveal"><div class="promise-icon">💬</div><h3>Fast WhatsApp replies</h3><p>We answer on WhatsApp within 15 minutes, 8:00–22:00.</p><span class="confirm-badge">To confirm with Farida</span></article>
     </div>
   </div>
 </section>
@@ -308,6 +337,33 @@
       <a class="btn small" href="https://www.google.com/maps/search/Farida+Tours+Hurghada" target="_blank" rel="noopener">Google Maps</a>
     </p>
     <p class="muted" style="text-align:center">Links go to platform searches — Farida Tours is not yet listed on GetYourGuide or Viator, and has no Google Maps listing yet.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Find Farida Tours</h2>
+      <p>We are based in Hurghada and pick up from hotels across the area.</p>
+    </div>
+    <div class="contact-layout">
+      <article class="contact-card reveal">
+        <h3>Farida Tours · Hurghada, Egypt</h3>
+        <p>Exact address and Google Business Profile to be added — until then, message us and we come to your hotel.</p>
+        <p>We answer on WhatsApp within 15 minutes, 8:00–22:00.</p>
+        <span class="confirm-badge">To confirm with Farida</span>
+        <div class="contact-actions">
+          <button class="btn gold" type="button" data-open-concierge>Ask Farida</button>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hurghada%2C%20Egypt" target="_blank" rel="noopener">Open in maps</a>
+        </div>
+      </article>
+      <div class="contact-map reveal">
+        <img src="/assets/photos/hero-marina-1.jpg" alt="Hurghada Marina, Egypt" loading="lazy">
+        <div class="contact-map-in"><b>Hurghada, Egypt</b><span>Hotel pickup across Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh and Safaga.</span>
+        <a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=Hurghada%2C%20Egypt" target="_blank" rel="noopener">Open in maps</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -341,12 +397,13 @@
       <a href="/transfers/">Transfers</a><br>
       <a href="/faq/">FAQ</a></p>
       <h3>Hurghada guides</h3>
-      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br></p>
+      <p><a href="/guides/hurghada-airport-transfer-guide/">Hurghada Airport Transfer Guide</a><br><a href="/guides/giftun-vs-orange-bay/">Giftun Island vs Orange Bay</a><br><a href="/guides/best-time-to-visit-hurghada/">Best Time to Visit Hurghada</a><br><a href="/guides/cairo-in-one-day-from-hurghada/">Cairo in one day from Hurghada</a><br><a href="/guides/luxor-in-one-day-from-hurghada/">Luxor in one day from Hurghada</a><br><a href="/guides/best-months-to-visit-hurghada/">Best months to visit Hurghada</a><br></p>
     </div>
   </div>
   <div class="fine">© 2026 Farida Tours — Hurghada, Egypt · Designed by <span class="credit" tabindex="0">Romero&#39;s Studios<span class="credit-nums"><a href="tel:+201203031230">+20 120 303 1230</a> · <a href="tel:+201133619446">+20 113 361 9446</a></span></span></div>
 </footer>
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+<button class="wa-fab" id="waFab" type="button" aria-label="Book on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.5 8.5c.2 2.8 3.2 5.8 6 6l1.2-1.6 2.3 1c-.3 1.4-1.4 2.1-2.8 1.9-4.3-.7-8-4.4-8.7-8.7C7.3 5.7 8 4.6 9.4 4.3l1 2.3z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></button>
 <script src="/assets/js/concierge.js" data-knowledge="/assets/data/knowledge.json" data-whatsapp="+201000000000"></script>
 <script src="/assets/js/widgets.js"></script>
 <script src="/assets/js/main.js"></script>

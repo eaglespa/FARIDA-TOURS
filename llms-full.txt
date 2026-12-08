@@ -1003,7 +1003,7 @@ Pages in every language:
 - Home: /
 - All trips: /trips/
 - Trip pages: /trips/<slug>/ (38 trips)
-- Guide pages: /guides/<slug>/ (3 guides: hurghada-airport-transfer-guide, giftun-vs-orange-bay, best-time-to-visit-hurghada)
+- Guide pages: /guides/<slug>/ (6 guides: hurghada-airport-transfer-guide, giftun-vs-orange-bay, best-time-to-visit-hurghada, cairo-in-one-day-from-hurghada, luxor-in-one-day-from-hurghada, best-months-to-visit-hurghada)
 - Transfers: /transfers/
 - About: /about/
 - FAQ: /faq/
