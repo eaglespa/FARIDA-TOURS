@@ -237,9 +237,9 @@
   }
   function moneyAlt(eur) {
     var cur = window.__faridaCurrency || 'EUR';
-    if (cur === 'EUR') return '≈ E£' + fmtNum(eur * FX.EUR_EGP);
+    if (cur === 'EUR') return '≈ E£ ' + fmtNum(eur * FX.EUR_EGP);
     if (cur === 'EGP') return '≈ €' + eur;
-    return '≈ €' + eur + ' · E£' + fmtNum(eur * FX.EUR_EGP);
+    return '≈ €' + eur + ' · E£ ' + fmtNum(eur * FX.EUR_EGP);
   }
   // Rebuild every "Book on WhatsApp" link in the currently selected
   // currency, so the message price always matches the card price.
@@ -510,30 +510,51 @@
     }
     function vehicleLabel() {
       var v = calc.querySelector('input[name="vehicle"]:checked');
-      return v ? v.parentElement.textContent.trim() : vehicle();
+      if (!v) return vehicle();
+      var n = v.parentElement.querySelector('.veh-name');
+      return n ? n.textContent.trim() : v.parentElement.textContent.trim();
+    }
+    // Live price on every vehicle pill, for the current route (preview
+    // design: the pill shows what that vehicle costs on this route).
+    function updateVehiclePrices() {
+      var dep = fromEl.value, dest = toEl.value;
+      $$('.veh-price[data-veh]').forEach(function (el) {
+        var f = (dep === dest) ? null : oneWayPrice(dep, dest, el.getAttribute('data-veh'));
+        el.textContent = f ? money(f.price) : '—';
+      });
     }
     var resultEl = $('#tcResult');
     function updatePrice() {
       if (!fromEl || !toEl || !resultEl) return;
       var dep = fromEl.value, dest = toEl.value;
+      updateVehiclePrices();
+      var label = calc.getAttribute('data-i-price') || 'Your price';
+      var oneWayL = calc.getAttribute('data-i-oneway') || 'One way';
+      var roundL = calc.getAttribute('data-i-roundtrip') || 'Round trip';
+      var perVeh = calc.getAttribute('data-i-pervehicle') || 'per vehicle';
+      var typeLabel = tripType() === 'roundtrip' ? roundL : oneWayL;
       if (dep === dest) {
-        resultEl.innerHTML = '<p class="muted">Choose two different places.</p>';
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+          '</div><div class="calc-price-amount">—</div></div>' +
+          '<div class="calc-price-detail">Choose two different places.</div></div>';
         return;
       }
       var found = oneWayPrice(dep, dest, vehicle());
       if (found === null || found === undefined) {
-        resultEl.innerHTML = '<p class="muted">No fixed price for this route yet — send it on WhatsApp and we will confirm the price.</p>';
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+          '</div><div class="calc-price-amount">—</div></div>' +
+          '<div class="calc-price-detail">No fixed price for this route yet — send it on WhatsApp and we will confirm the price.</div></div>';
         return;
       }
       var oneWay = found.price;
-      var estNote = found.estimated
-        ? ' <span class="muted">Estimated price — confirmed on WhatsApp before booking.</span>' : '';
       var total = tripType() === 'roundtrip' ? Math.round(oneWay * 2 * 0.9 * 100) / 100 : oneWay;
-      var typeLabel = tripType() === 'roundtrip' ? 'Round trip' : 'One way';
-      resultEl.innerHTML = '<p class="price-big">Your price: <strong>' + money(total) + '</strong>' + (found.estimated ? ' *' : '') + ' ' +
-        '<span class="muted">(' + typeLabel + ', ' + vehicleLabel() + ', per vehicle)</span></p>' + estNote +
+      var estNote = found.estimated
+        ? '<p class="calc-note">Estimated price — confirmed on WhatsApp before booking.</p>' : '';
+      resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+        '</div><div class="calc-price-amount">' + money(total) + (found.estimated ? ' *' : '') + '</div></div>' +
+        '<div class="calc-price-detail">' + moneyAlt(total) + ' | ' + perVeh + ' · ' + typeLabel + '</div></div>' + estNote +
         (tripType() === 'roundtrip'
-          ? '<p class="muted">One-way ' + money(oneWay) + ' × 2 − 10% = ' + money(total) + '</p>' : '');
+          ? '<p class="calc-note">One-way ' + money(oneWay) + ' × 2 − 10% = ' + money(total) + '</p>' : '');
     }
     calc.addEventListener('change', updatePrice);
     calc.addEventListener('input', updatePrice);

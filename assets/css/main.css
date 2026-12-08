@@ -240,6 +240,32 @@ html[data-theme="dark"] .filters button.active{color:#04211d}
 .route-price b{color:var(--gold);font-size:1.05rem;white-space:nowrap}
 .calc{background:var(--card);border:1px solid var(--border);border-radius:28px;padding:30px;box-shadow:var(--shadow)}
 .calc .form-card{background:none;border:0;border-radius:0;padding:0;box-shadow:none;max-width:none;margin:0}
+/* Preview-style calculator form: From/To + swap, segmented vehicle and
+   trip-type pills, 3-column field rows, price box, gold + outline actions. */
+.calc-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:end}
+.calc-grid .swap-wrap{display:flex;align-items:flex-end;justify-content:center}
+.calc .field label{display:block;font-size:.76rem;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.seg{display:flex;background:var(--chip);border-radius:999px;padding:4px;gap:4px;margin-top:18px}
+.seg-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:0;
+  background:transparent;border-radius:999px;padding:11px 8px;font-weight:800;min-height:44px;
+  color:var(--muted);cursor:pointer;text-align:center;font-size:.92rem}
+.seg-btn input{position:absolute;opacity:0;pointer-events:none}
+.seg-btn:focus-within{outline:2px solid var(--sea);outline-offset:2px}
+.seg-btn:has(input:checked){background:var(--card);color:var(--teal);box-shadow:var(--shadow)}
+.seg-btn .veh-price{font-weight:800;white-space:nowrap}
+.seg-btn .veh-price::before{content:"·";margin-inline-end:4px}
+.calc-grid2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:16px}
+.calc-price{margin-top:22px;background:linear-gradient(135deg,#0d3d47,#082630);color:#fff;
+  border-radius:22px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.calc-price-label{color:#cfe8e2;font-weight:600}
+.calc-price-amount{font-family:"Marcellus",Georgia,serif;font-size:3rem;line-height:1;color:var(--gold2)}
+.calc-price-detail{color:#cfe8e2;font-weight:600}
+.calc-note{margin:10px 2px 0;color:var(--muted);font-size:.92rem}
+.calc-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.calc-actions .btn{white-space:nowrap}
+.btn.line{background:transparent;border:1.5px solid var(--teal);color:var(--teal)}
+.btn.line:hover{background:var(--sea-soft);border-color:var(--teal)}
 
 /* ---------- why / steps / promises ---------- */
 .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
@@ -413,6 +439,12 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
 }
 @media (max-width:768px){
   .form-grid{grid-template-columns:1fr}
+  .calc{padding:20px}
+  .calc-grid{grid-template-columns:1fr}
+  .calc-grid .swap-wrap{justify-self:center}
+  .calc-grid .swap-btn{transform:rotate(90deg)}
+  .calc-grid2{grid-template-columns:1fr 1fr}
+  .route-prices{grid-template-columns:1fr}
   section{padding:40px 0}
   .hero-arrow{display:none}
   .hero-content{padding-bottom:84px}
