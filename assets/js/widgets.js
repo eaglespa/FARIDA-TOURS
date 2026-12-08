@@ -53,9 +53,17 @@
       });
   }
 
-  /* ---------- currency: EUR→EGP and USD→EGP (two separate cards) ---------- */
+  /* ---------- currency: EUR→EGP and USD→EGP (two separate cards) ----------
+     The header ticker shows the SAME live rates as these cards. The static
+     HTML keeps the 8 Dec 2026 snapshot in the ticker (labelled "Snapshot")
+     as the fallback; it is replaced only once a live fetch succeeds, and
+     the strip label switches to the translated "Live rates" at the same
+     moment. On any fetch failure the snapshot values and label stay put —
+     never a made-up rate. */
   var eurBox = $('#fxEurWidget'), usdBox = $('#fxUsdWidget');
-  if (eurBox || usdBox) {
+  var stripEur = $('#fxStripEur'), stripUsd = $('#fxStripUsd'), stripGbp = $('#fxStripGbp');
+  var curNote = document.querySelector('.currency-note');
+  if (eurBox || usdBox || stripEur) {
     var failFx = 'Exchange rates unavailable right now.';
     var eurEl = $('#fxEur'), usdEl = $('#fxUsd'),
         updEur = $('#fxUpdatedEur'), updUsd = $('#fxUpdatedUsd');
@@ -64,6 +72,14 @@
       if (usdEl && rates.USD_EGP) usdEl.textContent = 'E£ ' + Number(rates.USD_EGP).toFixed(2);
       if (updEur && whenText) updEur.textContent = whenText;
       if (updUsd && whenText) updUsd.textContent = whenText;
+      // Header ticker: same live rates as the cards.
+      if (stripEur && rates.EGP) stripEur.textContent = 'E£ ' + Number(rates.EGP).toFixed(2);
+      if (stripUsd && rates.USD_EGP) stripUsd.textContent = 'E£ ' + Number(rates.USD_EGP).toFixed(2);
+      if (stripGbp && rates.GBP_EGP) stripGbp.textContent = 'E£ ' + Number(rates.GBP_EGP).toFixed(2);
+      if (curNote) {
+        var liveLabel = curNote.getAttribute('data-live');
+        if (liveLabel) curNote.textContent = liveLabel;
+      }
       // NOTE: price amounts ([data-eur]) are NOT touched here any more.
       // The currency switcher in main.js owns them and converts from the
       // dated 8 Dec 2026 snapshot rates (labelled as a snapshot).
@@ -71,24 +87,26 @@
     function showFail() {
       if (eurBox) eurBox.innerHTML = '<p class="error">' + failFx + '</p>';
       if (usdBox) usdBox.innerHTML = '<p class="error">' + failFx + '</p>';
+      // Ticker keeps its snapshot values and snapshot label: do nothing.
     }
     // Primary: exchangerate-api (base EUR). Fallback: frankfurter.app (base EUR).
     fetch('https://api.exchangerate-api.com/v4/latest/EUR')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
-        if (!d || !d.rates || !d.rates.EGP || !d.rates.USD) throw new Error('bad payload');
-        var egpPerEur = d.rates.EGP, usdPerEur = d.rates.USD;
+        if (!d || !d.rates || !d.rates.EGP || !d.rates.USD || !d.rates.GBP) throw new Error('bad payload');
+        var egpPerEur = d.rates.EGP, usdPerEur = d.rates.USD, gbpPerEur = d.rates.GBP;
         var egpPerUsd = egpPerEur / usdPerEur;
+        var egpPerGbp = egpPerEur / gbpPerEur;
         var when = d.date ? ('Rates for ' + d.date) : '';
-        render({ EGP: egpPerEur, USD_EGP: egpPerUsd }, when);
+        render({ EGP: egpPerEur, USD_EGP: egpPerUsd, GBP_EGP: egpPerGbp }, when);
       })
       .catch(function () {
-        fetch('https://api.frankfurter.app/latest?from=EUR&to=EGP,USD')
+        fetch('https://api.frankfurter.app/latest?from=EUR&to=EGP,USD,GBP')
           .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
           .then(function (d) {
-            if (!d || !d.rates || !d.rates.EGP || !d.rates.USD) throw new Error('bad payload');
-            var egpPerEur = d.rates.EGP, usdPerEur = d.rates.USD;
-            render({ EGP: egpPerEur, USD_EGP: egpPerEur / usdPerEur },
+            if (!d || !d.rates || !d.rates.EGP || !d.rates.USD || !d.rates.GBP) throw new Error('bad payload');
+            var egpPerEur = d.rates.EGP, usdPerEur = d.rates.USD, gbpPerEur = d.rates.GBP;
+            render({ EGP: egpPerEur, USD_EGP: egpPerEur / usdPerEur, GBP_EGP: egpPerEur / gbpPerEur },
               d.date ? ('Rates for ' + d.date) : '');
           })
           .catch(showFail);

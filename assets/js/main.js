@@ -303,7 +303,7 @@
     var imgs = $$('img', box);
     if (imgs.length <= 1) return;
     var dots = $$('.cs-dots button', box);
-    var i = 0, t = null, isPaused = false, visible = true;
+    var i = 0, t = null, isPaused = false, visible = true, lastManual = 0;
     function show(n) {
       i = (n + imgs.length) % imgs.length;
       box.setAttribute('data-slide', String(i));
@@ -314,17 +314,23 @@
         else d.removeAttribute('aria-current');
       });
     }
-    function start() { stop(); t = window.setInterval(function () { if (!isPaused && visible) show(i + 1); }, 5000); }
+    // Auto-advance never fires within 1.5s of a manual click, so a tick
+    // landing right on a tap cannot fight the user's choice.
+    function start() { stop(); t = window.setInterval(function () { if (!isPaused && visible && Date.now() - lastManual >= 1500) show(i + 1); }, 5000); }
     function stop() { if (t) { window.clearInterval(t); t = null; } }
     box.addEventListener('click', function (ev) {
       var dot = ev.target.closest ? ev.target.closest('[data-slide]') : null;
       if (dot && dot.closest('.cs-dots')) {
+        stop();
+        lastManual = Date.now();
         show(parseInt(dot.getAttribute('data-slide'), 10));
         start();
         return;
       }
       var btn = ev.target.closest ? ev.target.closest('.cs-btn') : null;
       if (btn) {
+        stop();
+        lastManual = Date.now();
         show(i + (btn.classList.contains('cs-next') ? 1 : -1));
         start();
       }
@@ -355,38 +361,39 @@
     $$('.reveal').forEach(function (el) { el.classList.add('visible'); });
   }
 
-  /* ---------- animated counters ---------- */
-  var counters = $$('[data-count]');
-  function runCounter(el) {
+  /* ---------- stats: final values are in the HTML; gentle fade-in only ----------
+     The numbers never count up from 0 — they are rendered with their final
+     value and only fade in when scrolled into view. The hidden state is
+     applied by JS only, so with no JS (or reduced motion) the numbers are
+     simply visible. A 2.5s safety net reveals them even if the observer
+     never fires. */
+  var counters = $$('.stat .num');
+  function revealStat(el) {
     if (el.getAttribute('data-done')) return;
     el.setAttribute('data-done', '1');
-    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-    var start = null, dur = 1100;
-    function step(ts) {
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 2);
-      el.textContent = String(Math.round(target * eased));
-      if (p < 1) window.requestAnimationFrame(step);
-      else el.textContent = String(target);
-    }
-    window.requestAnimationFrame(step);
+    el.style.opacity = '';
+    el.style.transform = '';
+    el.classList.add('stat-in');
   }
   if (counters.length) {
+    if (!reducedMotion) {
+      counters.forEach(function (el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(6px)';
+      });
+    }
     if ('IntersectionObserver' in window) {
       var cio = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
-          if (en.isIntersecting) { cio.unobserve(en.target); runCounter(en.target); }
+          if (en.isIntersecting) { cio.unobserve(en.target); revealStat(en.target); }
         });
       }, { threshold: 0.15 });
       counters.forEach(function (el) { cio.observe(el); });
     } else {
-      counters.forEach(runCounter);
+      counters.forEach(revealStat);
     }
     window.setTimeout(function () {
-      counters.forEach(function (el) {
-        if (el.textContent === '0') runCounter(el);
-      });
+      counters.forEach(revealStat);
     }, 2500);
   }
 
