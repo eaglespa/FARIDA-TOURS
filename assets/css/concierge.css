@@ -115,6 +115,30 @@ html[data-theme="dark"] .farida-widget {
   transform: translateY(-2px);
 }
 
+/* Gentle, slow pulse ring to draw the eye to the sunset-F button.
+   Subtle: one expanding gold ring every ~3s. Stops on hover/focus. */
+.farida-fab::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(232, 196, 118, 0.65);
+  animation: farida-fab-ring 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes farida-fab-ring {
+  0% { transform: scale(0.92); opacity: 0.8; }
+  70% { transform: scale(1.35); opacity: 0; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+.farida-fab:hover::after,
+.farida-fab:focus-visible::after {
+  animation: none;
+  opacity: 0;
+}
+
 .farida-fab:focus-visible,
 .farida-panel button:focus-visible,
 .farida-panel input:focus-visible,
@@ -185,6 +209,18 @@ html[data-theme="dark"] .farida-widget {
 
 .farida-panel[hidden] {
   display: none;
+}
+
+/* Panel slides/fades in when opened: openPanel() adds the --opening
+   class (start state), forces a reflow, then removes it, so the panel
+   transitions from slightly below. With no JS the panel never opens. */
+.farida-panel {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.farida-panel--opening {
+  opacity: 0;
+  transform: translateY(12px);
 }
 
 .farida-header {
@@ -449,5 +485,15 @@ html[data-theme="dark"] .farida-widget {
   .farida-mic--listening {
     transition: none;
     animation: none;
+  }
+
+  /* No pulse ring at all under reduced motion (a static ring would
+     look like a permanent border around the button). */
+  .farida-fab::after {
+    display: none;
+  }
+
+  .farida-panel {
+    transition: none;
   }
 }

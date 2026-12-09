@@ -291,7 +291,7 @@ html[data-theme="dark"] .filters button.active{color:#04211d}
    on phones (the in-app browser has no overflow-x:clip support). */
 .seg-btn input{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;border:0;overflow:hidden;opacity:0;pointer-events:none}
 .seg-btn:focus-within{outline:2px solid var(--sea);outline-offset:2px}
-.seg-btn:has(input:checked){background:var(--card);color:var(--teal);box-shadow:var(--shadow)}
+.seg-btn:has(input:checked){background:var(--card);color:var(--teal);box-shadow:0 0 0 2px var(--gold),var(--shadow)}
 .seg-btn .veh-price{font-weight:800;white-space:nowrap}
 .seg-btn .veh-price::before{content:"·";margin-inline-end:4px}
 .calc-grid2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:16px}
@@ -442,16 +442,104 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
   box-shadow:0 10px 26px rgba(212,160,23,.45);display:flex;align-items:center;justify-content:center;padding:0;
   opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}
 .back-to-top.show{opacity:1;pointer-events:auto;transform:none}
-.back-to-top:hover{transform:translateY(-3px);background:linear-gradient(135deg,#e0aa1a,#b88900)}
+.back-to-top:hover{transform:translateY(-3px);background:linear-gradient(135deg,#e0aa1a,#b88900);box-shadow:0 14px 32px rgba(212,160,23,.55)}
 .back-to-top svg{width:26px;height:26px}
 .wa-fab{position:fixed;inset-inline-end:22px;bottom:92px;z-index:1200;display:inline-flex;align-items:center;gap:8px;background:#128c4b;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-weight:800;font-size:.95rem;box-shadow:0 10px 26px rgba(18,140,75,.42);cursor:pointer}
 .wa-fab:hover{background:#0f7a40}
 .wa-fab svg{width:24px;height:24px;flex:0 0 auto}
 .sticky-price{display:none}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.reveal.visible{opacity:1;transform:none}
+/* Progressive enhancement: .reveal hides content ONLY when JS is
+   running (html.js is added by the tiny head script before first
+   paint). With no JS — or if the observer never fires — the content
+   is simply visible. */
+.reveal{transition:opacity .6s ease,transform .6s ease}
+html.js .reveal{opacity:0;transform:translateY(18px)}
+html.js .reveal.visible{opacity:1;transform:none}
 .notfound{text-align:center;padding:90px 0}
 .notfound h1{font-size:clamp(2.2rem,6vw,3.4rem)}
+
+/* ---------- final polish (Dec 2026): highlights, hovers, motions ----------
+   Transform + opacity ONLY (no layout shift, no CLS). Short durations,
+   ease-out curves. Anything hidden starts hidden ONLY under html.js
+   (added by the tiny head script before first paint), so no-JS or
+   failed-JS never hides content. Reduced motion is handled by the
+   media query at the end of this file. */
+
+/* --- thin gold scroll-progress bar at the very top (JS sets scaleX;
+   default 0, so with no JS it is simply invisible) --- */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:2000;pointer-events:none;
+  background:linear-gradient(90deg,var(--gold2),var(--gold));transform:scaleX(0);transform-origin:0 50%}
+
+/* --- keyboard focus: a clear gold outline --- */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* --- buttons: hover lift + glow, gold shimmer sweep, press state --- */
+.btn{transition:transform .25s ease,box-shadow .25s ease,background-color .2s ease,border-color .2s ease,filter .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:0 4px 12px rgba(0,0,0,.14)}
+.btn.gold{position:relative;overflow:hidden}
+.btn.gold:hover{box-shadow:0 10px 26px rgba(201,154,60,.45)}
+.btn.gold::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);
+  transform:translateX(-220%) skewX(-20deg);transition:transform .6s ease}
+.btn.gold:hover::after{transform:translateX(330%) skewX(-20deg)}
+
+/* --- nav links: a gold underline that grows in on hover; the current
+   page keeps its underline --- */
+.main-nav a{position:relative}
+.main-nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;border-radius:99px;
+  background:var(--gold);transform:scaleX(0);transform-origin:left center;transition:transform .3s ease}
+.main-nav a:hover::after,.main-nav a:focus-visible::after,.main-nav a[aria-current="page"]::after{transform:scaleX(1)}
+[dir="rtl"] .main-nav a::after{transform-origin:right center}
+
+/* --- trip cards: lift + deeper shadow, price badge glow, details
+   arrow slides (image zoom on hover already existed) --- */
+.trip-card{transition:transform .35s ease,box-shadow .35s ease}
+/* The reveal rule also sets transform on .trip-card (and with higher
+   specificity), so the hover lift needs this override once the card is
+   revealed — and the card's own faster transition, so the lift doesn't
+   inherit the reveal's 0.6s. */
+.trip-card.reveal{transition:transform .35s ease,box-shadow .35s ease,opacity .6s ease}
+html.js .trip-card.reveal.visible:hover{transform:translateY(-6px)}
+.trip-card:hover{transform:translateY(-6px);box-shadow:0 26px 54px rgba(4,54,61,.16)}
+html[data-theme="dark"] .trip-card:hover{box-shadow:0 26px 54px rgba(0,0,0,.55)}
+.card-price{transition:box-shadow .35s ease}
+.trip-card:hover .card-price{box-shadow:0 12px 28px rgba(201,154,60,.5)}
+.details-link{display:inline-block;transition:transform .25s ease}
+.trip-card:hover .details-link{transform:translateX(4px)}
+[dir="rtl"] .trip-card:hover .details-link{transform:translateX(-4px)}
+
+/* --- section headings: a gold rule draws in when the heading scrolls
+   into view; the kicker pill fades in just after it. Scoped to
+   .section-head.reveal so the three page-title heads (trips, transfers,
+   FAQ — h1, no .reveal) keep their plain look. --- */
+.section-head h2{position:relative;padding-bottom:14px}
+.section-head h2::after{content:"";position:absolute;left:50%;bottom:0;width:64px;height:3px;margin-left:-32px;
+  border-radius:99px;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:transform .6s ease .2s}
+html.js .section-head.reveal h2::after{transform:scaleX(0)}
+html.js .section-head.reveal.visible h2::after{transform:scaleX(1)}
+html.js .section-head.reveal .eyebrow{opacity:0;transform:translateY(6px);transition:opacity .5s ease .15s,transform .5s ease .15s}
+html.js .section-head.reveal.visible .eyebrow{opacity:1;transform:none}
+
+/* --- hero: headline lines rise in on load, staggered (pure CSS, so it
+   runs with or without JS; reduced motion turns it off). The slow Ken
+   Burns zoom on the active slide already existed and is kept. --- */
+@keyframes hero-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-kicker,.hero-content h1,.hero-sub,.hero-actions,.hero-next{animation:hero-rise .7s cubic-bezier(.22,.61,.36,1) both}
+.hero-content h1{animation-delay:.12s}
+.hero-sub{animation-delay:.22s}
+.hero-actions{animation-delay:.32s}
+.hero-next{animation-delay:.42s}
+/* "Next stop" caption crossfades when the slide changes (JS toggles .swap). */
+.hero-next b{transition:opacity .25s ease}
+.hero-next b.swap{opacity:0}
+
+/* --- calculator: route buttons lift; price box flashes gold when the
+   price updates (JS adds .flash only on a real change). --- */
+.route-price{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.route-price:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.12)}
+.calc-price.flash{animation:price-flash .6s ease-out}
+@keyframes price-flash{0%{box-shadow:0 0 0 0 rgba(232,196,118,.55)}100%{box-shadow:0 0 0 16px rgba(232,196,118,0)}}
 
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
@@ -558,6 +646,6 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
+  html.js .reveal{opacity:1;transform:none}
   .hero-slide.active img{animation:none}
 }

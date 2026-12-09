@@ -149,7 +149,7 @@
     var dots = $$('.hero-dots button');
     var names = [];
     try { names = JSON.parse(heroEl.getAttribute('data-slide-names') || '[]'); } catch (e) { names = []; }
-    var heroTimer = null, heroPaused = false;
+    var heroTimer = null, heroPaused = false, heroSwapToken = 0;
     function heroShow(n) {
       heroIdx = (n + heroSlides.length) % heroSlides.length;
       heroSlides.forEach(function (s, i) { s.classList.toggle('active', i === heroIdx); });
@@ -159,8 +159,21 @@
         else d.removeAttribute('aria-current');
       });
       // Rotator caption: the NEXT stop (the slide coming after this one).
+      // Crossfades instead of swapping instantly (skipped for reduced
+      // motion; a token keeps rapid clicks from applying out of order).
       if (nextStop && names.length) {
-        nextStop.textContent = names[(heroIdx + 1) % names.length];
+        var nextName = names[(heroIdx + 1) % names.length];
+        if (reducedMotion || nextStop.textContent === nextName) {
+          nextStop.textContent = nextName;
+        } else {
+          var swapToken = ++heroSwapToken;
+          nextStop.classList.add('swap');
+          window.setTimeout(function () {
+            if (swapToken !== heroSwapToken) return;
+            nextStop.textContent = nextName;
+            nextStop.classList.remove('swap');
+          }, 250);
+        }
       }
       // The video plays only while its slide is showing.
       if (heroVideoCtl) {
@@ -349,14 +362,35 @@
     start();
   });
 
-  /* ---------- scroll reveals ---------- */
+  /* ---------- scroll reveals (progressive: .reveal is only hidden
+     under html.js, so with no JS — or no observer — everything is
+     simply visible). Cards inside a grid rise in staggered, so a row
+     doesn't pop in all at once. ---------- */
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+        if (en.isIntersecting) {
+          en.target.classList.add('visible');
+          io.unobserve(en.target);
+          // Once the reveal has played, drop the stagger delay: an
+          // inline delay would otherwise also slow later hover
+          // transitions on the same element (e.g. the trip-card lift).
+          var d = parseInt(en.target.style.transitionDelay, 10) || 0;
+          window.setTimeout(function () { en.target.style.transitionDelay = ''; }, 600 + d + 50);
+        }
       });
     }, { threshold: 0.12 });
-    $$('.reveal').forEach(function (el) { io.observe(el); });
+    $$('.reveal').forEach(function (el) {
+      var parent = el.parentNode;
+      if (parent) {
+        var sibs = Array.prototype.filter.call(parent.children, function (c) {
+          return c.classList && c.classList.contains('reveal');
+        });
+        var idx = sibs.indexOf(el);
+        if (sibs.length > 1 && idx > 0) el.style.transitionDelay = Math.min(idx * 70, 280) + 'ms';
+      }
+      io.observe(el);
+    });
   } else {
     $$('.reveal').forEach(function (el) { el.classList.add('visible'); });
   }
@@ -531,6 +565,20 @@
       });
     }
     var resultEl = $('#tcResult');
+    // Gold flash on the price box, only when the price was recomputed
+    // because the user changed something (route / vehicle / trip type /
+    // currency) — typing in a date field must not flash it.
+    var flashNext = false;
+    function flashPrice() {
+      if (!flashNext) return;
+      flashNext = false;
+      var box = resultEl.querySelector('.calc-price');
+      if (box && !reducedMotion) {
+        box.classList.remove('flash');
+        void box.offsetWidth;
+        box.classList.add('flash');
+      }
+    }
     function updatePrice() {
       if (!fromEl || !toEl || !resultEl) return;
       var dep = fromEl.value, dest = toEl.value;
@@ -544,6 +592,7 @@
         resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
           '</div><div class="calc-price-amount">—</div></div>' +
           '<div class="calc-price-detail">Choose two different places.</div></div>';
+        flashPrice();
         return;
       }
       var found = oneWayPrice(dep, dest, vehicle());
@@ -551,6 +600,7 @@
         resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
           '</div><div class="calc-price-amount">—</div></div>' +
           '<div class="calc-price-detail">No fixed price for this route yet — send it on WhatsApp and we will confirm the price.</div></div>';
+        flashPrice();
         return;
       }
       var oneWay = found.price;
@@ -562,8 +612,9 @@
         '<div class="calc-price-detail">' + moneyAlt(total) + ' | ' + perVeh + ' · ' + typeLabel + '</div></div>' + estNote +
         (tripType() === 'roundtrip'
           ? '<p class="calc-note">One-way ' + money(oneWay) + ' × 2 − 10% = ' + money(total) + '</p>' : '');
+      flashPrice();
     }
-    calc.addEventListener('change', updatePrice);
+    calc.addEventListener('change', function () { flashNext = true; updatePrice(); });
     calc.addEventListener('input', updatePrice);
     updatePrice();
     // Swap From / To.
@@ -715,6 +766,23 @@
     window.addEventListener('scroll', bttUpdate, { passive: true });
     bttUpdate();
     btt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+
+  /* ---------- thin gold scroll-progress bar at the very top ---------- */
+  var progress = $('#scrollProgress');
+  if (progress) {
+    var ticking = false;
+    function updateProgress() {
+      ticking = false;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var p = max > 0 ? Math.min(1, Math.max(0, (window.scrollY || 0) / max)) : 0;
+      progress.style.transform = 'scaleX(' + p + ')';
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(updateProgress); }
+    }, { passive: true });
+    window.addEventListener('resize', updateProgress);
+    updateProgress();
   }
 
   /* ---------- floating WhatsApp button: opens the concierge ---------- */

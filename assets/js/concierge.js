@@ -1376,6 +1376,12 @@
     /* ----- panel open / close ----- */
     function openPanel() {
       panel.hidden = false;
+      // Slide/fade in: start at opacity 0 / +12px, force a reflow so
+      // the start state is applied, then drop the class — the panel
+      // transitions up into place. Reduced motion makes it instant.
+      panel.classList.add('farida-panel--opening');
+      void panel.offsetWidth;
+      panel.classList.remove('farida-panel--opening');
       fab.setAttribute('aria-expanded', 'true');
       fab.setAttribute('aria-label', t('closeChat', lang));
       if (!greeted) {
