@@ -90,8 +90,10 @@ html[data-theme="light"] .currency-note{color:var(--muted)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);white-space:nowrap}
 .brand-mark{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0}
 .brand-mark svg{width:100%;height:100%;display:block}
-.brand-name{font-family:"Marcellus",Georgia,serif;font-size:1.3rem;letter-spacing:.08em;line-height:1}
-.brand-sub{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.brand-name{font-family:"Marcellus",Georgia,serif;font-size:1.55rem;letter-spacing:.18em;line-height:1;
+  background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 50%,var(--gold) 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent}
 .main-nav{margin-inline-start:auto}
 .main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 .main-nav a{display:block;padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;font-weight:700}
@@ -658,6 +660,7 @@ html.js .section-head.reveal.visible .eyebrow{opacity:1;transform:none}
   .header-actions{gap:6px}
   .brand-mark{width:36px;height:36px}
   .brand{gap:8px}
+  .brand-name{font-size:1.35rem;letter-spacing:.14em}
   .lang-select{padding:7px 6px;font-size:.85rem}
   .theme-toggle{padding:6px}
   .menu-toggle{padding:7px 8px}
