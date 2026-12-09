@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/main.css">
 <link rel="stylesheet" href="/assets/css/concierge.css">
-<script>try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('farida-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <script type="application/ld+json">
 [
   {
@@ -167,6 +167,7 @@
   </script>
 </head>
 <body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 <video class="site-video" id="siteVideo" muted loop playsinline preload="metadata" poster="/assets/photos/hero-marina-1.jpg" data-src="/assets/video/egypt-reef.mp4" aria-hidden="true" tabindex="-1"></video>
 <div class="site-veil" aria-hidden="true"></div>
