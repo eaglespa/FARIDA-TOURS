@@ -504,6 +504,13 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
      prices or buttons. Desktop keeps it always visible. */
   .wa-fab{opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
   .wa-fab.show{opacity:1;pointer-events:auto;transform:none}
+  /* Small round icon-only button on phones: the wide pill still
+     landed on prices when it appeared (it hid the Al Quseir €60
+     price). A 48px circle covers far less, and the text label is
+     hidden — the icon alone is the tap target, and the button's
+     aria-label keeps it accessible. */
+  .wa-fab{width:48px;height:48px;padding:0;justify-content:center;gap:0}
+  .wa-fab span{display:none}
 }
 @media (max-width:480px){
   /* Header compaction: brand + language + theme + menu otherwise
