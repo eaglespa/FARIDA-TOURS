@@ -99,7 +99,7 @@ html[data-theme="dark"] .farida-widget {
   height: 60px;
   border: none;
   border-radius: 50%;
-  background: var(--farida-accent);
+  background: transparent;
   color: var(--farida-accent-text);
   box-shadow: var(--farida-shadow);
   cursor: pointer;
@@ -112,7 +112,6 @@ html[data-theme="dark"] .farida-widget {
 
 .farida-fab:hover,
 .farida-fab:focus-visible {
-  background: var(--farida-accent-strong);
   transform: translateY(-2px);
 }
 
@@ -143,6 +142,27 @@ html[data-theme="dark"] .farida-widget {
   width: 38px;
   height: 38px;
   font-size: 22px;
+}
+
+/* Sunset F logo mark — same mark as the header logo (ROMERO picked
+   2026-12-09). The floating button IS the navy disc now: the mark fills
+   the 60px button; the panel header uses the 38px small version. */
+.farida-sunset-mark {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+}
+
+.farida-sunset-mark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.farida-sunset-mark--sm {
+  width: 38px;
+  height: 38px;
 }
 
 /* --- Chat panel -------------------------------------------------------- */

@@ -1131,6 +1131,30 @@
     return span;
   }
 
+  /* Sunset F logo mark (ROMERO picked 2026-12-09): deep-navy disc, gold
+     sun, gold Marcellus F, gold horizon line — the same mark as the header
+     logo. One helper, reused by the floating button and the panel header.
+     Each instance gets its own gradient id so the mark stays valid with
+     two instances on the page. */
+  var sunsetMarkCount = 0;
+  function sunsetMark(cls) {
+    sunsetMarkCount += 1;
+    var gid = 'farida-sunset-grad-' + sunsetMarkCount;
+    var span = document.createElement('span');
+    span.className = cls || 'farida-sunset-mark';
+    span.setAttribute('aria-hidden', 'true');
+    span.innerHTML = '<svg viewBox="0 0 64 64" role="img" aria-hidden="true">'
+      + '<defs><linearGradient id="' + gid + '" x1="0" y1="0" x2="0" y2="1">'
+      + '<stop offset="0" stop-color="#0d2b3d"/><stop offset="1" stop-color="#123f52"/>'
+      + '</linearGradient></defs>'
+      + '<circle cx="32" cy="32" r="30" fill="url(#' + gid + ')"/>'
+      + '<circle cx="45" cy="18" r="5.5" fill="#f2c14e"/>'
+      + '<text x="30" y="45" text-anchor="middle" font-family="Marcellus, Georgia, serif" font-size="33" font-weight="700" fill="#f2c14e">F</text>'
+      + '<path d="M13 51 H51" stroke="#f2c14e" stroke-width="2" stroke-linecap="round" opacity=".9"/>'
+      + '</svg>';
+    return span;
+  }
+
   function createConcierge(options) {
     options = options || {};
     if (instance) destroyConcierge();
@@ -1167,9 +1191,7 @@
     fab.type = 'button';
     fab.setAttribute('aria-label', t('openChat', lang));
     fab.setAttribute('aria-expanded', 'false');
-    var avatar = el('span', 'farida-avatar', 'F');
-    avatar.setAttribute('aria-hidden', 'true');
-    fab.appendChild(avatar);
+    fab.appendChild(sunsetMark('farida-sunset-mark'));
 
     var panel = el('div', 'farida-panel');
     panel.setAttribute('role', 'dialog');
@@ -1177,8 +1199,7 @@
     panel.hidden = true;
 
     var header = el('div', 'farida-header');
-    var headerAvatar = el('span', 'farida-avatar farida-avatar--sm', 'F');
-    headerAvatar.setAttribute('aria-hidden', 'true');
+    var headerAvatar = sunsetMark('farida-sunset-mark farida-sunset-mark--sm');
     var headerText = el('div', 'farida-header-text');
     headerText.appendChild(el('strong', 'farida-title', t('title', lang)));
     headerText.appendChild(el('span', 'farida-subtitle', 'Farida Tours · Hurghada'));
