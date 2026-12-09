@@ -732,6 +732,35 @@
         }, 400);
       }
     });
+    /* On phones the floating WhatsApp pill must never sit over prices
+       or buttons while the user reads: same scroll-up-only behaviour
+       as back-to-top — it appears only while the user scrolls UP
+       (past 300px), hides the moment they scroll down, and hides
+       again 1.5s after scrolling stops. Desktop behaviour unchanged. */
+    var waNarrow = function () {
+      return window.matchMedia ? window.matchMedia('(max-width: 600px)').matches : false;
+    };
+    var waHideTimer = null;
+    var waLastY = window.scrollY || 0;
+    var waUpdate = function () {
+      var y = window.scrollY || 0;
+      if (!waNarrow()) {
+        waFab.classList.add('show');
+        waLastY = y;
+        return;
+      }
+      if (y > 300 && y < waLastY) {
+        waFab.classList.add('show');
+        if (waHideTimer) window.clearTimeout(waHideTimer);
+        waHideTimer = window.setTimeout(function () { waFab.classList.remove('show'); }, 1500);
+      } else {
+        if (waHideTimer) window.clearTimeout(waHideTimer);
+        waFab.classList.remove('show');
+      }
+      waLastY = y;
+    };
+    window.addEventListener('scroll', waUpdate, { passive: true });
+    waUpdate();
   }
   $$('[data-open-concierge]').forEach(function (btn) {
     btn.addEventListener('click', function () {

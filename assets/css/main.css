@@ -475,6 +475,9 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
   .contact-layout{grid-template-columns:1fr}
   .trip-practical{grid-template-columns:1fr}
   .steps-grid{grid-template-columns:1fr}
+  /* Why-book cards stack single-column on phones: two narrow columns
+     squeezed the text to one or two words per line. */
+  .why-grid{grid-template-columns:1fr}
   .widget-grid{grid-template-columns:1fr}
   .dest-grid{grid-template-columns:1fr}
   .guide-grid{grid-template-columns:1fr}
@@ -495,6 +498,12 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
   .back-to-top{width:44px;height:44px;bottom:16px;inset-inline-start:16px}
   .back-to-top svg{width:22px;height:22px}
   .back-to-top.show{opacity:1;pointer-events:auto}
+  /* Floating WhatsApp pill on phones: same scroll-up-only behaviour
+     as back-to-top (see main.js) — hidden while scrolling down or
+     reading, shown only while scrolling up, so it never sits over
+     prices or buttons. Desktop keeps it always visible. */
+  .wa-fab{opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
+  .wa-fab.show{opacity:1;pointer-events:auto;transform:none}
 }
 @media (max-width:480px){
   /* Header compaction: brand + language + theme + menu otherwise
