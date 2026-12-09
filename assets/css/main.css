@@ -60,7 +60,16 @@ section{padding:56px 0}
 .site-veil{position:fixed;inset:0;background:var(--veil);z-index:-1;pointer-events:none}
 
 /* ---------- utility strip ---------- */
-.utility{background:#041014;color:#cfe8e2;font-size:.86rem}
+/* Solid, opaque background in BOTH themes, and positioned above the
+   fixed site video (z-index -2) and veil (-1): the reef video must
+   never show through the strip. Dark theme keeps the dark navy strip;
+   light theme gets a solid white strip with dark text. */
+.utility{position:relative;z-index:5;background:#041014;color:#cfe8e2;font-size:.86rem}
+html[data-theme="light"] .utility{background:var(--card);color:var(--text);border-bottom:1px solid var(--border)}
+html[data-theme="light"] .u-items b{color:var(--text)}
+html[data-theme="light"] .currency-wrap{color:var(--muted)}
+html[data-theme="light"] .currency-select{background:var(--surface);color:var(--text);border-color:var(--border)}
+html[data-theme="light"] .currency-note{color:var(--muted)}
 .utility-in{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
 .u-items{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 .u-items b{color:#fff}
@@ -511,6 +520,16 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
      aria-label keeps it accessible. */
   .wa-fab{width:48px;height:48px;padding:0;justify-content:center;gap:0}
   .wa-fab span{display:none}
+  /* Utility strip on phones: two tidy lines, never an awkward
+     three-line wrap. Line 1 = weather + FX rates in one scrollable
+     row (info only, scrollbar hidden); line 2 = currency selector +
+     "Live rates", always fully visible. Nothing is dropped or hidden. */
+  .utility-in{flex-direction:column;align-items:stretch;gap:6px;padding-top:8px;padding-bottom:8px}
+  .utility-in>*{min-width:0}
+  .u-items{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .u-items::-webkit-scrollbar{display:none}
+  .u-items>*{flex-shrink:0}
+  .u-right{justify-content:space-between}
 }
 @media (max-width:480px){
   /* Header compaction: brand + language + theme + menu otherwise
