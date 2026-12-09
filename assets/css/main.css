@@ -364,7 +364,15 @@ html[data-theme="dark"] .steps{background:#041014}
 /* ---------- guides ---------- */
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .guide{background:var(--card);border:1px solid var(--border);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.guide img{width:100%;aspect-ratio:16/9;object-fit:cover}
+/* Guide photos use the same wrapper pattern as .card-slideshow:
+   aspect-ratio on the <img> itself does NOT constrain its height —
+   the img is a flex item of the column-flex .guide card, so the
+   browser sizes it to its natural height (up to 1890px) and the card
+   becomes absurdly tall. The wrapper div carries the ratio; the img
+   fills it. Proven in a browser test: direct img 344x1374, wrapper
+   344x194. */
+.guide-media{position:relative;aspect-ratio:16/9;overflow:hidden;flex:none;background:#0a3a44}
+.guide-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .guide-in{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .guide-in h3{margin:0;font-size:1.35rem}
 .guide-in p{margin:0;color:var(--muted)}
