@@ -142,32 +142,52 @@ html[data-theme="dark"] .theme-toggle .knob{transform:translateX(20px)}
 .hero-next{margin-top:26px;font-size:1rem;color:#ffe9a8;min-height:1.5em}
 .hero-next b{color:#fff}
 .hero-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);
-  background:rgba(3,32,39,.45);color:#fff;border:0;
+  background:rgba(3,32,39,.75);color:#fff;border:0;
   width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:1.3rem;opacity:.88;transition:.25s}
 .hero-arrow:hover{opacity:1}
 .hero-prev{inset-inline-start:16px}.hero-next-btn{inset-inline-end:16px}
 .hero-dots{position:absolute;z-index:4;bottom:26px;inset-inline-end:26px;display:flex;gap:6px}
-.hero-dots button{width:26px;height:4px;border-radius:99px;border:0;background:rgba(255,255,255,.55);cursor:pointer;padding:0}
+.hero-dots button{width:26px;height:4px;border-radius:99px;border:0;background:rgba(255,255,255,.55);cursor:pointer;padding:0;box-shadow:0 0 0 1px rgba(255,255,255,.9)}
 .hero-dots button.active{background:var(--gold2);width:40px}
+/* Hero slideshow Pause / Play toggle (WCAG 2.2.2): bottom-left, same
+   treatment as the hero arrows. */
+.hero-pause{position:absolute;z-index:4;bottom:26px;inset-inline-start:26px;
+  background:rgba(3,32,39,.75);color:#fff;border:0;width:44px;height:44px;border-radius:50%;
+  cursor:pointer;font-size:1rem;opacity:.9;transition:.25s;display:grid;place-items:center}
+.hero-pause:hover{opacity:1}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-block;background:var(--sea);color:#fff;text-decoration:none;font-weight:700;
   padding:12px 22px;border-radius:999px;border:2px solid var(--sea);cursor:pointer;font-size:1rem}
+/* Dark theme: the plain .btn is pale teal (#2dd4bf) — white text on it is
+   1.86:1, unreadable. Dark text on the pale button (and on the skip link,
+   same background) is the fix. Variant buttons keep their own colours. */
+html[data-theme="dark"] .btn:not(.gold):not(.teal):not(.whatsapp):not(.line){color:#04211d}
+html[data-theme="dark"] .skip-link{color:#04211d}
 .btn:hover{background:var(--sea-dark);border-color:var(--sea-dark)}
 .btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:var(--gold);color:#2b1d05}
 .btn.gold:hover{filter:brightness(1.06)}
 .btn.teal{background:linear-gradient(135deg,var(--teal2),var(--teal));border-color:var(--teal);color:#04211d}
 .btn.teal:hover{filter:brightness(1.08)}
+/* Light theme: the teal gradient's dark end is 3.48:1 with dark text —
+   solid dark teal with white text instead. */
+html[data-theme="light"] .btn.teal{background:#007f7b;border-color:#007f7b;color:#fff}
 .btn.small{padding:8px 16px;font-size:.92rem}
-.btn.whatsapp{background:#1faa55;border-color:#1faa55}
-.btn.whatsapp:hover{background:#178a44;border-color:#178a44}
+/* WhatsApp green, darkened: #1faa55 was 3.03:1 with white text. */
+.btn.whatsapp{background:#157347;border-color:#157347}
+.btn.whatsapp:hover{background:#0f5c39;border-color:#0f5c39}
+/* Light theme: gold text on white fails (route prices 2.57:1, draft note
+   2.35:1) — a darker gold. Dark theme keeps the light gold. */
+html[data-theme="light"] .route-price b{color:#8a6414}
+html[data-theme="light"] .draft-note{color:#8a6414}
+html[data-theme="light"] .brand-name{background:linear-gradient(100deg,#8a6414 0%,#c99a3c 50%,#8a6414 100%)}
 
 /* Grid/flex children may shrink below their min-content size, so no wide
    row (booking bar, calculator, destination/widget/why/guide tiles, trip
    cards) can force its track — and the page — wider than the viewport. */
 .booking-card>*,.transfer-layout>*,.calc-grid>*,.calc-grid2>*,.route-prices>*,
 .dest-grid>*,.widget-grid>*,.why-grid>*,.steps-grid>*,.guide-grid>*,.trips-grid>*,
-.form-grid>*,.contact-layout>*,.footer-grid>*,.seg>*,.header-in>*,.header-actions>*{min-width:0}
+.contact-layout>*,.footer-grid>*,.seg>*,.header-in>*,.header-actions>*{min-width:0}
 
 /* ---------- booking bar (mini transfer bar under the hero) ---------- */
 .booking-bar-wrap{padding:0}
@@ -179,7 +199,6 @@ html[data-theme="dark"] .theme-toggle .knob{transform:translateX(20px)}
 .swap-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--surface);
   color:var(--text);cursor:pointer;font-size:1.1rem;display:grid;place-items:center;flex:0 0 auto;margin-bottom:2px}
 .swap-btn:hover{border-color:var(--gold)}
-.swap-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end}
 
 /* ---------- stats ---------- */
 .stats-band{background:transparent;padding:44px 0}
@@ -231,13 +250,13 @@ html[data-theme="dark"] .filters button.active{color:#04211d}
 .card-slideshow img.active{opacity:1}
 .trip-card:hover .card-slideshow img.active{transform:scale(1.07)}
 .card-slideshow .cs-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;
-  background:rgba(3,32,39,.45);color:#fff;border:0;width:40px;height:40px;min-height:40px;border-radius:50%;
+  background:rgba(3,32,39,.75);color:#fff;border:0;width:40px;height:40px;min-height:40px;border-radius:50%;
   cursor:pointer;font-size:1.15rem;opacity:.88;transition:.25s}
 .card-slideshow .cs-btn:hover,.card-slideshow .cs-btn:focus-visible{opacity:1}
 .card-slideshow .cs-prev{inset-inline-start:12px}.card-slideshow .cs-next{inset-inline-end:12px}
 .card-slideshow .cs-dots{position:absolute;bottom:14px;inset-inline-start:16px;display:flex;gap:6px;z-index:3}
 .card-slideshow .cs-dots button{width:28px;height:28px;min-height:28px;border:0;background:transparent;padding:0;display:grid;place-items:center;cursor:pointer}
-.card-slideshow .cs-dots span{width:20px;height:4px;border-radius:99px;background:rgba(255,255,255,.55)}
+.card-slideshow .cs-dots span{width:20px;height:4px;border-radius:99px;background:rgba(255,255,255,.55);box-shadow:0 0 0 1px rgba(255,255,255,.9)}
 .card-slideshow .cs-dots button.active span{background:#fff}
 .card-cat{position:absolute;z-index:3;top:16px;inset-inline-start:16px;background:rgba(255,255,255,.92);color:#06333d;
   font-weight:800;font-size:.8rem;padding:7px 14px;border-radius:999px}
@@ -288,7 +307,6 @@ html[data-theme="dark"] .filters button.active{color:#04211d}
 .route-price:hover{border-color:var(--gold)}
 .route-price b{color:var(--gold);font-size:1.05rem;white-space:nowrap}
 .calc{background:var(--card);border:1px solid var(--border);border-radius:28px;padding:30px;box-shadow:var(--shadow)}
-.calc .form-card{background:none;border:0;border-radius:0;padding:0;box-shadow:none;max-width:none;margin:0}
 /* Preview-style calculator form: From/To + swap, segmented vehicle and
    trip-type pills, 3-column field rows, price box, gold + outline actions. */
 .calc-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:end}
@@ -385,31 +403,10 @@ html[data-theme="dark"] .steps{background:#041014}
 .trip-price .per{font-weight:400;color:var(--muted);font-size:.85rem}
 
 /* ---------- transfers ---------- */
-.routes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.route-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
-.route-card h3{margin:0 0 4px;font-size:1.1rem}
-.route-card .route-arrow{color:var(--gold);font-weight:700}
-.route-card p{margin:6px 0 0;color:var(--muted)}
-.route-card .route-photo{border-radius:10px;overflow:hidden;margin-bottom:12px;aspect-ratio:16/9}
-.route-card .route-photo img{width:100%;height:100%;object-fit:cover}
-.form-card{background:var(--card);border:1px solid var(--border);border-radius:28px;padding:26px;box-shadow:var(--shadow);max-width:720px;margin:0 auto}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-grid .full{grid-column:1/-1}
 label{display:block;font-weight:600;margin-bottom:6px}
 input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;
   background:var(--bg);color:var(--text);font:inherit}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
-.form-label{display:block;font-weight:600;margin-bottom:6px}
-.radio-row{display:flex;gap:10px;flex-wrap:wrap}
-.radio-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);
-  border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600;background:var(--bg)}
-.radio-pill:has(input:checked){border-color:var(--sea);background:var(--sea-soft)}
-.radio-pill input{accent-color:var(--sea)}
-.price-result{margin-top:18px;border-radius:16px;padding:16px 18px;
-  background:linear-gradient(135deg,#0d3d47,#082630);color:#e8f6f3}
-html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47,#06333d)}
-.price-result .price-big{font-family:"Marcellus",Georgia,serif;font-size:2.2rem;color:var(--gold2);margin:0;line-height:1.1}
-.price-result p{margin:4px 0 0;color:#cfe8e2;font-size:.92rem}
 .table-search{margin:0 0 14px}
 .table-search input{max-width:360px}
 .table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
@@ -448,11 +445,12 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
 .site-footer .fine{border-top:1px solid rgba(255,255,255,.15);padding:16px 20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.85rem;color:#9fb8c2}
 /* ---------- footer credit: Romero's Studios signature ---------- */
 .site-footer .fine .credit{position:relative;cursor:pointer}
-.site-footer .fine .credit-name{position:relative;display:inline-block;font-family:"Marcellus",Georgia,serif;font-size:1.12em;letter-spacing:.02em;padding-bottom:2px;
+.site-footer .fine .credit-name{position:relative;display:inline-block;font-family:"Marcellus",Georgia,serif;font-size:1.12em;letter-spacing:.02em;padding:0 0 2px;border:0;cursor:pointer;
   background:linear-gradient(100deg,#f7d98a 0%,var(--gold2) 30%,var(--gold) 55%,#f7d98a 80%);
   background-size:200% 100%;-webkit-background-clip:text;background-clip:text;
   -webkit-text-fill-color:transparent;color:transparent;
   animation:credit-shine 6s ease-in-out infinite}
+.site-footer .fine .credit-name:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:4px}
 @keyframes credit-shine{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
 .site-footer .fine .credit-name::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;
   background:linear-gradient(90deg,transparent,var(--gold2),var(--gold),var(--gold2),transparent);
@@ -465,7 +463,7 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
   background:linear-gradient(180deg,rgba(13,43,61,.97),rgba(7,23,28,.97));
   border:1px solid rgba(232,196,118,.55);box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:5;
   visibility:hidden;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease,visibility .25s}
-.site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums{visibility:visible;opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums,.site-footer .fine .credit.open .credit-nums,.site-footer .fine .credit-name[aria-expanded="true"] + .credit-nums{visibility:visible;opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
 .site-footer .fine .credit-nums a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:9px;color:#fff;text-decoration:none;font-size:.95rem;white-space:nowrap;position:relative;overflow:hidden;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
 .site-footer .fine .credit-nums a .phone-ic{width:16px;height:16px;flex-shrink:0;color:var(--gold2)}
 .site-footer .fine .credit-nums a .credit-num{font-variant-numeric:tabular-nums;letter-spacing:.03em}
@@ -476,19 +474,19 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
 @media (max-width:600px){
   /* On phones the card aligns to the credit's left edge so it can never overflow the viewport. */
   .site-footer .fine .credit-nums{left:0;transform:translateY(6px)}
-  .site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums{transform:translateY(0)}
+  .site-footer .fine .credit:hover .credit-nums,.site-footer .fine .credit:focus .credit-nums,.site-footer .fine .credit:focus-within .credit-nums,.site-footer .fine .credit.open .credit-nums,.site-footer .fine .credit-name[aria-expanded="true"] + .credit-nums{transform:translateY(0)}
 }
 
 /* ---------- floating bits ---------- */
 .back-to-top{position:fixed;bottom:22px;inset-inline-start:22px;z-index:90;width:54px;height:54px;border-radius:50%;
-  border:none;background:linear-gradient(135deg,#d4a017,#a67c00);color:#fff;cursor:pointer;
+  border:none;background:linear-gradient(135deg,#b88900,#8a6d00);color:#fff;cursor:pointer;
   box-shadow:0 10px 26px rgba(212,160,23,.45);display:flex;align-items:center;justify-content:center;padding:0;
-  opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}
-.back-to-top.show{opacity:1;pointer-events:auto;transform:none}
-.back-to-top:hover{transform:translateY(-3px);background:linear-gradient(135deg,#e0aa1a,#b88900);box-shadow:0 14px 32px rgba(212,160,23,.55)}
+  opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px);transition:.25s}
+.back-to-top.show{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.back-to-top:hover{transform:translateY(-3px);background:linear-gradient(135deg,#c99a1e,#966f00);box-shadow:0 14px 32px rgba(212,160,23,.55)}
 .back-to-top svg{width:26px;height:26px}
-.wa-fab{position:fixed;inset-inline-end:22px;bottom:92px;z-index:1200;display:inline-flex;align-items:center;gap:8px;background:#128c4b;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-weight:800;font-size:.95rem;box-shadow:0 10px 26px rgba(18,140,75,.42);cursor:pointer}
-.wa-fab:hover{background:#0f7a40}
+.wa-fab{position:fixed;inset-inline-end:22px;bottom:92px;z-index:1200;display:inline-flex;align-items:center;gap:8px;background:#0f7a40;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-weight:800;font-size:.95rem;box-shadow:0 10px 26px rgba(18,140,75,.42);cursor:pointer;text-decoration:none}
+.wa-fab:hover{background:#0b5c30}
 .wa-fab svg{width:24px;height:24px;flex:0 0 auto}
 .sticky-price{display:none}
 /* Progressive enhancement: .reveal hides content ONLY when JS is
@@ -608,7 +606,6 @@ html.js .section-head.reveal.visible .eyebrow{opacity:1;transform:none}
   .trip-card{flex-basis:calc(50% - 13px);max-width:calc(50% - 13px)}
 }
 @media (max-width:768px){
-  .form-grid{grid-template-columns:1fr}
   .calc{padding:20px}
   .calc-grid{grid-template-columns:1fr}
   .calc-grid .swap-wrap{justify-self:center}

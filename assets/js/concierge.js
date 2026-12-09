@@ -11,11 +11,13 @@
  *    number; the number in knowledge.json wins when the file loads.)
  *
  * HOW IT WORKS:
- * - On load it FETCHES the knowledge file (default "assets/data/knowledge.json",
- *   overridable with the data-knowledge attribute). Trip names, prices,
- *   durations, pickups, transfers, FAQs and the WhatsApp number ALL come from
- *   that file. NOTHING about any trip is hard-coded in this file: no trip
- *   names, no prices, no times, no WhatsApp number.
+ * - When the visitor first opens the panel it FETCHES the knowledge file
+ *   (default "/assets/data/knowledge.json", overridable with the
+ *   data-knowledge attribute) — the 496 KB file is NOT fetched on page
+ *   load, only on first use. Trip names, prices, durations, pickups,
+ *   transfers, FAQs and the WhatsApp number ALL come from that file.
+ *   NOTHING about any trip is hard-coded in this file: no trip names,
+ *   no prices, no times, no WhatsApp number.
  * - Answers are built only from the knowledge base. If the knowledge base
  *   does not contain the answer, Farida says so (in the visitor's language)
  *   and offers a WhatsApp button. She never invents a price, time or fact.
@@ -39,7 +41,9 @@
   /* ------------------------------------------------------------------ */
 
   var SUPPORTED_LANGS = ['en', 'ar', 'de', 'ru', 'fr', 'it', 'pl', 'nl', 'es', 'cs'];
-  var DEFAULT_KNOWLEDGE_URL = 'assets/data/knowledge.json';
+  var DEFAULT_KNOWLEDGE_URL = '/assets/data/knowledge.json'; // root-relative:
+  // every page (/, /trips/, /ar/trips/…) fetches the same file, never a
+  // relative path that 404s from a nested page.
 
   // Page language ("ar") -> speech-recognition / TTS language tag.
   var LANG_TO_SPEECH = {
@@ -102,6 +106,7 @@
       tplCategoryIntro: 'Trips in {category}:',
       tplPricesIntro: 'Our prices (from, per person):',
       tplTransfersIntro: 'Our transfers:',
+      tplTransfersMore: '…and {n} more routes — ask me for a specific place.',
       summaryTrip: 'Trip',
       summaryDate: 'Date',
       summaryGuests: 'Guests',
@@ -152,6 +157,7 @@
       tplCategoryIntro: 'رحلات {category}:',
       tplPricesIntro: 'أسعارنا (تبدأ من، للشخص الواحد):',
       tplTransfersIntro: 'مواصلاتنا:',
+      tplTransfersMore: '…و{n} وجهة أخرى — اسألني عن مكان محدد.',
       summaryTrip: 'الرحلة',
       summaryDate: 'التاريخ',
       summaryGuests: 'الضيوف',
@@ -202,6 +208,7 @@
       tplCategoryIntro: 'Ausflüge in {category}:',
       tplPricesIntro: 'Unsere Preise (ab, pro Person):',
       tplTransfersIntro: 'Unsere Transfers:',
+      tplTransfersMore: '…und {n} weitere Routen — frag mich nach einem bestimmten Ort.',
       summaryTrip: 'Ausflug',
       summaryDate: 'Datum',
       summaryGuests: 'Gäste',
@@ -252,6 +259,7 @@
       tplCategoryIntro: 'Поездки: {category}:',
       tplPricesIntro: 'Наши цены (от, с человека):',
       tplTransfersIntro: 'Наши трансферы:',
+      tplTransfersMore: '…и ещё {n} маршрутов — спросите о конкретном месте.',
       summaryTrip: 'Поездка',
       summaryDate: 'Дата',
       summaryGuests: 'Гости',
@@ -302,6 +310,7 @@
       tplCategoryIntro: 'Excursions : {category} :',
       tplPricesIntro: 'Nos prix (à partir de, par personne) :',
       tplTransfersIntro: 'Nos transferts :',
+      tplTransfersMore: '…et {n} autres trajets — demandez-moi un lieu précis.',
       summaryTrip: 'Excursion',
       summaryDate: 'Date',
       summaryGuests: 'Voyageurs',
@@ -352,6 +361,7 @@
       tplCategoryIntro: 'Escursioni: {category}:',
       tplPricesIntro: 'I nostri prezzi (da, a persona):',
       tplTransfersIntro: 'I nostri trasferimenti:',
+      tplTransfersMore: '…e altri {n} percorsi — chiedimi un luogo specifico.',
       summaryTrip: 'Escursione',
       summaryDate: 'Data',
       summaryGuests: 'Ospiti',
@@ -402,6 +412,7 @@
       tplCategoryIntro: 'Wycieczki: {category}:',
       tplPricesIntro: 'Nasze ceny (od, za osobę):',
       tplTransfersIntro: 'Nasze transfery:',
+      tplTransfersMore: '…i {n} kolejnych tras — zapytaj mnie o konkretne miejsce.',
       summaryTrip: 'Wycieczka',
       summaryDate: 'Data',
       summaryGuests: 'Goście',
@@ -452,6 +463,7 @@
       tplCategoryIntro: 'Excursies: {category}:',
       tplPricesIntro: 'Onze prijzen (vanaf, per persoon):',
       tplTransfersIntro: 'Onze transfers:',
+      tplTransfersMore: '…en nog {n} routes — vraag me naar een specifieke plaats.',
       summaryTrip: 'Excursie',
       summaryDate: 'Datum',
       summaryGuests: 'Gasten',
@@ -502,6 +514,7 @@
       tplCategoryIntro: 'Excursiones: {category}:',
       tplPricesIntro: 'Nuestros precios (desde, por persona):',
       tplTransfersIntro: 'Nuestros traslados:',
+      tplTransfersMore: '…y {n} rutas más — pregúntame por un lugar concreto.',
       summaryTrip: 'Excursión',
       summaryDate: 'Fecha',
       summaryGuests: 'Huéspedes',
@@ -552,6 +565,7 @@
       tplCategoryIntro: 'Výlety: {category}:',
       tplPricesIntro: 'Naše ceny (od, za osobu):',
       tplTransfersIntro: 'Naše transfery:',
+      tplTransfersMore: '…a dalších {n} tras — zeptejte se mě na konkrétní místo.',
       summaryTrip: 'Výlet',
       summaryDate: 'Datum',
       summaryGuests: 'Hosté',
@@ -811,7 +825,10 @@
       Object.keys(kw).forEach(function (l) {
         (kw[l] || []).forEach(function (k) {
           var nk = normalizeText(k);
-          if (nk && normText.indexOf(nk) !== -1) score = Math.max(score, 10 + nk.length);
+          // Whole-word match, never substring: a stopword/short keyword
+          // like "air" must not fire inside another word ("airport"
+          // matched a Luxor balloon trip before this fix).
+          if (nk && hasWord(normText, [nk])) score = Math.max(score, 10 + nk.length);
         });
       });
       if (score > bestScore) { bestScore = score; best = trip; }
@@ -851,6 +868,12 @@
     return null;
   }
 
+  // A transfer matches only when the message names the route itself
+  // (the full route string) or one of its place keywords. Transfer
+  // keywords in knowledge.json are place tokens only — the generic
+  // words "airport"/"transfer"/"taxi"/"hotel" were removed from the
+  // data, so a bare "airport transfer" can never match a route here.
+  // Keywords match as whole words (hasWord), never substrings.
   function matchTransfer(normText, kb, lang) {
     if (!kb || !kb.transfers) return null;
     for (var i = 0; i < kb.transfers.length; i++) {
@@ -863,7 +886,7 @@
         if (lang !== 'en' && tr.keywords.en) lists.push(tr.keywords.en);
       }
       for (var j = 0; j < lists.length; j++) {
-        if (hasAny(normText, lists[j])) return tr;
+        if (hasWord(normText, lists[j])) return tr;
       }
     }
     return null;
@@ -901,12 +924,15 @@
     return null;
   }
 
-  // Guests: first whole number 1-30 in the text, or null.
+  // Guests: SUM of all whole numbers 1-30 in the text ("2 adults and
+  // 3 kids" is 5 guests, not 2). Returns null when no number is found
+  // or the total is out of range.
   function parseGuests(text) {
-    var m = (text || '').match(/\d{1,2}/);
+    var m = (text || '').match(/\d{1,2}/g);
     if (!m) return null;
-    var n = parseInt(m[0], 10);
-    return (n >= 1 && n <= 30) ? n : null;
+    var total = 0;
+    for (var i = 0; i < m.length; i++) total += parseInt(m[i], 10);
+    return (total >= 1 && total <= 30) ? total : null;
   }
 
   // The WhatsApp booking message. English labels on purpose: it is read by
@@ -944,6 +970,13 @@
     var trip = matchTrip(norm, kb, lang);
     var isBook = hasAny(norm, wordsFor('book', lang));
     if (isBook) return { type: 'book', trip: trip || null };
+    // Transfer words are checked BEFORE trip handling: "airport transfer"
+    // used to match a Luxor balloon trip (its keywords contained "air")
+    // before the transfer branch was ever reached.
+    if (hasAny(norm, wordsFor('transfer', lang))) {
+      var tr = matchTransfer(norm, kb, lang);
+      return tr ? { type: 'transfer', transfer: tr } : { type: 'transfers' };
+    }
     if (trip) {
       if (hasAny(norm, wordsFor('price', lang))) return { type: 'price', trip: trip };
       if (hasAny(norm, wordsFor('duration', lang))) return { type: 'duration', trip: trip };
@@ -952,10 +985,6 @@
     }
     var category = matchCategory(norm, kb, lang);
     if (category) return { type: 'category', category: category };
-    if (hasAny(norm, wordsFor('transfer', lang))) {
-      var tr = matchTransfer(norm, kb, lang);
-      return tr ? { type: 'transfer', transfer: tr } : { type: 'transfers' };
-    }
     if (hasAny(norm, wordsFor('trips', lang))) return { type: 'trips' };
     var faq = matchFaq(norm, kb, lang);
     if (faq) return { type: 'faq', faq: faq };
@@ -1034,9 +1063,15 @@
       }
       case 'transfer': {
         var one = intent.transfer;
+        // Transfers carry prices.{sedan,hiace,coaster} — there is no
+        // priceFrom on a transfer, and the old code read it anyway,
+        // showing an empty price ("— from EUR."). Sedan is the "from"
+        // price, matching the site's transfer tables.
+        var sedan = (one.prices && one.prices.sedan != null) ? String(one.prices.sedan)
+          : ((one.priceFrom != null) ? String(one.priceFrom) : '');
         return { text: t('tplTransfer', lang, {
           route: getLocalized(one.route, lang),
-          price: (one.priceFrom != null) ? String(one.priceFrom) : '',
+          price: sedan,
           currency: one.currency || '',
           note: getLocalized(one.note, lang)
         }) };
@@ -1044,14 +1079,24 @@
       case 'transfers': {
         var trs = (kb && kb.transfers) || [];
         if (!trs.length) return { text: t('dontKnow', lang), whatsapp: true };
-        return { text: t('tplTransfersIntro', lang) + '\n' + trs.map(function (x) {
+        // Cap the dump at 8 routes (the popular ones come first in
+        // knowledge.json): the old code pasted all 306 routes, ~36,000
+        // characters, into one chat bubble.
+        var shown = trs.slice(0, 8);
+        var text = t('tplTransfersIntro', lang) + '\n' + shown.map(function (x) {
+          var s = (x.prices && x.prices.sedan != null) ? String(x.prices.sedan)
+            : ((x.priceFrom != null) ? String(x.priceFrom) : '');
           return t('tplTransfer', lang, {
             route: getLocalized(x.route, lang),
-            price: (x.priceFrom != null) ? String(x.priceFrom) : '',
+            price: s,
             currency: x.currency || '',
             note: getLocalized(x.note, lang)
           });
-        }).join('\n') };
+        }).join('\n');
+        if (trs.length > shown.length) {
+          text += '\n' + t('tplTransfersMore', lang, { n: String(trs.length - shown.length) });
+        }
+        return { text: text };
       }
       case 'faq':
         return { text: getLocalized(intent.faq.answer, lang) || t('dontKnow', lang) };
@@ -1195,6 +1240,7 @@
 
     var panel = el('div', 'farida-panel');
     panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
     panel.setAttribute('aria-label', t('title', lang));
     panel.hidden = true;
 
@@ -1374,7 +1420,20 @@
     }
 
     /* ----- panel open / close ----- */
+    var kbLoadStarted = false;
+    var pendingQueue = []; // messages/chips typed while knowledge loads
+    function flushQueue() {
+      var q = pendingQueue.slice();
+      pendingQueue = [];
+      q.forEach(function (item) {
+        if (item.type === 'chip') onChip(item.kind);
+        else handleUserText(item.text);
+      });
+    }
     function openPanel() {
+      ensureKnowledge(); // lazy load: the 496 KB knowledge file is only
+      // fetched when a visitor actually opens the concierge, not on
+      // every page load.
       panel.hidden = false;
       // Slide/fade in: start at opacity 0 / +12px, force a reflow so
       // the start state is applied, then drop the class — the panel
@@ -1399,9 +1458,32 @@
       fab.setAttribute('aria-label', t('openChat', lang));
       try { if (recognition && listening) recognition.stop(); } catch (e) {}
       if (typeof speechSynthesis !== 'undefined') { try { speechSynthesis.cancel(); } catch (e) {} }
+      // Focus returns to the button that opened the dialog — it used to
+      // drop to <body>, leaving keyboard users lost on the page.
+      try { fab.focus(); } catch (e) {}
     }
     fab.addEventListener('click', function () { panel.hidden ? openPanel() : closePanel(); });
     closeBtn.addEventListener('click', closePanel);
+    // Escape closes the dialog (from anywhere while it is open).
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && !panel.hidden) { closePanel(); }
+    });
+    // Focus trap: Tab cycles inside the open panel instead of escaping
+    // to the page behind it.
+    panel.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Tab') return;
+      var focusables = [];
+      panel.querySelectorAll('button, input, a[href], [tabindex]').forEach(function (n) {
+        if (n.offsetParent !== null && !n.disabled) focusables.push(n);
+      });
+      if (!focusables.length) return;
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (ev.shiftKey && document.activeElement === first) {
+        ev.preventDefault(); last.focus();
+      } else if (!ev.shiftKey && document.activeElement === last) {
+        ev.preventDefault(); first.focus();
+      }
+    });
     speakerBtn.addEventListener('click', function () {
       speakerOn = !speakerOn;
       try { window.localStorage.setItem('farida-speaker', speakerOn ? 'on' : 'off'); } catch (e) {}
@@ -1457,7 +1539,16 @@
         }
         case 'date': {
           var date = parseDate(rawText, lang);
-          if (date) { flow.date = date; flow.stage = 'guests'; botSay(t('askGuests', lang)); }
+          if (date) {
+            // A date in the past is not bookable — ask again instead of
+            // carrying a past date into the WhatsApp booking.
+            var today = new Date();
+            var todayIso = today.getFullYear() + '-' +
+              String(today.getMonth() + 1).padStart(2, '0') + '-' +
+              String(today.getDate()).padStart(2, '0');
+            if (date < todayIso) { botSay(t('askDateAgain', lang)); return true; }
+            flow.date = date; flow.stage = 'guests'; botSay(t('askGuests', lang));
+          }
           else botSay(t('askDateAgain', lang));
           return true;
         }
@@ -1469,7 +1560,13 @@
         }
         case 'name': {
           var name = (rawText || '').trim();
-          if (name.length < 2) { botSay(t('askName', lang)); return true; }
+          // "yes" / "no" (in any language) is an answer to the confirm
+          // question, not a name — the old code stored it as the guest's
+          // name and sent it to WhatsApp.
+          var nameIntent = detectIntent(rawText, kb, lang);
+          if (name.length < 2 || nameIntent.type === 'yes' || nameIntent.type === 'no') {
+            botSay(t('askName', lang)); return true;
+          }
           flow.name = name;
           flow.stage = 'confirm';
           botSay(t('confirmIntro', lang) + '\n' + bookingSummary() + '\n' + t('confirmQuestion', lang));
@@ -1507,10 +1604,18 @@
       addMessage(text, 'user');
       input.value = '';
 
-      if (kbFailed || !kb) {
+      if (kbFailed) {
         // Knowledge base unavailable: never guess — resting message + WhatsApp.
         botSay(t('resting', lang), { whatsapp: true });
         resetFlow();
+        return;
+      }
+      if (!kb) {
+        // Still loading: queue the message and answer it once the
+        // knowledge file resolves — the old code answered "resting"
+        // for every message typed during the load.
+        ensureKnowledge();
+        pendingQueue.push({ type: 'text', text: text });
         return;
       }
 
@@ -1534,7 +1639,8 @@
     }
 
     function onChip(kind) {
-      if (kbFailed || !kb) { botSay(t('resting', lang), { whatsapp: true }); return; }
+      if (kbFailed) { botSay(t('resting', lang), { whatsapp: true }); return; }
+      if (!kb) { ensureKnowledge(); pendingQueue.push({ type: 'chip', kind: kind }); return; }
       if (kind === 'trips') {
         var a = answerFor({ type: 'trips' }, kb, lang);
         botSay(a.text);
@@ -1554,7 +1660,12 @@
       handleUserText(input.value);
     });
 
-    /* ----- knowledge loading ----- */
+    /* ----- knowledge loading (lazy: only on first panel open) ----- */
+    function ensureKnowledge() {
+      if (kb || kbFailed || kbLoadStarted) return;
+      kbLoadStarted = true;
+      loadKnowledge();
+    }
     function loadKnowledge() {
       if (typeof fetch === 'undefined') { kbFailed = true; return; }
       fetch(knowledgeUrl).then(function (res) {
@@ -1565,6 +1676,8 @@
         kb = data;
         // If the panel was already opened while loading, greet now.
         if (greeted && messages.childNodes.length === 0) botSay(t('greeting', lang));
+        // Answer anything the visitor typed while the file was loading.
+        flushQueue();
       }).catch(function () {
         kbFailed = true;
         kb = null;
@@ -1572,9 +1685,16 @@
         if (greeted && messages.childNodes.length === 0) {
           botSay(t('resting', lang), { whatsapp: true });
         }
+        // Queued messages can never be answered without knowledge:
+        // show the resting message once instead of dropping them silently.
+        if (pendingQueue.length) {
+          pendingQueue = [];
+          botSay(t('resting', lang), { whatsapp: true });
+        }
       });
     }
-    loadKnowledge();
+    // NOTE: no eager loadKnowledge() here — the 496 KB knowledge file is
+    // fetched on first panel open (ensureKnowledge), not on every page.
 
     instance = {
       root: root, lang: lang, knowledgeUrl: knowledgeUrl,

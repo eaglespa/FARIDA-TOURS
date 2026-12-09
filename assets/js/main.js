@@ -44,7 +44,13 @@
     if (!params.has('nolang') && !storedLang) {
       var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
       var langs = ['ar', 'de', 'ru', 'fr', 'it', 'pl', 'nl', 'es', 'cs'];
-      if (langs.indexOf(nav) !== -1) { window.location.replace('/' + nav + '/'); }
+      if (langs.indexOf(nav) !== -1) {
+        // Remember the choice the redirect made, so the visitor is not
+        // bounced again on the next visit to / — the language selector
+        // on the target page is the escape hatch (it overwrites this).
+        try { window.localStorage.setItem('farida-lang', nav); } catch (e) {}
+        window.location.replace('/' + nav + '/');
+      }
     }
   }
   var langSelect = $('#langSelect');
@@ -63,9 +69,15 @@
   // playing (not paused and currentTime advancing), and only hides the
   // element on a real media error.
   function setupVideo(video, opts) {
-    var loaded = false, retryTimer = null;
+    var loaded = false, retryTimer = null, retryCount = 0;
+    var MAX_RETRIES = 30; // ~60s of trying, then stop and leave the poster
     var shouldPlay = opts.shouldPlay || function () { return true; };
-    var enabled = opts.enabled !== false;
+    // enabled may be a boolean or a function re-evaluated on every try
+    // (so rotating a phone or resizing re-decides the hero video).
+    function isEnabled() {
+      if (typeof opts.enabled === 'function') return !!opts.enabled();
+      return opts.enabled !== false;
+    }
     function isPlaying() {
       return !video.paused && video.currentTime > 0 && !video.ended;
     }
@@ -83,14 +95,17 @@
       if (retryTimer) { window.clearInterval(retryTimer); retryTimer = null; }
     }
     function scheduleRetry() {
-      if (retryTimer || !enabled) return;
+      if (retryTimer || !isEnabled()) return;
+      if (retryCount >= MAX_RETRIES) return; // give up, keep the poster
       retryTimer = window.setInterval(function () {
+        retryCount++;
         if (isPlaying()) { stopRetry(); return; }
+        if (retryCount >= MAX_RETRIES) { stopRetry(); return; }
         tryPlay();
       }, 2000);
     }
     function tryPlay() {
-      if (!enabled || reducedMotion || saveData) return;
+      if (!isEnabled() || reducedMotion || saveData) return;
       if (isPlaying()) { stopRetry(); return; }
       if (!shouldPlay()) return;
       load();
@@ -139,8 +154,9 @@
   var heroIdx = 0;
   if (heroVideo) {
     // Desktop only (phones get the reef poster on slide 0, no download).
+    // Re-evaluated on every try, so rotating a phone re-decides it.
     heroVideoCtl = setupVideo(heroVideo, {
-      enabled: window.innerWidth >= 768,
+      enabled: function () { return window.innerWidth >= 768; },
       shouldPlay: function () { return heroIdx === 0 && !document.hidden; }
     });
   }
@@ -203,6 +219,32 @@
       heroPaused = false;
       if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
     });
+    // Keyboard users get the same pause mouse users get on hover: the
+    // slideshow (and its video) stops while focus is anywhere inside
+    // the hero, and resumes when focus leaves it.
+    heroEl.addEventListener('focusin', function () {
+      heroPaused = true;
+      if (heroVideoCtl) heroVideoCtl.pause();
+    });
+    heroEl.addEventListener('focusout', function () {
+      heroPaused = false;
+      if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
+    });
+    // Visible Pause / Play toggle (WCAG 2.2.2): a persistent control,
+    // not just a hover/focus side effect.
+    var heroPauseBtn = $('#heroPause');
+    if (heroPauseBtn) {
+      heroPauseBtn.addEventListener('click', function () {
+        heroPaused = !heroPaused;
+        heroPauseBtn.setAttribute('aria-pressed', heroPaused ? 'true' : 'false');
+        heroPauseBtn.setAttribute('aria-label', heroPaused
+          ? (heroPauseBtn.getAttribute('data-label-play') || 'Play slideshow')
+          : (heroPauseBtn.getAttribute('data-label-pause') || 'Pause slideshow'));
+        heroPauseBtn.textContent = heroPaused ? '▶' : '❚❚';
+        if (heroPaused) { if (heroVideoCtl) heroVideoCtl.pause(); }
+        else if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
+      });
+    }
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) { if (heroVideoCtl) heroVideoCtl.pause(); }
       else if (heroIdx === 0 && heroVideoCtl) heroVideoCtl.tryPlay();
@@ -233,8 +275,24 @@
     siteCtl.tryPlay();
   }
 
-  /* ---------- currency switcher: dated snapshot rates, never live ---------- */
+  /* ---------- currency switcher: dated snapshot rates, never live ----------
+     Single source of truth: the rates are rendered by build.py into
+     data-fx-* attributes on #currencySelect (same snapshot as the strip).
+     The hardcoded values below are only a fallback if the attributes
+     are missing (e.g. a hand-built page). */
   var FX = { EUR_EGP: 58.68, USD_EGP: 54.00, GBP_EGP: 70.22 };
+  var _cs = document.querySelector('#currencySelect');
+  if (_cs) {
+    var _fx = function (key, fb) {
+      var v = parseFloat(_cs.getAttribute('data-fx-' + key));
+      return isFinite(v) && v > 0 ? v : fb;
+    };
+    FX = {
+      EUR_EGP: _fx('eur', FX.EUR_EGP),
+      USD_EGP: _fx('usd', FX.USD_EGP),
+      GBP_EGP: _fx('gbp', FX.GBP_EGP)
+    };
+  }
   var CUR_SYM = { EUR: '€', GBP: '£', USD: '$', EGP: 'E£ ' };
   function fmtNum(n) { return Math.round(n).toLocaleString('en-US'); }
   function convert(eur) {
@@ -439,7 +497,31 @@
       menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
     $$('a', nav).forEach(function (a) {
-      a.addEventListener('click', function () { nav.classList.remove('open'); });
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    // Escape closes the menu and returns focus to the toggle button.
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && nav.classList.contains('open')) {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.focus();
+      }
+    });
+  }
+
+  /* ---------- footer credit card: the studio name is a real button ----------
+     Click/Enter/Space toggles the phone-numbers card and updates
+     aria-expanded (hover/focus reveal still works via CSS). */
+  var creditBtn = $('.credit-name');
+  if (creditBtn) {
+    creditBtn.addEventListener('click', function () {
+      var open = creditBtn.getAttribute('aria-expanded') === 'true';
+      creditBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var wrap = creditBtn.closest('.credit');
+      if (wrap) wrap.classList.toggle('open', !open);
     });
   }
 
@@ -457,6 +539,7 @@
   /* ---------- trips filter / search / sort / hash ---------- */
   var filterBtns = $$('.filters button');
   var tripCards = $$('.trip-card[data-category]');
+  var tripCardsOrig = tripCards.slice(); // server order, for 'Recommended'
   var searchEl = $('#tripSearch'), sortEl = $('#tripSort'), countEl = $('#tripCount');
   function applyTripsView() {
     if (!tripCards.length) return;
@@ -467,24 +550,29 @@
     var shown = 0;
     tripCards.forEach(function (c) {
       var okCat = cat === 'all' || c.getAttribute('data-category') === cat;
-      var name = c.querySelector('h3') ? c.querySelector('h3').textContent.toLowerCase() : '';
+      var name = (c.querySelector('h2') || c.querySelector('h3') || { textContent: '' }).textContent.toLowerCase();
       var okQ = !q || name.indexOf(q) !== -1;
       var show = okCat && okQ;
       c.classList.toggle('hidden', !show);
       if (show) shown++;
     });
-    // Sort by data-price (cheapest / most expensive first); 'rec' keeps
-    // the server order. Hidden cards stay at the end, out of the way.
+    // Sort by data-price (cheapest / most expensive first); 'rec' puts
+    // the cards back in their original server order (the old code left
+    // them in whatever order the last sort had put them in).
     var grid = $('.trips-grid');
-    if (grid && sort !== 'rec') {
+    if (grid) {
       var visible = tripCards.filter(function (c) { return !c.classList.contains('hidden'); });
       var hidden = tripCards.filter(function (c) { return c.classList.contains('hidden'); });
-      visible.sort(function (a, b) {
-        var pa = parseFloat(a.getAttribute('data-price')) || 0;
-        var pb = parseFloat(b.getAttribute('data-price')) || 0;
-        return sort === 'low' ? pa - pb : pb - pa;
-      });
-      visible.concat(hidden).forEach(function (c) { grid.appendChild(c); });
+      if (sort !== 'rec') {
+        visible.sort(function (a, b) {
+          var pa = parseFloat(a.getAttribute('data-price')) || 0;
+          var pb = parseFloat(b.getAttribute('data-price')) || 0;
+          return sort === 'low' ? pa - pb : pb - pa;
+        });
+        visible.concat(hidden).forEach(function (c) { grid.appendChild(c); });
+      } else {
+        tripCardsOrig.forEach(function (c) { grid.appendChild(c); });
+      }
     }
     if (countEl) {
       var fmt = countEl.getAttribute('data-format') || '{n} trips';
@@ -629,9 +717,38 @@
     }
     calc.addEventListener('submit', function (ev) {
       ev.preventDefault();
+      // Native validation first (required date/name/passengers/bags):
+      // preventDefault() above bypasses it, so check explicitly.
+      if (typeof calc.reportValidity === 'function' && !calc.reportValidity()) return;
       var wa = calc.getAttribute('data-whatsapp') || '';
       var get = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
       var dep = fromEl ? fromEl.value : '', dest = toEl ? toEl.value : '';
+      // Same place both ways is not a route — say so in the price box
+      // (aria-live) instead of opening WhatsApp with a nonsense booking.
+      if (dep === dest) {
+        var sameMsg = calc.getAttribute('data-i-same') || 'Choose two different places.';
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' +
+          (calc.getAttribute('data-i-price') || 'Your price') +
+          '</div><div class="calc-price-amount">—</div></div>' +
+          '<div class="calc-price-detail">' + sameMsg + '</div></div>';
+        return;
+      }
+      // A date in the past is not bookable.
+      var dateVal = get('tc-date');
+      if (dateVal) {
+        var today = new Date();
+        var todayStr = today.getFullYear() + '-' +
+          String(today.getMonth() + 1).padStart(2, '0') + '-' +
+          String(today.getDate()).padStart(2, '0');
+        if (dateVal < todayStr) {
+          var pastMsg = calc.getAttribute('data-i-pastdate') || 'Please choose a date in the future.';
+          resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' +
+            (calc.getAttribute('data-i-price') || 'Your price') +
+            '</div><div class="calc-price-amount">—</div></div>' +
+            '<div class="calc-price-detail">' + pastMsg + '</div></div>';
+          return;
+        }
+      }
       var found = oneWayPrice(dep, dest, vehicle());
       var total = found === null ? 'to confirm on WhatsApp'
         : money(tripType() === 'roundtrip' ? Math.round(found.price * 2 * 0.9 * 100) / 100 : found.price)
@@ -785,10 +902,14 @@
     updateProgress();
   }
 
-  /* ---------- floating WhatsApp button: opens the concierge ---------- */
+  /* ---------- floating WhatsApp button: opens the concierge ----------
+     It is a real <a href="https://wa.me/…"> so that without JS it still
+     goes to WhatsApp; with JS the click is intercepted and opens the
+     concierge instead (same as before). */
   var waFab = $('#waFab');
   if (waFab) {
-    waFab.addEventListener('click', function () {
+    waFab.addEventListener('click', function (ev) {
+      ev.preventDefault();
       var fab = $('.farida-fab');
       if (fab) fab.click();
       var trip = waFab.getAttribute('data-trip');
