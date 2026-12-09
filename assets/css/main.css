@@ -73,8 +73,14 @@ html[data-theme="light"] .currency-note{color:var(--muted)}
 .utility-in{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
 .u-items{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 .u-items b{color:#fff}
-.u-right{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.currency-wrap{display:flex;align-items:center;gap:8px;color:#cfe8e2}
+.u-right{display:flex;gap:14px;align-items:center;flex-wrap:wrap;flex-shrink:0}
+/* "Prices in" must never wrap: the label span's min-content is one
+   word ("Prices"), so a squeezed flex row wrapped it to "Prices"/"in".
+   nowrap on the whole group plus flex-shrink:0 on the group and the
+   label keeps it on one line at every width; if space runs out, the
+   whole right group drops to the next line instead of squeezing. */
+.currency-wrap{display:flex;align-items:center;gap:8px;color:#cfe8e2;white-space:nowrap;flex-shrink:0}
+.currency-wrap>span{white-space:nowrap;flex-shrink:0}
 .currency-select{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 10px;background:#0a2027;color:#fff;font-weight:700;font-size:.92rem;cursor:pointer}
 .currency-note{font-size:.8rem;color:#9fb8c2}
 
@@ -542,8 +548,6 @@ html[data-theme="light"] .price-result{background:linear-gradient(135deg,#0d3d47
   .lang-select{padding:7px 6px;font-size:.85rem}
   .theme-toggle{padding:6px}
   .menu-toggle{padding:7px 8px}
-  /* Ticker label stays on one line. */
-  .currency-wrap{white-space:nowrap}
 }
 @media (max-width:760px){
   .sticky-price{position:fixed;left:0;right:0;bottom:0;z-index:1200;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);color:var(--text);border-top:1px solid var(--border);box-shadow:0 -10px 28px rgba(0,0,0,.18);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}
