@@ -1021,3 +1021,17 @@
     });
   });
 })();
+
+/* Transfer van video: pause for reduced-motion / save-data, play only on screen */
+(function(){
+  var v=document.querySelector('.transfer-video'); if(!v) return;
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saveData=navigator.connection&&navigator.connection.saveData;
+  if(reduced||saveData){v.removeAttribute('autoplay');v.pause();return;}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+      else v.pause();
+    });},{threshold:.15}).observe(v);
+  }
+})();
