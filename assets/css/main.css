@@ -731,7 +731,7 @@ html.js .section-head.reveal.visible .eyebrow{opacity:1;transform:none}
   .calc{height:auto}
 }
 /* Romero's Studios™ — luxury signature pill */
-.site-footer .fine .credit{display:inline-flex;vertical-align:middle}
+.site-footer .fine .credit{display:inline-flex;vertical-align:middle;margin-inline-start:.45em}
 .site-footer .fine .credit-name{font-size:1.22em;letter-spacing:.06em;padding:7px 16px 8px;border-radius:999px;
   border:1px solid rgba(232,196,118,.65);
   background:linear-gradient(100deg,#8a6d1f,#f7d98a 28%,#fff3c4 50%,var(--gold) 72%,#8a6d1f);
