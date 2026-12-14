@@ -11,15 +11,15 @@
 - Languages of the website: English, Arabic, German, Russian, French, Italian, Polish, Dutch, Spanish, Czech
 - Booking: via WhatsApp only. Pick a trip, tap the WhatsApp button, and send the trip name, date and number of people.
 - Hotel pickup: included on every trip, from hotels in the Hurghada area.
-- Cancellation: free cancellation up to 24 hours before the trip starts — to confirm with Farida.
+- Cancellation: free cancellation up to 48 hours before the trip starts.
+- Sightseeing trips (Cairo, Luxor, Abydos, Aswan, Abu Simbel): entrance tickets to touristic sites (e.g. Pyramids, Grand Egyptian Museum, all site tickets) are NOT included. The guide speaks the majority language of the group. Lunch is included only where the trip page says so. Soft drinks only, no lunch: Parasailing, Luxor Hot Air Balloon, Horse Riding Safari, Quad Adventure Mini Safari, Hurghada City Tour, Grand Aquarium Hurghada, Hurghada Museum, La Tenda Lights.
 - Payment: on the day of the trip, in cash or by card; details confirmed when booking — to confirm with Farida.
 
 ## Contact
 
-- WhatsApp: number to be added — bookings go through WhatsApp once published.
-- Phone: coming soon.
-- Email: coming soon.
-- Address: Hurghada, Egypt (street address coming soon).
+- WhatsApp: +201031771084 (the contact and booking channel)
+- Phone / email: not published — use WhatsApp.
+- Address: Hurghada, Egypt. No street address is published; hotel pickup is arranged on WhatsApp.
 
 ## Trips
 
@@ -37,33 +37,33 @@ Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup i
 - [Mahmya Island – Premium Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/mahmya-island/): from €40 per person — 7–8 hours. A premium beach day with snorkeling on Mahmya Island.
 - [Orange Bay Snorkeling & Beach Day (Giftun Island)](https://farida-tours.vercel.app/trips/orange-bay-giftun-island/): from €30 per person — 7–8 hours. White sand and clear water at Orange Bay on Giftun Island.
 - [Ozirea Island – Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/ozirea-island/): from €40 per person — 7–8 hours. A quiet snorkeling and beach day on Ozirea Island.
-- [Parasailing Sea Adventure](https://farida-tours.vercel.app/trips/parasailing-sea-adventure/): from €40 per person — 3–4 hours. Float high above the Red Sea on a parasailing ride from Hurghada.
+- [Parasailing Sea Adventure](https://farida-tours.vercel.app/trips/parasailing-sea-adventure/): from €40 per person (Soft drinks included · Lunch not included) — 3–4 hours. Float high above the Red Sea on a parasailing ride from Hurghada.
 - [White Island – Snorkeling & Beach Paradise](https://farida-tours.vercel.app/trips/white-island/): from €40 per person — 7–8 hours. Snorkel and relax on the bright white sands of White Island.
 - [Paradise Island Snorkeling Tour](https://farida-tours.vercel.app/trips/paradise-island/): from €35 per person — 7–8 hours. A classic Red Sea day: snorkeling stops and Paradise Island beach time.
 
 ### Cairo
 
-- [Cairo Golden Bus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-golden-bus-gem/): from €80 per person — 1 day. A full day in Cairo by large bus, including the Grand Egyptian Museum.
-- [Cairo Classic Bus Tour – National Museum of Egyptian Civilization](https://farida-tours.vercel.app/trips/cairo-classic-bus-nmec/): from €60 per person — 1 day. A classic Cairo day by bus, visiting the National Museum of Egyptian Civilization.
-- [Cairo Premium Minibus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-premium-minibus-gem/): from €85 per person — 1 day. Cairo and the Grand Egyptian Museum in a small premium minibus group.
-- [Cairo Private VIP Tour – NMEC](https://farida-tours.vercel.app/trips/cairo-private-vip-nmec/): from €300 per car (up to 3 persons) — 1 day. Your own private car and day in Cairo, visiting the National Museum of Egyptian Civilization.
-- [Cairo Private Car Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-private-car-gem/): from €350 per car (up to 3 persons) — 1 day. A private car day in Cairo for up to 3, including the Grand Egyptian Museum.
+- [Cairo Golden Bus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-golden-bus-gem/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A full day in Cairo by large bus, including the Grand Egyptian Museum.
+- [Cairo Classic Bus Tour – National Museum of Egyptian Civilization](https://farida-tours.vercel.app/trips/cairo-classic-bus-nmec/): from €60 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A classic Cairo day by bus, visiting the National Museum of Egyptian Civilization.
+- [Cairo Premium Minibus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-premium-minibus-gem/): from €45 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. Cairo and the Grand Egyptian Museum in a small premium minibus group.
+- [Cairo Private VIP Tour – NMEC](https://farida-tours.vercel.app/trips/cairo-private-vip-nmec/): from €75 per person (Sedan car, minimum 3 persons · Entrance tickets not included) — 1 day. Your own private car and day in Cairo, visiting the National Museum of Egyptian Civilization.
+- [Cairo Private Car Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-private-car-gem/): from €300 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Cairo for up to 3, including the Grand Egyptian Museum.
 
 ### Luxor
 
-- [Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night](https://farida-tours.vercel.app/trips/luxor-balloon-overnight/): from €150 per person — 2 days / 1 night. Luxor over two days with a sunrise hot air balloon flight over the temples.
-- [Luxor Private VIP Tour](https://farida-tours.vercel.app/trips/luxor-private-vip/): from €350 per car (up to 3 persons) — 18 hours. Luxor in your own private car for up to 3, at your own pace.
-- [Abydos & Dendera Premium Minibus Tour](https://farida-tours.vercel.app/trips/abydos-dendera-minibus/): from €80 per person — 12 hours. Two of Egypt's most beautiful temples — Abydos and Dendera — in a small group.
-- [Abydos & Dendera Private Car Tour](https://farida-tours.vercel.app/trips/abydos-dendera-private-car/): from €300 per car — 12 hours. Abydos and Dendera by private car, at your own pace.
-- [Luxor Golden Bus Tour](https://farida-tours.vercel.app/trips/luxor-golden-bus/): from €75 per person — 12 hours. A full Luxor day by large bus — temples, tombs and the Nile, at the best price.
-- [Luxor Premium Minibus Tour](https://farida-tours.vercel.app/trips/luxor-premium-minibus/): from €85 per person — 12 hours. Luxor's temples and tombs in a small premium minibus group of up to 8.
+- [Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night](https://farida-tours.vercel.app/trips/luxor-balloon-overnight/): from €100 per person (Guide and lunch not included · Soft drinks included) — 2 days / 1 night. Luxor over two days with a sunrise hot air balloon flight over the temples.
+- [Luxor Private VIP Tour](https://farida-tours.vercel.app/trips/luxor-private-vip/): from €350 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 18 hours. Luxor in your own private car for up to 3, at your own pace.
+- [Abydos & Dendera Premium Minibus Tour](https://farida-tours.vercel.app/trips/abydos-dendera-minibus/): from €80 per person (Entrance tickets not included) — 12 hours. Two of Egypt's most beautiful temples — Abydos and Dendera — in a small group.
+- [Abydos & Dendera Private Car Tour](https://farida-tours.vercel.app/trips/abydos-dendera-private-car/): from €300 per car (Entrance tickets not included) — 12 hours. Abydos and Dendera by private car, at your own pace.
+- [Luxor Golden Bus Tour](https://farida-tours.vercel.app/trips/luxor-golden-bus/): from €35 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. A full Luxor day by large bus — temples, tombs and the Nile, at the best price.
+- [Luxor Premium Minibus Tour](https://farida-tours.vercel.app/trips/luxor-premium-minibus/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. Luxor's temples and tombs in a small premium minibus group of up to 8.
 
 ### Aswan
 
-- [Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights](https://farida-tours.vercel.app/trips/abu-simbel-minibus/): from €250 per person — 3 days / 2 nights. A three-day journey to Abu Simbel and Aswan in a small minibus group.
-- [Abu Simbel Private VIP Tour – 3 Days / 2 Nights](https://farida-tours.vercel.app/trips/abu-simbel-private-vip/): from €800 per car — 3 days / 2 nights. Abu Simbel and Aswan over three private days, in your own car.
-- [Aswan Premium Minibus Tour](https://farida-tours.vercel.app/trips/aswan-premium-minibus/): from €250 per person — 1 day. A day in Aswan — the Nile, the dam and the Nubian south — by premium minibus.
-- [Aswan Private VIP Tour](https://farida-tours.vercel.app/trips/aswan-private-vip/): from €800 per car — 1 day. A private car day in Aswan, at your own pace.
+- [Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights](https://farida-tours.vercel.app/trips/abu-simbel-minibus/): from €250 per person (Entrance tickets not included) — 3 days / 2 nights. A three-day journey to Abu Simbel and Aswan in a small minibus group.
+- [Abu Simbel Private VIP Tour – 3 Days / 2 Nights](https://farida-tours.vercel.app/trips/abu-simbel-private-vip/): from €800 per car (Entrance tickets not included) — 3 days / 2 nights. Abu Simbel and Aswan over three private days, in your own car.
+- [Aswan Premium Minibus Tour](https://farida-tours.vercel.app/trips/aswan-premium-minibus/): from €250 per person (Entrance tickets not included) — 1 day. A day in Aswan — the Nile, the dam and the Nubian south — by premium minibus.
+- [Aswan Private VIP Tour](https://farida-tours.vercel.app/trips/aswan-private-vip/): from €250 per person (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Aswan, at your own pace.
 
 ### Marsa Alam
 
@@ -74,37 +74,35 @@ Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup i
 ### Desert Safari
 
 - [Super Safari – Full Desert Adventure](https://farida-tours.vercel.app/trips/super-safari/): from €50 per person — 5–6 hours. The full desert afternoon: quads, camels, a Bedouin village and dinner under the stars.
-- [Horse Riding Safari Adventure](https://farida-tours.vercel.app/trips/horse-riding-safari/): from €40 per person — 3–4 hours. Ride through the desert and along the beach on a horse riding safari.
-- [Quad Adventure Mini Desert Safari](https://farida-tours.vercel.app/trips/quad-adventure-mini-safari/): from €30 per person — 2.5–3.5 hours. A short, fun quad ride into the desert — the quickest taste of the dunes.
+- [Horse Riding Safari Adventure](https://farida-tours.vercel.app/trips/horse-riding-safari/): from €40 per person (Soft drinks included · Lunch not included) — 3–4 hours. Ride through the desert and along the beach on a horse riding safari.
+- [Quad Adventure Mini Desert Safari](https://farida-tours.vercel.app/trips/quad-adventure-mini-safari/): from €30 per person (Soft drinks included · Lunch not included) — 2.5–3.5 hours. A short, fun quad ride into the desert — the quickest taste of the dunes.
 
 ### Hurghada Fun
 
-- [Hurghada City Tour – Discover the Real Hurghada](https://farida-tours.vercel.app/trips/hurghada-city-tour/): from €10 per person (€10 / €15 / €20 depending on pickup area) — 3–4 hours. See the real Hurghada beyond the resorts: the marina, the old town and the mosque.
-- [Grand Aquarium Hurghada – Underwater World Adventure](https://farida-tours.vercel.app/trips/grand-aquarium-hurghada/): from €45 per person — 3–4 hours. Walk through the Red Sea without getting wet at the Grand Aquarium.
-- [Hurghada Museum – History & Culture Day Trip](https://farida-tours.vercel.app/trips/hurghada-museum/): from €35 per person — 3–4 hours. Egypt's history in one museum, right here in Hurghada.
-- [La Tenda Lights – Magical Bedouin Night (Dinner & Show)](https://farida-tours.vercel.app/trips/la-tenda-lights/): from €45 per person — 4–5 hours. A magical Bedouin night in the desert: dinner, lights and a show.
+- [Hurghada City Tour – Discover the Real Hurghada](https://farida-tours.vercel.app/trips/hurghada-city-tour/): from €15 per person (Soft drinks included · Lunch not included) — 3–4 hours. See the real Hurghada beyond the resorts: the marina, the old town and the mosque.
+- [Grand Aquarium Hurghada – Underwater World Adventure](https://farida-tours.vercel.app/trips/grand-aquarium-hurghada/): from €45 per person (Soft drinks included · Lunch not included) — 3–4 hours. Walk through the Red Sea without getting wet at the Grand Aquarium.
+- [Hurghada Museum – History & Culture Day Trip](https://farida-tours.vercel.app/trips/hurghada-museum/): from €35 per person (Soft drinks included · Lunch not included) — 3–4 hours. Egypt's history in one museum, right here in Hurghada.
+- [La Tenda Lights – Magical Bedouin Night (Dinner & Show)](https://farida-tours.vercel.app/trips/la-tenda-lights/): from €45 per person (Soft drinks included · Lunch not included) — 4–5 hours. A magical Bedouin night in the desert: dinner, lights and a show.
 
 ## Transfers
 
 Private transfers — fixed prices per vehicle (not per person), one-way, in EUR. Book on WhatsApp: send the route, date, time, number of passengers and flight number (for airport transfers). 60 minutes of free waiting after landing is included on airport pickups; the driver tracks your flight number. Round trips cost double the one-way price minus 10% (for example, a €15 one-way becomes €27 for the round trip).
 
-There are 306 directed routes. 96 of them are estimated prices (marked * below and on the site) — confirmed on WhatsApp before booking; Farida to confirm all estimated prices. Most routes cost the same in both directions; 14 pairs have different prices per direction, and the price listed for a direction is the price for that direction.
+There are 306 directed routes. 78 of them are estimated prices (marked * below and on the site) — confirmed on WhatsApp before booking; Farida to confirm all estimated prices. Most routes cost the same in both directions; 14 pairs have different prices per direction, and the price listed for a direction is the price for that direction.
 
 Key routes from Hurghada Airport (sedan / Hiace / coaster, per vehicle):
-- Hurghada Airport to Hurghada Hotels: €15 / €18 / €15
-- Hurghada Airport to El Gouna: €17 / €24 / €35
-- Hurghada Airport to Makadi Bay: €18 / €25 / €50
-- Hurghada Airport to Sahl Hasheesh: €18 / €23 / €25
-- Hurghada Airport to Safaga: €20 / €28 / €30
-- Hurghada Airport to Soma Bay: €22 / €28 / €50
-- Hurghada Airport to Marsa Alam: €55 / €75 / €140
-- Hurghada Airport to Al Quseir: €60 / €80 / €90
+- Hurghada Airport to Hurghada Hotels: €15 / €20 / €30
+- Hurghada Airport to El Gouna: €20 / €25 / €35
+- Hurghada Airport to Makadi Bay: €20 / €25 / €35
+- Hurghada Airport to Sahl Hasheesh: €20 / €25 / €35
+- Hurghada Airport to Safaga: €35 / €50 / €70
+- Hurghada Airport to Soma Bay: €35 / €50 / €70
+- Hurghada Airport to Marsa Alam: €120 / €150 / €180
+- Hurghada Airport to Al Quseir: €70 / €85 / €110
 
-Price ranges across all 306 routes (one-way, per vehicle): sedan €15–€400, Hiace €18–€600, coaster €15–€900. The full price list for all 306 routes is in llms-full.txt.
+Price ranges across all 306 routes (one-way, per vehicle): sedan €15–€490, Hiace €18–€600, coaster €20–€900. The full price list for all 306 routes is in llms-full.txt.
 
-Vehicles: sedan, Hiace, coaster.
-
-Note: on Hurghada Airport → Hurghada Hotels the coaster (€15) costs less than the Hiace (€18) — that is the price as sourced, kept unchanged.
+Vehicles by passengers (smallest that fits is chosen automatically): Sedan 1-3 passengers, Hiace 1-8, Coaster 1-15. More than 15 passengers: ask on WhatsApp.
 
 ## Guides
 
@@ -123,8 +121,8 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 
 - Home: https://farida-tours.vercel.app/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
 - All trips: https://farida-tours.vercel.app/trips/
-- Trip pages: https://farida-tours.vercel.app/trips/<slug>/
-- Guide pages: https://farida-tours.vercel.app/guides/<slug>/ (6 guides)
+- Trip pages: /trips/ followed by the trip slug (38 trips, listed above with full URLs)
+- Guide pages: /guides/ followed by the guide slug (6 guides, listed above with full URLs)
 - Transfers: https://farida-tours.vercel.app/transfers/
 - About: https://farida-tours.vercel.app/about/
 - FAQ: https://farida-tours.vercel.app/faq/
@@ -132,4 +130,4 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 
 ## Note on prices
 
-Trip prices and descriptions were drafted from a reference site (Golden Horizon Egypt) and are marked for Farida to confirm before launch. Transfer prices are published (key routes above, all 306 routes in llms-full.txt); 96 of them are estimated and marked; the booking itself is still confirmed on WhatsApp.
+Trip prices and descriptions were drafted from a reference site (Golden Horizon Egypt) and are marked for Farida to confirm before launch. Transfer prices are published (key routes above, all 306 routes in llms-full.txt); 78 of them are estimated and marked; the booking itself is still confirmed on WhatsApp.

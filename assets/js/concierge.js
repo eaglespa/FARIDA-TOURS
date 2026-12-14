@@ -999,12 +999,18 @@
   // Every fact in the text comes from kb; nothing is invented here.
   function answerFor(intent, kb, lang) {
     var trips = (kb && kb.trips) || [];
+    function offerSuffix(trip) {
+      if (trip.offerPrice == null || trip.regularPrice == null) return '';
+      var x = ' (-' + trip.offerPercent + '%, was ' + trip.regularPrice + ' ' + (trip.currency || 'EUR');
+      if (trip.offerUntil) x += ', until ' + trip.offerUntil;
+      return x + ')';
+    }
     function tripLine(trip) {
       var price = (trip.priceFrom != null) ? String(trip.priceFrom) : '';
       var cur = trip.currency || '';
       var dur = tripDuration(trip, lang);
       var s = '• ' + tripName(trip, lang);
-      if (price) s += ' — ' + price + (cur ? ' ' + cur : '');
+      if (price) s += ' — ' + price + (cur ? ' ' + cur : '') + offerSuffix(trip);
       if (dur) s += ', ' + dur;
       return s;
     }
@@ -1028,12 +1034,12 @@
           if (tripDuration(tr, lang)) info += ' — ' + tripDuration(tr, lang);
           if (tripShort(tr, lang)) info += '. ' + tripShort(tr, lang);
         }
-        return { text: info + '\n' + t('bookOffer', lang), trip: tr };
+        return { text: info + offerSuffix(tr) + '\n' + t('bookOffer', lang), trip: tr };
       }
       case 'price': {
         var p = intent.trip;
         if (p.priceFrom == null) return { text: t('dontKnow', lang), whatsapp: true };
-        return { text: t('tplPrice', lang, { name: tripName(p, lang), price: String(p.priceFrom), currency: p.currency || '' }) };
+        return { text: t('tplPrice', lang, { name: tripName(p, lang), price: String(p.priceFrom), currency: p.currency || '' }) + offerSuffix(p) };
       }
       case 'duration': {
         var d = intent.trip;

@@ -1,10 +1,16 @@
 /* Farida Tours — widgets.js. Hurghada weather (Open-Meteo, no key) and
    EUR/USD → EGP rates (exchangerate-api, frankfurter.app fallback, no key).
    On any fetch failure a clear "unavailable" state is shown — NEVER a
-   made-up rate. */
+   made-up rate. Auto-refresh every 30 minutes (ROMERO 2026-12-14) +
+   on tab return if stale; fetches use cache:'no-store'. */
 (function () {
   'use strict';
   function $(s) { return document.querySelector(s); }
+  function escHtml(v) {
+    return String(v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
 
   /* ---------- weather ---------- */
   var WMO = {
@@ -29,16 +35,18 @@
     } catch (e) { /* keep the English fallback */ }
     var stripTemp = $('#wxStripTemp'), stripHiLo = $('#wxStripHiLo');
     function weatherFail() {
-      weatherBox.innerHTML = '<p class="error">' + failMsg + '</p>';
+      weatherBox.innerHTML = '<p class="error">' + escHtml(failMsg) + '</p>';
       // The utility strip must not sit empty on failure either.
       if (stripTemp) stripTemp.textContent = '—';
       if (stripHiLo) stripHiLo.textContent = '—';
     }
+    var wxLoaded = false, wxLast = 0;
+    function loadWeather() {
     var wxCtl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
     var wxTimer = null;
     if (wxCtl) wxTimer = setTimeout(function () { try { wxCtl.abort(); } catch (e) {} }, 8000);
     fetch('https://api.open-meteo.com/v1/forecast?latitude=27.23&longitude=33.84&current=temperature_2m,wind_speed_10m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Africa%2FCairo',
-        wxCtl ? { signal: wxCtl.signal } : undefined)
+        wxCtl ? { signal: wxCtl.signal, cache: 'no-store' } : { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         if (wxTimer) clearTimeout(wxTimer);
@@ -73,11 +81,18 @@
         // Utility-strip mini weather (header): same live values.
         if (stripTemp) stripTemp.textContent = tempText;
         if (stripHiLo && hiLo) stripHiLo.textContent = hiLo;
+        wxLoaded = true; wxLast = Date.now();
       })
       .catch(function () {
         if (wxTimer) clearTimeout(wxTimer);
-        weatherFail();
+        if (!wxLoaded) weatherFail(); /* refresh failure keeps last good values */
       });
+    }
+    loadWeather();
+    setInterval(loadWeather, 30 * 60 * 1000);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && Date.now() - wxLast >= 30 * 60 * 1000) loadWeather();
+    });
   }
 
   /* ---------- currency: EUR→EGP and USD→EGP (two separate cards) ----------
@@ -103,10 +118,10 @@
       return ratesForTpl.replace('{date}', date);
     }
     function fetchWithTimeout(url, ms) {
-      if (typeof AbortController === 'undefined') return fetch(url);
+      if (typeof AbortController === 'undefined') return fetch(url, { cache: 'no-store' });
       var ctl = new AbortController();
       var timer = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, ms || 8000);
-      return fetch(url, { signal: ctl.signal }).then(function (r) {
+      return fetch(url, { signal: ctl.signal, cache: 'no-store' }).then(function (r) {
         clearTimeout(timer);
         return r;
       }, function (err) {
@@ -134,13 +149,17 @@
       // NOTE: price amounts ([data-eur]) are NOT touched here any more.
       // The currency switcher in main.js owns them and converts from the
       // dated 8 Dec 2026 snapshot rates (labelled as a snapshot).
+      fxLoaded = true; fxLast = Date.now();
     }
+    var fxLoaded = false, fxLast = 0;
     function showFail() {
-      if (eurBox) eurBox.innerHTML = '<p class="error">' + failFx + '</p>';
-      if (usdBox) usdBox.innerHTML = '<p class="error">' + failFx + '</p>';
+      if (fxLoaded) return; /* refresh failure keeps last good rates */
+      if (eurBox) eurBox.innerHTML = '<p class="error">' + escHtml(failFx) + '</p>';
+      if (usdBox) usdBox.innerHTML = '<p class="error">' + escHtml(failFx) + '</p>';
       // Ticker keeps its snapshot values and snapshot label: do nothing.
     }
     // Primary: exchangerate-api (base EUR). Fallback: frankfurter.app (base EUR).
+    function loadFx() {
     fetchWithTimeout('https://api.exchangerate-api.com/v4/latest/EUR')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
@@ -162,5 +181,11 @@
           })
           .catch(showFail);
       });
+    }
+    loadFx();
+    setInterval(loadFx, 30 * 60 * 1000);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && Date.now() - fxLast >= 30 * 60 * 1000) loadFx();
+    });
   }
 })();

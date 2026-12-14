@@ -7,6 +7,14 @@
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  // Escape first-party label strings before they enter innerHTML below:
+  // data-i-* attributes are build-generated, but getAttribute() decodes
+  // entities, so a translation containing '<' must never become markup.
+  var escHtml = function (v) {
+    return String(v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
   var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var saveData = navigator.connection && navigator.connection.saveData;
 
@@ -320,7 +328,7 @@
       var eur = parseFloat(a.getAttribute('data-wa-eur'));
       var unit = a.getAttribute('data-wa-unit') || '';
       if (!trip || isNaN(eur)) return;
-      var wa = '201000000000';
+      var wa = '201031771084';
       var m = (a.getAttribute('href') || '').match(/wa\.me\/(\d+)/);
       if (m) wa = m[1];
       var cur = window.__faridaCurrency || 'EUR';
@@ -549,7 +557,7 @@
     var sort = sortEl ? sortEl.value : 'rec';
     var shown = 0;
     tripCards.forEach(function (c) {
-      var okCat = cat === 'all' || c.getAttribute('data-category') === cat;
+      var okCat = cat === 'all' || (cat === 'offers' ? c.getAttribute('data-offer') === '1' : c.getAttribute('data-category') === cat);
       var name = (c.querySelector('h2') || c.querySelector('h3') || { textContent: '' }).textContent.toLowerCase();
       var okQ = !q || name.indexOf(q) !== -1;
       var show = okCat && okQ;
@@ -633,6 +641,32 @@
       var v = calc.querySelector('input[name="vehicle"]:checked');
       return v ? v.value : 'sedan';
     }
+    // ROMERO 2026-12-14 vehicle rules: Sedan 1-3, Hiace 1-8, Coaster 1-15.
+    var VEH_CAP = { sedan: 3, hiace: 8, coaster: 15 };
+    var passEl = $('#tc-passengers');
+    function passengerCount() {
+      var n = parseInt(passEl ? passEl.value : '2', 10);
+      return isNaN(n) || n < 1 ? 1 : n;
+    }
+    function smallestVehicle(n) {
+      return n <= 3 ? 'sedan' : (n <= 8 ? 'hiace' : 'coaster');
+    }
+    // Auto-select smallest fitting vehicle when passengers change;
+    // vehicles too small for the group are disabled (larger upgrade
+    // remains selectable). >15: no fixed vehicle, WhatsApp arrange.
+    function syncVehicle(forceSmallest) {
+      var n = passengerCount();
+      $$('input[name="vehicle"]', calc).forEach(function (input) {
+        var tooSmall = n > (VEH_CAP[input.value] || 15);
+        input.disabled = tooSmall;
+        if (input.parentElement) input.parentElement.classList.toggle('veh-disabled', tooSmall);
+      });
+      var want = smallestVehicle(n);
+      if (forceSmallest || n > (VEH_CAP[vehicle()] || 15)) {
+        var target = calc.querySelector('input[name="vehicle"][value="' + want + '"]');
+        if (target) target.checked = true;
+      }
+    }
     function tripType() {
       var t = calc.querySelector('input[name="tripType"]:checked');
       return t ? t.value : 'oneway';
@@ -669,6 +703,7 @@
     }
     function updatePrice() {
       if (!fromEl || !toEl || !resultEl) return;
+      syncVehicle(false);
       var dep = fromEl.value, dest = toEl.value;
       updateVehiclePrices();
       var label = calc.getAttribute('data-i-price') || 'Your price';
@@ -677,15 +712,24 @@
       var perVeh = calc.getAttribute('data-i-pervehicle') || 'per vehicle';
       var typeLabel = tripType() === 'roundtrip' ? roundL : oneWayL;
       if (dep === dest) {
-        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + escHtml(label) +
           '</div><div class="calc-price-amount">—</div></div>' +
           '<div class="calc-price-detail">Choose two different places.</div></div>';
         flashPrice();
         return;
       }
+      if (passengerCount() > 15) {
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + escHtml(label) +
+          '</div><div class="calc-price-amount">—</div></div>' +
+          '<div class="calc-price-detail">' +
+          escHtml(calc.getAttribute('data-i-toomany') || 'For more than 15 passengers, message us on WhatsApp.') +
+          '</div></div>';
+        flashPrice();
+        return;
+      }
       var found = oneWayPrice(dep, dest, vehicle());
       if (found === null || found === undefined) {
-        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+        resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + escHtml(label) +
           '</div><div class="calc-price-amount">—</div></div>' +
           '<div class="calc-price-detail">No fixed price for this route yet — send it on WhatsApp and we will confirm the price.</div></div>';
         flashPrice();
@@ -695,15 +739,22 @@
       var total = tripType() === 'roundtrip' ? Math.round(oneWay * 2 * 0.9 * 100) / 100 : oneWay;
       var estNote = found.estimated
         ? '<p class="calc-note">Estimated price — confirmed on WhatsApp before booking.</p>' : '';
-      resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + label +
+      resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' + escHtml(label) +
         '</div><div class="calc-price-amount">' + money(total) + (found.estimated ? ' *' : '') + '</div></div>' +
-        '<div class="calc-price-detail">' + moneyAlt(total) + ' | ' + perVeh + ' · ' + typeLabel + '</div></div>' + estNote +
+        '<div class="calc-price-detail">' + moneyAlt(total) + ' | ' + escHtml(perVeh) + ' · ' + escHtml(typeLabel) + '</div></div>' + estNote +
         (tripType() === 'roundtrip'
           ? '<p class="calc-note">One-way ' + money(oneWay) + ' × 2 − 10% = ' + money(total) + '</p>' : '');
       flashPrice();
     }
-    calc.addEventListener('change', function () { flashNext = true; updatePrice(); });
-    calc.addEventListener('input', updatePrice);
+    calc.addEventListener('change', function (ev) {
+      flashNext = true;
+      if (ev.target && ev.target.id === 'tc-passengers') syncVehicle(true);
+      updatePrice();
+    });
+    calc.addEventListener('input', function (ev) {
+      if (ev.target && ev.target.id === 'tc-passengers') syncVehicle(true);
+      updatePrice();
+    });
     updatePrice();
     // Swap From / To.
     var tcSwap = $('#tcSwap');
@@ -720,7 +771,7 @@
       // Native validation first (required date/name/passengers/bags):
       // preventDefault() above bypasses it, so check explicitly.
       if (typeof calc.reportValidity === 'function' && !calc.reportValidity()) return;
-      var wa = calc.getAttribute('data-whatsapp') || '';
+      var wa = (calc.getAttribute('data-whatsapp') || '').replace(/\D/g, '');
       var get = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
       var dep = fromEl ? fromEl.value : '', dest = toEl ? toEl.value : '';
       // Same place both ways is not a route — say so in the price box
@@ -728,9 +779,9 @@
       if (dep === dest) {
         var sameMsg = calc.getAttribute('data-i-same') || 'Choose two different places.';
         resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' +
-          (calc.getAttribute('data-i-price') || 'Your price') +
+          escHtml(calc.getAttribute('data-i-price') || 'Your price') +
           '</div><div class="calc-price-amount">—</div></div>' +
-          '<div class="calc-price-detail">' + sameMsg + '</div></div>';
+          '<div class="calc-price-detail">' + escHtml(sameMsg) + '</div></div>';
         return;
       }
       // A date in the past is not bookable.
@@ -743,13 +794,15 @@
         if (dateVal < todayStr) {
           var pastMsg = calc.getAttribute('data-i-pastdate') || 'Please choose a date in the future.';
           resultEl.innerHTML = '<div class="calc-price"><div><div class="calc-price-label">' +
-            (calc.getAttribute('data-i-price') || 'Your price') +
+            escHtml(calc.getAttribute('data-i-price') || 'Your price') +
             '</div><div class="calc-price-amount">—</div></div>' +
-            '<div class="calc-price-detail">' + pastMsg + '</div></div>';
+            '<div class="calc-price-detail">' + escHtml(pastMsg) + '</div></div>';
           return;
         }
       }
-      var found = oneWayPrice(dep, dest, vehicle());
+      syncVehicle(true);
+      var tooMany = passengerCount() > 15;
+      var found = tooMany ? null : oneWayPrice(dep, dest, vehicle());
       var total = found === null ? 'to confirm on WhatsApp'
         : money(tripType() === 'roundtrip' ? Math.round(found.price * 2 * 0.9 * 100) / 100 : found.price)
           + (found.estimated ? ' (estimated — to confirm on WhatsApp)' : '');
@@ -762,13 +815,13 @@
         'Time: ' + (get('tc-time') || '-'),
         'Passengers: ' + get('tc-passengers'),
         'Bags: ' + get('tc-bags'),
-        'Vehicle: ' + vehicleLabel(),
+        'Vehicle: ' + (tooMany ? 'More than 15 passengers — to arrange on WhatsApp' : vehicleLabel()),
         'Price: ' + total,
         'Flight number: ' + (get('tc-flight') || '-'),
         'Hotel: ' + (get('tc-hotel') || '-'),
         'Name: ' + get('tc-name')
       ];
-      window.open('https://wa.me/' + wa + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+      window.open('https://wa.me/' + wa + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     });
   }
 
@@ -785,15 +838,25 @@
       if (!qtFrom || !qtTo || !qtPrice) return;
       var price = null;
       var rs = qtRoutes();
+      var n = parseInt(qtPass ? qtPass.value : '2', 10);
+      if (isNaN(n) || n < 1) n = 1;
+      var veh = n <= 3 ? 'sedan' : (n <= 8 ? 'hiace' : 'coaster');
+      if (n > 15) { qtPrice.textContent = '—'; return; }
       for (var i = 0; i < rs.length; i++) {
         var r = rs[i];
-        if ((r.from === qtFrom.value && r.to === qtTo.value) ||
-            (r.from === qtTo.value && r.to === qtFrom.value)) { price = r.sedan; break; }
+        if (r.from === qtFrom.value && r.to === qtTo.value) { price = r[veh]; break; }
+      }
+      if (price === null) {
+        for (var j = 0; j < rs.length; j++) {
+          var r2 = rs[j];
+          if (r2.from === qtTo.value && r2.to === qtFrom.value) { price = r2[veh]; break; }
+        }
       }
       qtPrice.textContent = price === null ? '—' : money(price);
     }
     if (qtFrom) qtFrom.addEventListener('change', qtUpdate);
     if (qtTo) qtTo.addEventListener('change', qtUpdate);
+    if (qtPass) { qtPass.addEventListener('change', qtUpdate); qtPass.addEventListener('input', qtUpdate); }
     var qtSwap = $('#qtSwap');
     if (qtSwap && qtFrom && qtTo) {
       qtSwap.addEventListener('click', function () {
