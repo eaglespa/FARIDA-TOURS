@@ -1025,6 +1025,20 @@
 /* Transfer van video: pause for reduced-motion / save-data, play only on screen */
 (function(){
   var v=document.querySelector('.transfer-video'); if(!v) return;
+  /* Video ships as base64 text (GitHub text push); decode to a blob URL.
+     Poster photo shows until ready / if fetch fails. */
+  (function(){
+    if((window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)||(navigator.connection&&navigator.connection.saveData)) return;
+    var canWebm=v.canPlayType&&v.canPlayType('video/webm');
+    var src=canWebm?v.getAttribute('data-video-webm'):v.getAttribute('data-video-mp4');
+    if(!src||!window.fetch||!window.atob) return;
+    fetch(src).then(function(r){return r.text();}).then(function(t){
+      var bin=atob(t.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      v.src=URL.createObjectURL(new Blob([bytes],{type:canWebm?'video/webm':'video/mp4'}));
+      if(!reduced&&!saveData){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+    }).catch(function(){});
+  })();
   var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var saveData=navigator.connection&&navigator.connection.saveData;
   if(reduced||saveData){v.removeAttribute('autoplay');v.pause();return;}
