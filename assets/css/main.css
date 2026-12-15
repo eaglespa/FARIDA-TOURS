@@ -181,7 +181,7 @@ html[data-theme="light"] .btn.teal{background:#007f7b;border-color:#007f7b;color
    2.35:1) — a darker gold. Dark theme keeps the light gold. */
 html[data-theme="light"] .route-price b{color:#8a6414}
 html[data-theme="light"] .draft-note{color:#8a6414}
-html[data-theme="light"] .brand-name{background:linear-gradient(100deg,#8a6414 0%,#c99a3c 50%,#8a6414 100%)}
+html[data-theme="light"] .brand-name{background-image:linear-gradient(100deg,#7a560e 0%,#a87c22 50%,#7a560e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 
 /* Grid/flex children may shrink below their min-content size, so no wide
    row (booking bar, calculator, destination/widget/why/guide tiles, trip
