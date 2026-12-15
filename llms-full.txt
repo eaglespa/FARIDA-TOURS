@@ -12,7 +12,8 @@
 - Booking: via WhatsApp only. Pick a trip, tap the WhatsApp button, and send the trip name, date and number of people.
 - Hotel pickup: included on every trip, from hotels in the Hurghada area.
 - Cancellation: free cancellation up to 48 hours before the trip starts.
-- Sightseeing trips (Cairo, Luxor, Abydos, Aswan, Abu Simbel): entrance tickets to touristic sites (e.g. Pyramids, Grand Egyptian Museum, all site tickets) are NOT included. The guide speaks the majority language of the group. Lunch is included only where the trip page says so. Soft drinks only, no lunch: Parasailing, Luxor Hot Air Balloon, Horse Riding Safari, Quad Adventure Mini Safari, Hurghada City Tour, Grand Aquarium Hurghada, Hurghada Museum, La Tenda Lights.
+- Rules (ROMERO 2026-12-15): all entrance tickets are NOT included in any trip price. On sightseeing trips (Cairo, Luxor, Aswan) we offer only guide and lunch; the guide speaks the majority language of the group. Soft drinks only, no lunch: Parasailing, Luxor Hot Air Balloon, Horse Riding Safari, Quad Adventure Mini Safari, Hurghada City Tour, Grand Aquarium Hurghada, Hurghada Museum, La Tenda Lights.
+- Vehicles by passengers: sedan car 1-3 persons, HiAce minibus 1-8 persons, Coaster bus 1-15 persons.
 - Payment: on the day of the trip, in cash or by card; details confirmed when booking — to confirm with Farida.
 
 ## Contact
@@ -23,7 +24,7 @@
 
 ## Trips
 
-Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup included on all trips.
+Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup included on all trips. All entrance tickets are NOT included. On sightseeing trips we offer only guide and lunch. Vehicles by passengers: sedan car 1-3 persons, HiAce minibus 1-8 persons, Coaster bus 1-15 persons.
 
 ### Sea Adventures
 
@@ -33,6 +34,8 @@ Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup i
 - URL: https://farida-tours.vercel.app/trips/nefertari-luxury-sea-trip/
 - Price: from €90 per person
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Step aboard for a relaxed luxury day on the Red Sea, with a submarine ride down to the coral reefs, time in the water snorkeling, and dinner served on board. It is an easy, comfortable way to see the underwater world without getting wet unless you want to. Hotel pickup is included, so the day starts at your hotel door.
 
@@ -47,6 +50,8 @@ Highlights:
 - Price: from €200 per person
 - Duration: 4–6 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Spend the day aboard a VIP yacht with space to relax, swim and enjoy the Red Sea at an unhurried pace. The trip is built around comfort, with plenty of room on deck and time in the water. Hotel pickup is included.
 
@@ -58,9 +63,11 @@ Highlights:
 #### Dolphin House Snorkeling Tour
 
 - URL: https://farida-tours.vercel.app/trips/dolphin-house-snorkeling/
-- Price: from €25 per person
+- Price: from €30 per person
 - Duration: 6–7 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Sail to Dolphin House, a reef area where wild dolphins are often seen, and snorkel in clear Red Sea water. The day includes swimming stops and time to enjoy the sea from the boat. Hotel pickup is included.
 
@@ -75,6 +82,8 @@ Highlights:
 - Price: from €40 per person
 - Duration: 6–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Head out to the Red Sea reefs for a guided diving day, with time underwater among coral and reef fish. The boat day gives you space to relax between dives and enjoy the sea. Hotel pickup is included.
 
@@ -89,6 +98,8 @@ Highlights:
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Sail to Eden Island for a day split between snorkeling over the reef and relaxing on the beach. The water is clear and shallow near the shore, and there is plenty of time to swim or simply rest in the sun. Hotel pickup is included.
 
@@ -103,6 +114,8 @@ Highlights:
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Take the boat to Hula-Hula Island for snorkeling stops on the way and a long stretch of beach time once you arrive. It is a simple, sunny day built around the sea, the sand and the reef. Hotel pickup is included.
 
@@ -117,6 +130,8 @@ Highlights:
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Cruise out to Magawish Island for a day of snorkeling and beach time in warm, clear water. The island is an easy escape from the town, with room to swim, sunbathe and relax. Hotel pickup is included.
 
@@ -131,6 +146,8 @@ Highlights:
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Mahmya Island is a step up from a normal beach day, with a beautiful sandy shore and a house reef to snorkel. Spend the day swimming, resting on the beach and enjoying the Red Sea. Hotel pickup is included.
 
@@ -142,9 +159,11 @@ Highlights:
 #### Orange Bay Snorkeling & Beach Day (Giftun Island)
 
 - URL: https://farida-tours.vercel.app/trips/orange-bay-giftun-island/
-- Price: from €30 per person
+- Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Orange Bay sits on Giftun Island, one of the best-known island beaches near Hurghada, with soft white sand and shallow turquoise water. The day combines snorkeling stops with long hours on the beach. Hotel pickup is included.
 
@@ -159,6 +178,8 @@ Highlights:
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Sail to Ozirea Island for snorkeling and a full day on the beach, away from the busier island spots. The water is clear, the sand is soft, and the pace is slow. Hotel pickup is included.
 
@@ -173,6 +194,9 @@ Highlights:
 - Price: from €40 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Rise above the Red Sea on a parasailing flight and see the coast, the boats and the blue water from the air. It is a short, thrilling ride and a great way to add some height to a beach holiday. Hotel pickup is included.
 
@@ -187,6 +211,8 @@ Highlights:
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 White Island is a sandbank in the middle of the Red Sea, with bright white sand and clear water all around. The day mixes snorkeling stops with time to walk, swim and rest on the sand. Hotel pickup is included.
 
@@ -201,6 +227,8 @@ Highlights:
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Paradise Island is a favourite Hurghada day trip, with a sandy beach, clear water and snorkeling on the way. It suits families and first-time snorkelers as much as confident swimmers. Hotel pickup is included.
 
@@ -218,6 +246,9 @@ Highlights:
 - Price: from €40 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Travel from Hurghada to Cairo for a full day that includes the Grand Egyptian Museum, home to Egypt's greatest collection of antiquities. The large bus keeps the trip affordable, and the early start means a full day in the capital. Pickup is at 01:00 and return is around 23:00.
 
@@ -232,6 +263,9 @@ Highlights:
 - Price: from €60 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This classic Cairo day takes you to the National Museum of Egyptian Civilization, where the Royal Mummies Hall and the story of Egypt's long history are the centrepieces. Travelling by large bus keeps the price low. Pickup is at 01:00 and return is around 23:00.
 
@@ -246,6 +280,9 @@ Highlights:
 - Price: from €45 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 See Cairo and the Grand Egyptian Museum in a small group of up to 8 people, travelling by premium minibus for a more comfortable and personal day. The smaller group means more time at the sights and less waiting around. Pickup is at 01:00 and return is around 23:00.
 
@@ -260,6 +297,9 @@ Highlights:
 - Price: from €75 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: Sedan car, minimum 3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This is Cairo entirely on your terms: a private car for up to 3 people, your own pace, and a visit to the National Museum of Egyptian Civilization. No group, no waiting for others, just your day in the capital. Pickup is at 01:00 and return is around 23:00.
 
@@ -274,6 +314,9 @@ Highlights:
 - Price: from €300 per car
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: 1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Travel to Cairo in your own private car for up to 3 people and spend the day at the Grand Egyptian Museum at your own pace. It is the most flexible way to see the capital, with no group to keep up with. Pickup is at 01:00 and return is around 23:00.
 
@@ -291,6 +334,9 @@ Highlights:
 - Price: from €100 per person
 - Duration: 2 days / 1 night
 - Pickup: Hotel pickup included
+- Price note: Guide and lunch not included · Soft drinks included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Guide; Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This overnight Luxor trip pairs the city's great temples and tombs with a sunrise hot air balloon flight over the West Bank. Travelling by premium minibus in a small group, you get two days in Luxor instead of one long rush. Hotel pickup is included.
 
@@ -305,6 +351,9 @@ Highlights:
 - Price: from €350 per car
 - Duration: 18 hours
 - Pickup: Hotel pickup included
+- Price note: 1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 See Luxor the private way: your own car for up to 3 people, your own timetable, and a full day among temples and tombs that shaped ancient Egypt. It is a long day, around 18 hours, but entirely yours. Hotel pickup is included.
 
@@ -313,40 +362,15 @@ Highlights:
 - Private car, up to 3 people
 - Your own pace, no group
 
-#### Abydos & Dendera Premium Minibus Tour
-
-- URL: https://farida-tours.vercel.app/trips/abydos-dendera-minibus/
-- Price: from €80 per person
-- Duration: 12 hours
-- Pickup: Hotel pickup included
-
-Abydos and Dendera hold some of the best-preserved temple carvings in Egypt, and they see far fewer visitors than Luxor's famous sites. This small-group minibus day gives you time to take them in properly. Hotel pickup is included.
-
-Highlights:
-- Temple of Abydos
-- Temple of Dendera
-- Small group, premium minibus
-
-#### Abydos & Dendera Private Car Tour
-
-- URL: https://farida-tours.vercel.app/trips/abydos-dendera-private-car/
-- Price: from €300 per car
-- Duration: 12 hours
-- Pickup: Hotel pickup included
-
-Visit the temples of Abydos and Dendera in your own private car, with the freedom to spend as long as you like at each site. These two temples are among the best preserved in Egypt, and a private day lets you enjoy them without a group timetable. Hotel pickup is included.
-
-Highlights:
-- Temple of Abydos
-- Temple of Dendera
-- Private car, your own pace
-
 #### Luxor Golden Bus Tour
 
 - URL: https://farida-tours.vercel.app/trips/luxor-golden-bus/
 - Price: from €35 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This large-bus day covers Luxor's great sights — the temples and tombs of the ancient capital — at the lowest price. It is a long day, around 12 hours, but the bus makes it an easy and affordable way to see Luxor. Hotel pickup is included.
 
@@ -361,6 +385,9 @@ Highlights:
 - Price: from €40 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 See Luxor in a small group of up to 8 people, travelling by premium minibus for a more comfortable day among the temples and tombs. The smaller group means more time at the sights and a more personal trip. Hotel pickup is included.
 
@@ -372,40 +399,15 @@ Highlights:
 ### Aswan
 
 
-#### Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights
-
-- URL: https://farida-tours.vercel.app/trips/abu-simbel-minibus/
-- Price: from €250 per person
-- Duration: 3 days / 2 nights
-- Pickup: Hotel pickup included
-
-Abu Simbel's colossal temples are one of Egypt's great sights, and this three-day, two-night trip takes you there without rushing, with Aswan along the way. Travelling by premium minibus in a small group keeps the journey comfortable. Hotel pickup is included.
-
-Highlights:
-- Abu Simbel temples
-- Aswan
-- 3 days / 2 nights, premium minibus
-
-#### Abu Simbel Private VIP Tour – 3 Days / 2 Nights
-
-- URL: https://farida-tours.vercel.app/trips/abu-simbel-private-vip/
-- Price: from €800 per car
-- Duration: 3 days / 2 nights
-- Pickup: Hotel pickup included
-
-This private three-day, two-night tour takes you to Abu Simbel's great temples and Aswan in your own car, at your own pace. It is the most comfortable and flexible way to make the long journey south. Hotel pickup is included.
-
-Highlights:
-- Abu Simbel temples
-- Aswan
-- Private car, 3 days / 2 nights
-
 #### Aswan Premium Minibus Tour
 
 - URL: https://farida-tours.vercel.app/trips/aswan-premium-minibus/
 - Price: from €250 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Spend a day in Aswan, Egypt's southern Nile city, with its river views, islands and Nubian character. The premium minibus trip makes the long day comfortable, and a small group keeps it personal. Hotel pickup is included.
 
@@ -420,6 +422,9 @@ Highlights:
 - Price: from €250 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
+- Price note: 1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included
+- Included: Guide (majority language of the group); Lunch
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 See Aswan in your own private car, with the freedom to set your own pace for the day. The Nile city is best enjoyed slowly, and a private tour lets you do exactly that. Hotel pickup is included.
 
@@ -437,6 +442,8 @@ Highlights:
 - Price: from €90 per person
 - Duration: 14 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Travel south to Marsa Alam for a day at Dolphin House, where wild dolphins are often seen and the reefs are rich with life. It is a long day, from 05:00 to 20:00, but the snorkeling and the chance to see dolphins make it worth the early start. Hotel pickup is included.
 
@@ -451,6 +458,8 @@ Highlights:
 - Price: from €75 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Abu Dabbab is one of the Red Sea's best-known bays, famous for the sea turtles that graze there and the dugongs sometimes seen in the bay. The day runs from 06:00 to 19:00, with plenty of beach and snorkeling time. Hotel pickup is included.
 
@@ -465,6 +474,8 @@ Highlights:
 - Price: from €75 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Wadi El Gemal is a protected national park south of Marsa Alam, with wild beaches, desert valleys and clear water. This full day is for travellers who want nature rather than crowds — a beach day in a place that still feels untouched. Hotel pickup is included.
 
@@ -482,6 +493,8 @@ Highlights:
 - Price: from €50 per person
 - Duration: 5–6 hours
 - Pickup: Hotel pickup included
+- Price note: Entrance tickets not included
+- Not included: Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 The Super Safari packs a whole desert afternoon and evening into one trip: ride out into the dunes, visit a Bedouin village, and finish with dinner and a show as the sun sets. It is the classic Hurghada desert experience in a single evening. Hotel pickup is included.
 
@@ -496,6 +509,9 @@ Highlights:
 - Price: from €40 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 Saddle up for a horse ride through the desert outside Hurghada, with the chance to ride along the beach as well. It suits beginners and experienced riders alike, and it is a gentler way to see the desert than a quad. Hotel pickup is included.
 
@@ -510,6 +526,9 @@ Highlights:
 - Price: from €30 per person
 - Duration: 2.5–3.5 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This mini safari is the quickest way into the desert: a guided quad ride out into the dunes and back, with time to enjoy the open sand. It is ideal if you want the desert thrill without giving up your whole afternoon. Hotel pickup is included.
 
@@ -527,6 +546,9 @@ Highlights:
 - Price: from €15 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 This city tour shows you the Hurghada that most holidaymakers never see — the marina, the old town streets, the mosque and the local markets. It is a short, easy introduction to the city you are staying in. Hotel pickup is included.
 
@@ -541,6 +563,9 @@ Highlights:
 - Price: from €45 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 The Grand Aquarium brings the Red Sea indoors, with tanks full of reef fish, sharks and rays, plus a walk-through tunnel under the water. It is a great choice for families and for a hot afternoon. Hotel pickup is included.
 
@@ -555,6 +580,9 @@ Highlights:
 - Price: from €35 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 The Hurghada Museum tells the story of Egypt from the pharaohs to the present day, all in one modern building close to the resorts. It is an easy half-day of culture, ideal on a hot afternoon or a rest day. Hotel pickup is included.
 
@@ -569,6 +597,9 @@ Highlights:
 - Price: from €45 per person
 - Duration: 4–5 hours
 - Pickup: Hotel pickup included
+- Price note: Soft drinks included · Lunch not included · Entrance tickets not included
+- Included: Soft drinks
+- Not included: Lunch; Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)
 
 La Tenda Lights is an evening in a Bedouin-style camp, with dinner, traditional music and a show under the desert sky and the lights of the tents. It is a relaxed, festive night out, very different from a resort evening. Hotel pickup is included.
 
@@ -919,7 +950,7 @@ Vehicles by passengers (smallest that fits is chosen automatically): Sedan 1-3 p
   - What an Orange Bay day looks like: A typical Orange Bay trip lasts 7–8 hours and starts with hotel pickup in Hurghada. The boat sails to Giftun Island with snorkeling stops on the way, where you can swim over coral reefs in clear water. At Orange Bay you get beach time on white sand, with time to swim, relax and enjoy the island before the boat returns.
   - What a Giftun Island day looks like: A Giftun Island trip follows the same pattern: boat ride from Hurghada, snorkeling stops at coral reefs, and hours on the island's sandy beach. The island is a protected national park area, so the water is clear and the reef is full of fish. Some trips stop at a different beach area on the island, while others head straight for Orange Bay.
   - How they differ in practice: The difference is mostly about the beach setup. Orange Bay is the developed beach zone with sunbeds, shade and food available, which suits families and anyone who wants comfort. Other parts of Giftun Island are quieter and more natural, with less infrastructure. The snorkeling is similar either way — the same reefs surround the island.
-  - Which one should you choose?: If you want a comfortable beach day with sunbeds and a restaurant nearby, Orange Bay is the easy choice — Farida Tours runs it from €30 per person. If you want a quieter, more natural island stop, ask about a Giftun Island trip instead. Either way you get the same clear water, the same coral reefs and the same island.
+  - Which one should you choose?: If you want a comfortable beach day with sunbeds and a restaurant nearby, Orange Bay is the easy choice — Farida Tours runs it from €35 per person. If you want a quieter, more natural island stop, ask about a Giftun Island trip instead. Either way you get the same clear water, the same coral reefs and the same island.
 - [Best Time to Visit Hurghada](https://farida-tours.vercel.app/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
   - Hurghada at a glance: Hurghada sits on Egypt's Red Sea coast and is sunny almost every day of the year. Rain is rare, and the sea stays warm enough to swim in all year round. The main differences between the seasons are the air temperature, the wind, and how busy the resorts are.
   - Spring (March to May): the sweet spot: Spring is one of the best times to visit Hurghada. Daytime temperatures are warm but not extreme, usually in the mid to high 20s Celsius, and the sea is already warm from the winter sun. It is a good season for both beach days and day trips to Luxor and Cairo, before the summer heat arrives.
@@ -965,7 +996,7 @@ Bring sun protection, a hat, swimwear and a towel for sea trips, and comfortable
 
 ### Do you offer airport transfers?
 
-Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price.
+Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price. Vehicle by passengers: sedan car 1–3 persons, HiAce minibus 1–8 persons, Coaster bus 1–15 persons.
 
 ### Can I reserve free and pay on the day?
 
@@ -981,11 +1012,11 @@ The plan is a free move to another day for sea trips when the sea is too rough. 
 
 ### Are entrance tickets included?
 
-No. Entrance tickets to touristic sites — for example the Pyramids, the Grand Egyptian Museum and any other site tickets — are not included in the trip price. You pay them at the site.
+No. All entrance tickets are not included in the trip price — for example the Pyramids, the Grand Egyptian Museum and any other site tickets. You pay them at the site. On sightseeing trips we offer only guide and lunch.
 
 ### Is lunch included?
 
-Lunch is included only where the trip page says so. Some trips have no lunch — soft drinks only. Check the trip page or ask us on WhatsApp before you book.
+On sightseeing trips we offer only guide and lunch. Some other trips have no lunch — soft drinks only. Check the trip page or ask us on WhatsApp before you book.
 
 
 ## Booking
@@ -996,7 +1027,7 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 
 - Home: https://farida-tours.vercel.app/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
 - All trips: https://farida-tours.vercel.app/trips/
-- Trip pages: /trips/ followed by the trip slug (38 trips, listed above with full URLs)
+- Trip pages: /trips/ followed by the trip slug (34 trips, listed above with full URLs)
 - Guide pages: /guides/ followed by the guide slug (6 guides, listed above with full URLs)
 - Transfers: https://farida-tours.vercel.app/transfers/
 - About: https://farida-tours.vercel.app/about/

@@ -259,7 +259,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -271,6 +305,18 @@
         "nl": "Wat er allemaal bij inbegrepen is, wordt bevestigd via WhatsApp",
         "es": "Las inclusiones completas se confirman por WhatsApp",
         "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -481,7 +527,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -505,13 +585,25 @@
         "nl": "4–6 uur",
         "es": "4–6 horas",
         "cs": "4–6 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
       "id": "dolphin-house-snorkeling",
       "category": "sea",
-      "priceFrom": 25,
-      "regularPrice": 25,
+      "priceFrom": 30,
+      "regularPrice": 30,
       "currency": "EUR",
       "priceUnit": "person",
       "names": {
@@ -721,7 +813,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -745,6 +871,18 @@
         "nl": "6–7 uur",
         "es": "6–7 horas",
         "cs": "6–7 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -972,7 +1110,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -996,6 +1168,18 @@
         "nl": "6–8 uur",
         "es": "6–8 horas",
         "cs": "6–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -1174,7 +1358,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -1198,6 +1416,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -1372,7 +1602,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -1396,6 +1660,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -1563,7 +1839,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -1587,6 +1897,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -1750,7 +2072,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -1774,13 +2130,25 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
       "id": "orange-bay-giftun-island",
       "category": "sea",
-      "priceFrom": 30,
-      "regularPrice": 30,
+      "priceFrom": 35,
+      "regularPrice": 35,
       "currency": "EUR",
       "priceUnit": "person",
       "names": {
@@ -1982,7 +2350,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -2006,6 +2408,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -2168,7 +2582,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -2192,6 +2640,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -2411,7 +2871,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -2447,34 +2908,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -2502,16 +2973,16 @@
         "cs": "3–4 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -2704,7 +3175,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -2728,6 +3233,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -2921,7 +3438,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -2945,6 +3496,18 @@
         "nl": "7–8 uur",
         "es": "7–8 horas",
         "cs": "7–8 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -4102,10 +4665,55 @@
         "es": "Recogida en el hotel incluida",
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
-      "included": [],
+      "included": [
+        "Guide (majority language of the group)",
+        "Lunch"
+      ],
       "notIncluded": [
         "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
+      "includedByLang": {
+        "en": [
+          "Guide (majority language of the group)",
+          "Lunch"
+        ],
+        "ar": [
+          "مرشد (بلغة الأغلبية في المجموعة)",
+          "غداء"
+        ],
+        "de": [
+          "Reiseleiter (in der Mehrheitssprache der Gruppe)",
+          "Mittagessen"
+        ],
+        "ru": [
+          "Гид (на языке большинства группы)",
+          "Обед"
+        ],
+        "fr": [
+          "Guide (dans la langue majoritaire du groupe)",
+          "Déjeuner"
+        ],
+        "it": [
+          "Guida (nella lingua maggioritaria del gruppo)",
+          "Pranzo"
+        ],
+        "pl": [
+          "Przewodnik (w języku większości grupy)",
+          "Obiad"
+        ],
+        "nl": [
+          "Gids (in de meerderheidstaal van de groep)",
+          "Lunch"
+        ],
+        "es": [
+          "Guía (en el idioma mayoritario del grupo)",
+          "Almuerzo"
+        ],
+        "cs": [
+          "Průvodce (v jazyce většiny skupiny)",
+          "Oběd"
+        ]
+      },
       "notIncludedByLang": {
         "en": [
           "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
@@ -4163,16 +4771,16 @@
         "cs": "1 den"
       },
       "priceNote": {
-        "en": "Sedan car, minimum 3 persons · Entrance tickets not included",
-        "ar": "سيارة سيدان، 3 أشخاص كحد أدنى · تذاكر الدخول غير مشمولة",
-        "de": "Limousine, mindestens 3 Personen · Eintrittskarten nicht inklusive",
-        "ru": "Седан, минимум 3 человека · Входные билеты не включены",
-        "fr": "Berline, minimum 3 personnes · Billets d’entrée non inclus · Billets d'entrée non inclus",
-        "it": "Berlina, minimo 3 persone · Biglietti d’ingresso non inclusi · Biglietti d'ingresso non inclusi",
-        "pl": "Sedan, minimum 3 osoby · Bilety wstępu nie są w cenie",
-        "nl": "Sedan, minimaal 3 personen · Toegangskaartjes niet inbegrepen · Entreetickets niet inbegrepen",
-        "es": "Sedán, mínimo 3 personas · Entradas no incluidas",
-        "cs": "Sedan, minimálně 3 osoby · Vstupenky nejsou v ceně · Vstupné není v ceně"
+        "en": "Sedan car, minimum 3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included",
+        "ar": "سيارة سيدان، 3 أشخاص كحد أدنى · المرشد بلغة الأغلبية في المجموعة والغداء مشمولان · تذاكر الدخول غير مشمولة",
+        "de": "Limousine, mindestens 3 Personen · Reiseleiter in der Mehrheitssprache der Gruppe und Mittagessen inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Седан, минимум 3 человека · Гид на языке большинства группы и обед включены · Входные билеты не включены",
+        "fr": "Berline, minimum 3 personnes · Guide dans la langue majoritaire du groupe et déjeuner inclus · Billets d'entrée non inclus",
+        "it": "Berlina, minimo 3 persone · Guida nella lingua maggioritaria del gruppo e pranzo inclusi · Biglietti d'ingresso non inclusi",
+        "pl": "Sedan, minimum 3 osoby · Przewodnik w języku większości grupy i obiad w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Sedan, minimaal 3 personen · Gids in de meerderheidstaal van de groep en lunch inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Sedán, mínimo 3 personas · Guía en el idioma mayoritario del grupo y almuerzo incluidos · Entradas no incluidas",
+        "cs": "Sedan, minimálně 3 osoby · Průvodce v jazyce většiny skupiny a oběd v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -4739,7 +5347,8 @@
       ],
       "notIncluded": [
         "Guide",
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -4776,43 +5385,53 @@
       "notIncludedByLang": {
         "en": [
           "Guide",
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
           "مرشد",
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
           "Reiseleiter",
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
           "Гид",
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
           "Guide",
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
           "Guida",
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
           "Przewodnik",
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
           "Gids",
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
           "Guía",
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
           "Průvodce",
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -4840,16 +5459,16 @@
         "cs": "2 dny / 1 noc"
       },
       "priceNote": {
-        "en": "Guide and lunch not included · Soft drinks included",
-        "ar": "المرشد والغداء غير مشمولين · المشروبات الغازية مشمولة",
-        "de": "Reiseleiter und Mittagessen nicht inklusive · Softdrinks inklusive",
-        "ru": "Гид и обед не включены · Безалкогольные напитки включены",
-        "fr": "Guide et déjeuner non inclus · Boissons gazeuses incluses",
-        "it": "Guida e pranzo non inclusi · Bibite analcoliche incluse",
-        "pl": "Przewodnik i obiad nie są w cenie · Napoje bezalkoholowe w cenie",
-        "nl": "Gids en lunch niet inbegrepen · Frisdrank inbegrepen",
-        "es": "Guía y almuerzo no incluidos · Refrescos incluidos",
-        "cs": "Průvodce a oběd nejsou v ceně · Nealkoholické nápoje v ceně"
+        "en": "Guide and lunch not included · Soft drinks included · Entrance tickets not included",
+        "ar": "المرشد والغداء غير مشمولين · المشروبات الغازية مشمولة · تذاكر الدخول غير مشمولة",
+        "de": "Reiseleiter und Mittagessen nicht inklusive · Softdrinks inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Гид и обед не включены · Безалкогольные напитки включены · Входные билеты не включены",
+        "fr": "Guide et déjeuner non inclus · Boissons gazeuses incluses · Billets d'entrée non inclus",
+        "it": "Guida e pranzo non inclusi · Bibite analcoliche incluse · Biglietti d'ingresso non inclusi",
+        "pl": "Przewodnik i obiad nie są w cenie · Napoje bezalkoholowe w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Gids en lunch niet inbegrepen · Frisdrank inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Guía y almuerzo no incluidos · Refrescos incluidos · Entradas no incluidas",
+        "cs": "Průvodce a oběd nejsou v ceně · Nealkoholické nápoje v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -5142,521 +5761,6 @@
         "nl": "1–3 personen · Gids in de meerderheidstaal van de groep en lunch inbegrepen · Entreetickets niet inbegrepen",
         "es": "De 1 a 3 personas · Guía en el idioma mayoritario del grupo y almuerzo incluidos · Entradas no incluidas",
         "cs": "1–3 osoby · Průvodce v jazyce většiny skupiny a oběd v ceně · Vstupné není v ceně"
-      }
-    },
-    {
-      "id": "abydos-dendera-minibus",
-      "category": "luxor",
-      "priceFrom": 80,
-      "regularPrice": 80,
-      "currency": "EUR",
-      "priceUnit": "person",
-      "names": {
-        "en": "Abydos & Dendera Premium Minibus Tour",
-        "ar": "جولة أبيدوس ودندرة بالحافلة الصغيرة المميزة",
-        "de": "Abydos & Dendera Premium-Minibus-Tour",
-        "ru": "Абидос и Дендера — тур на премиальном минивэне",
-        "fr": "Excursion Abydos et Dendérah en minibus premium",
-        "it": "Tour Abydos e Dendera in minibus premium",
-        "pl": "Wycieczka Abydos i Dendera minibusem premium",
-        "nl": "Abydos & Dendera premium minibus tour",
-        "es": "Excursión premium a Abydos y Dendera en miniván",
-        "cs": "Abydos a Dendera – prémiový výlet minibusem"
-      },
-      "short": {
-        "en": "Two of Egypt's most beautiful temples — Abydos and Dendera — in a small group.",
-        "ar": "اثنان من أجمل معابد مصر — أبيدوس ودندرة — في مجموعة صغيرة.",
-        "de": "Zwei der schönsten Tempel Ägyptens – Abydos und Dendera – in einer kleinen Gruppe.",
-        "ru": "Два самых красивых храма Египта — Абидос и Дендера — в небольшой группе.",
-        "fr": "Deux des plus beaux temples d'Égypte — Abydos et Dendérah — en petit groupe.",
-        "it": "Due dei templi più belli d'Egitto — Abydos e Dendera — in un piccolo gruppo.",
-        "pl": "Dwie z najpiękniejszych świątyń Egiptu — Abydos i Dendera — w małej grupie.",
-        "nl": "Twee van de mooiste tempels van Egypte — Abydos en Dendera — in een kleine groep.",
-        "es": "Dos de los templos más bonitos de Egipto — Abydos y Dendera — en un grupo pequeño.",
-        "cs": "Dva z nejkrásnějších chrámů Egypta — Abydos a Dendera — v malé skupině."
-      },
-      "keywords": {
-        "en": [
-          "abydos",
-          "beautiful",
-          "dendera",
-          "egypt",
-          "group",
-          "luxor",
-          "minibus",
-          "most",
-          "premium",
-          "small",
-          "temples"
-        ],
-        "ar": [
-          "abydos",
-          "dendera",
-          "minibus",
-          "أبيدوس",
-          "أجمل",
-          "اثنان",
-          "الأقصر",
-          "الصغيرة",
-          "المميزة",
-          "بالحافلة",
-          "جولة",
-          "صغيرة",
-          "مجموعة",
-          "مصر",
-          "معابد",
-          "ودندرة"
-        ],
-        "de": [
-          "abydos",
-          "dendera",
-          "einer",
-          "gruppe",
-          "kleinen",
-          "luxor",
-          "minibus",
-          "premium",
-          "schönsten",
-          "tempel",
-          "zwei",
-          "ägyptens"
-        ],
-        "ru": [
-          "abydos",
-          "dendera",
-          "minibus",
-          "абидос",
-          "группе",
-          "два",
-          "дендера",
-          "египта",
-          "красивых",
-          "луксор",
-          "минивэне",
-          "небольшой",
-          "премиальном",
-          "самых",
-          "тур",
-          "храма"
-        ],
-        "fr": [
-          "abydos",
-          "beaux",
-          "dendera",
-          "dendérah",
-          "deux",
-          "excursion",
-          "groupe",
-          "louxor",
-          "minibus",
-          "petit",
-          "plus",
-          "premium",
-          "temples",
-          "égypte"
-        ],
-        "it": [
-          "abydos",
-          "belli",
-          "dei",
-          "dendera",
-          "due",
-          "egitto",
-          "gruppo",
-          "luxor",
-          "minibus",
-          "piccolo",
-          "più",
-          "premium",
-          "templi"
-        ],
-        "pl": [
-          "abydos",
-          "dendera",
-          "dwie",
-          "egiptu",
-          "grupie",
-          "luksor",
-          "małej",
-          "minibus",
-          "minibusem",
-          "najpiękniejszych",
-          "premium",
-          "wycieczka",
-          "świątyń"
-        ],
-        "nl": [
-          "abydos",
-          "dendera",
-          "egypte",
-          "groep",
-          "kleine",
-          "luxor",
-          "minibus",
-          "mooiste",
-          "premium",
-          "tempels",
-          "twee"
-        ],
-        "es": [
-          "abydos",
-          "bonitos",
-          "dendera",
-          "dos",
-          "egipto",
-          "excursión",
-          "grupo",
-          "luxor",
-          "minibus",
-          "miniván",
-          "más",
-          "pequeño",
-          "premium",
-          "templos"
-        ],
-        "cs": [
-          "abydos",
-          "chrámů",
-          "dendera",
-          "dva",
-          "egypta",
-          "luxor",
-          "malé",
-          "minibus",
-          "minibusem",
-          "nejkrásnějších",
-          "prémiový",
-          "skupině",
-          "výlet"
-        ]
-      },
-      "pickup": {
-        "en": "Hotel pickup included",
-        "ar": "التوصيل من الفندق مشمول",
-        "de": "Die Abholung vom Hotel ist inklusive",
-        "ru": "Трансфер от отеля включён",
-        "fr": "Prise en charge à l’hôtel incluse",
-        "it": "Ritiro in hotel incluso",
-        "pl": "Odbiór z hotelu w cenie",
-        "nl": "Ophalen bij het hotel inbegrepen",
-        "es": "Recogida en el hotel incluida",
-        "cs": "Vyzvednutí v hotelu zahrnuto"
-      },
-      "included": [],
-      "notIncluded": [
-        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-      ],
-      "notIncludedByLang": {
-        "en": [
-          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-        ],
-        "ar": [
-          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
-        ],
-        "de": [
-          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
-        ],
-        "ru": [
-          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
-        ],
-        "fr": [
-          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
-        ],
-        "it": [
-          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
-        ],
-        "pl": [
-          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
-        ],
-        "nl": [
-          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
-        ],
-        "es": [
-          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
-        ],
-        "cs": [
-          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
-        ]
-      },
-      "includedNote": {
-        "en": "Full inclusions confirmed on WhatsApp",
-        "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
-        "de": "Alle Leistungen werden auf WhatsApp bestätigt",
-        "ru": "Полный список включённого подтверждается в WhatsApp",
-        "fr": "Inclusions complètes confirmées sur WhatsApp",
-        "it": "Inclusioni complete confermate su WhatsApp",
-        "pl": "Pełna lista atrakcji w cenie potwierdzona przez WhatsApp",
-        "nl": "Wat er allemaal bij inbegrepen is, wordt bevestigd via WhatsApp",
-        "es": "Las inclusiones completas se confirman por WhatsApp",
-        "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
-      },
-      "duration": {
-        "en": "12 hours",
-        "ar": "12 ساعة",
-        "de": "12 Stunden",
-        "ru": "12 часов",
-        "fr": "12 heures",
-        "it": "12 ore",
-        "pl": "12 godzin",
-        "nl": "12 uur",
-        "es": "12 horas",
-        "cs": "12 hodin"
-      },
-      "priceNote": {
-        "en": "Entrance tickets not included",
-        "ar": "تذاكر الدخول غير مشمولة",
-        "de": "Eintrittskarten nicht inklusive",
-        "ru": "Входные билеты не включены",
-        "fr": "Billets d'entrée non inclus",
-        "it": "Biglietti d'ingresso non inclusi",
-        "pl": "Bilety wstępu nie są w cenie",
-        "nl": "Entreetickets niet inbegrepen",
-        "es": "Entradas no incluidas",
-        "cs": "Vstupné není v ceně"
-      }
-    },
-    {
-      "id": "abydos-dendera-private-car",
-      "category": "luxor",
-      "priceFrom": 300,
-      "regularPrice": 300,
-      "currency": "EUR",
-      "priceUnit": "car",
-      "names": {
-        "en": "Abydos & Dendera Private Car Tour",
-        "ar": "جولة أبيدوس ودندرة بالسيارة الخاصة",
-        "de": "Abydos & Dendera Privatauto-Tour",
-        "ru": "Абидос и Дендера — тур на частном автомобиле",
-        "fr": "Excursion Abydos et Dendérah en voiture privée",
-        "it": "Tour Abydos e Dendera in auto privata",
-        "pl": "Wycieczka Abydos i Dendera prywatnym samochodem",
-        "nl": "Abydos & Dendera privéautotour",
-        "es": "Excursión privada a Abydos y Dendera en coche",
-        "cs": "Abydos a Dendera – soukromý výlet autem"
-      },
-      "short": {
-        "en": "Abydos and Dendera by private car, at your own pace.",
-        "ar": "أبيدوس ودندرة بسيارة خاصة، بإيقاعك الخاص.",
-        "de": "Abydos und Dendera mit dem Privatwagen, in Ihrem eigenen Tempo.",
-        "ru": "Абидос и Дендера на частном автомобиле, в вашем темпе.",
-        "fr": "Abydos et Dendérah en voiture privée, à votre rythme.",
-        "it": "Abydos e Dendera in auto privata, ai tuoi ritmi.",
-        "pl": "Abydos i Dendera prywatnym samochodem, we własnym tempie.",
-        "nl": "Abydos en Dendera met een privéauto, in je eigen tempo.",
-        "es": "Abydos y Dendera en coche privado, a tu propio ritmo.",
-        "cs": "Abydos a Dendera soukromým autem, vlastním tempem."
-      },
-      "keywords": {
-        "en": [
-          "abydos",
-          "car",
-          "dendera",
-          "luxor",
-          "own",
-          "pace",
-          "private"
-        ],
-        "ar": [
-          "abydos",
-          "car",
-          "dendera",
-          "private",
-          "أبيدوس",
-          "الأقصر",
-          "الخاص",
-          "الخاصة",
-          "بإيقاعك",
-          "بالسيارة",
-          "بسيارة",
-          "جولة",
-          "خاصة،",
-          "ودندرة"
-        ],
-        "de": [
-          "abydos",
-          "car",
-          "dem",
-          "dendera",
-          "eigenen",
-          "ihrem",
-          "luxor",
-          "privatauto",
-          "private",
-          "privatwagen",
-          "tempo"
-        ],
-        "ru": [
-          "abydos",
-          "car",
-          "dendera",
-          "private",
-          "абидос",
-          "автомобиле",
-          "вашем",
-          "дендера",
-          "луксор",
-          "темпе",
-          "тур",
-          "частном"
-        ],
-        "fr": [
-          "abydos",
-          "car",
-          "dendera",
-          "dendérah",
-          "excursion",
-          "louxor",
-          "private",
-          "privée",
-          "rythme",
-          "voiture",
-          "votre"
-        ],
-        "it": [
-          "abydos",
-          "auto",
-          "car",
-          "dendera",
-          "luxor",
-          "privata",
-          "private",
-          "ritmi",
-          "tuoi"
-        ],
-        "pl": [
-          "abydos",
-          "car",
-          "dendera",
-          "luksor",
-          "private",
-          "prywatnym",
-          "samochodem",
-          "tempie",
-          "wycieczka",
-          "własnym"
-        ],
-        "nl": [
-          "abydos",
-          "car",
-          "dendera",
-          "eigen",
-          "luxor",
-          "met",
-          "private",
-          "privéauto",
-          "privéautotour",
-          "tempo"
-        ],
-        "es": [
-          "abydos",
-          "car",
-          "coche",
-          "dendera",
-          "excursión",
-          "luxor",
-          "privada",
-          "privado",
-          "private",
-          "propio",
-          "ritmo"
-        ],
-        "cs": [
-          "abydos",
-          "autem",
-          "car",
-          "dendera",
-          "luxor",
-          "private",
-          "soukromý",
-          "soukromým",
-          "tempem",
-          "vlastním",
-          "výlet"
-        ]
-      },
-      "pickup": {
-        "en": "Hotel pickup included",
-        "ar": "التوصيل من الفندق مشمول",
-        "de": "Die Abholung vom Hotel ist inklusive",
-        "ru": "Трансфер от отеля включён",
-        "fr": "Prise en charge à l’hôtel incluse",
-        "it": "Ritiro in hotel incluso",
-        "pl": "Odbiór z hotelu w cenie",
-        "nl": "Ophalen bij het hotel inbegrepen",
-        "es": "Recogida en el hotel incluida",
-        "cs": "Vyzvednutí v hotelu zahrnuto"
-      },
-      "included": [],
-      "notIncluded": [
-        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-      ],
-      "notIncludedByLang": {
-        "en": [
-          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-        ],
-        "ar": [
-          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
-        ],
-        "de": [
-          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
-        ],
-        "ru": [
-          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
-        ],
-        "fr": [
-          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
-        ],
-        "it": [
-          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
-        ],
-        "pl": [
-          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
-        ],
-        "nl": [
-          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
-        ],
-        "es": [
-          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
-        ],
-        "cs": [
-          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
-        ]
-      },
-      "includedNote": {
-        "en": "Full inclusions confirmed on WhatsApp",
-        "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
-        "de": "Alle Leistungen werden auf WhatsApp bestätigt",
-        "ru": "Полный список включённого подтверждается в WhatsApp",
-        "fr": "Inclusions complètes confirmées sur WhatsApp",
-        "it": "Inclusioni complete confermate su WhatsApp",
-        "pl": "Pełna lista atrakcji w cenie potwierdzona przez WhatsApp",
-        "nl": "Wat er allemaal bij inbegrepen is, wordt bevestigd via WhatsApp",
-        "es": "Las inclusiones completas se confirman por WhatsApp",
-        "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
-      },
-      "duration": {
-        "en": "12 hours",
-        "ar": "12 ساعة",
-        "de": "12 Stunden",
-        "ru": "12 часов",
-        "fr": "12 heures",
-        "it": "12 ore",
-        "pl": "12 godzin",
-        "nl": "12 uur",
-        "es": "12 horas",
-        "cs": "12 hodin"
-      },
-      "priceNote": {
-        "en": "Entrance tickets not included",
-        "ar": "للسيارة · تذاكر الدخول غير مشمولة",
-        "de": "pro Auto · Eintrittskarten nicht inklusive",
-        "ru": "за машину · Входные билеты не включены",
-        "fr": "par voiture · Billets d'entrée non inclus",
-        "it": "per auto · Biglietti d'ingresso non inclusi",
-        "pl": "za samochód · Bilety wstępu nie są w cenie",
-        "nl": "per auto · Entreetickets niet inbegrepen",
-        "es": "por coche · Entradas no incluidas",
-        "cs": "za auto · Vstupné není v ceně"
       }
     },
     {
@@ -6274,545 +6378,6 @@
       }
     },
     {
-      "id": "abu-simbel-minibus",
-      "category": "aswan",
-      "priceFrom": 250,
-      "regularPrice": 250,
-      "currency": "EUR",
-      "priceUnit": "person",
-      "names": {
-        "en": "Abu Simbel Premium Minibus Tour – 3 Days / 2 Nights",
-        "ar": "جولة أبو سمبل بالحافلة الصغيرة المميزة – 3 أيام / ليلتان",
-        "de": "Abu Simbel Premium-Minibus-Tour – 3 Tage / 2 Nächte",
-        "ru": "Абу-Симбел — тур на премиальном минивэне, 3 дня / 2 ночи",
-        "fr": "Excursion Abou Simbel en minibus premium — 3 jours / 2 nuits",
-        "it": "Tour Abu Simbel in minibus premium — 3 giorni / 2 notti",
-        "pl": "Wycieczka do Abu Simbel minibusem premium — 3 dni / 2 noce",
-        "nl": "Abu Simbel Premium Minibus Tour – 3 Dagen / 2 Nachten",
-        "es": "Excursión premium a Abu Simbel en miniván: 3 días / 2 noches",
-        "cs": "Abu Simbel Premium Minibus Tour – 3 dny / 2 noci"
-      },
-      "short": {
-        "en": "A three-day journey to Abu Simbel and Aswan in a small minibus group.",
-        "ar": "رحلة ثلاثة أيام إلى أبو سمبل وأسوان في مجموعة صغيرة بحافلة صغيرة.",
-        "de": "Eine dreitägige Reise nach Abu Simbel und Assuan in einer kleinen Minibus-Gruppe.",
-        "ru": "Трёхдневное путешествие в Абу-Симбел и Асуан в небольшой группе на минивэне.",
-        "fr": "Un voyage de trois jours vers Abou Simbel et Assouan en petit groupe en minibus.",
-        "it": "Un viaggio di tre giorni ad Abu Simbel e Assuan in un piccolo gruppo in minibus.",
-        "pl": "Trzydniowa podróż do Abu Simbel i Asuanu w małej grupie minibusem.",
-        "nl": "Een driedaagse reis naar Abu Simbel en Aswan in een kleine minibusgroep.",
-        "es": "Un viaje de tres días a Abu Simbel y Asuán en un grupo pequeño en miniván.",
-        "cs": "Třídenní cesta do Abu Simbel a Asuánu v malé minibusové skupině."
-      },
-      "keywords": {
-        "en": [
-          "abu",
-          "aswan",
-          "group",
-          "journey",
-          "minibus",
-          "nights",
-          "premium",
-          "simbel",
-          "small"
-        ],
-        "ar": [
-          "abu",
-          "minibus",
-          "simbel",
-          "أبو",
-          "أسوان",
-          "أيام",
-          "إلى",
-          "الصغيرة",
-          "المميزة",
-          "بالحافلة",
-          "بحافلة",
-          "ثلاثة",
-          "جولة",
-          "رحلة",
-          "سمبل",
-          "صغيرة",
-          "ليلتان",
-          "مجموعة",
-          "وأسوان"
-        ],
-        "de": [
-          "abu",
-          "assuan",
-          "dreitägige",
-          "einer",
-          "gruppe",
-          "kleinen",
-          "minibus",
-          "nach",
-          "nächte",
-          "premium",
-          "reise",
-          "simbel",
-          "tage"
-        ],
-        "ru": [
-          "abu",
-          "minibus",
-          "simbel",
-          "абу",
-          "асуан",
-          "группе",
-          "дня",
-          "минивэне",
-          "небольшой",
-          "ночи",
-          "премиальном",
-          "путешествие",
-          "симбел",
-          "трёхдневное",
-          "тур"
-        ],
-        "fr": [
-          "abou",
-          "abu",
-          "assouan",
-          "excursion",
-          "groupe",
-          "jours",
-          "minibus",
-          "nuits",
-          "petit",
-          "premium",
-          "simbel",
-          "trois",
-          "vers",
-          "voyage"
-        ],
-        "it": [
-          "abu",
-          "assuan",
-          "giorni",
-          "gruppo",
-          "minibus",
-          "notti",
-          "piccolo",
-          "premium",
-          "simbel",
-          "tre",
-          "viaggio"
-        ],
-        "pl": [
-          "abu",
-          "asuan",
-          "asuanu",
-          "dni",
-          "grupie",
-          "małej",
-          "minibus",
-          "minibusem",
-          "noce",
-          "podróż",
-          "premium",
-          "simbel",
-          "trzydniowa",
-          "wycieczka"
-        ],
-        "nl": [
-          "abu",
-          "aswan",
-          "dagen",
-          "driedaagse",
-          "kleine",
-          "minibus",
-          "minibusgroep",
-          "naar",
-          "nachten",
-          "premium",
-          "reis",
-          "simbel"
-        ],
-        "es": [
-          "abu",
-          "asuán",
-          "días",
-          "excursión",
-          "grupo",
-          "minibus",
-          "miniván",
-          "noches",
-          "pequeño",
-          "premium",
-          "simbel",
-          "tres",
-          "viaje"
-        ],
-        "cs": [
-          "abu",
-          "asuán",
-          "asuánu",
-          "cesta",
-          "dny",
-          "malé",
-          "minibus",
-          "minibusové",
-          "noci",
-          "premium",
-          "simbel",
-          "skupině",
-          "třídenní"
-        ]
-      },
-      "pickup": {
-        "en": "Hotel pickup included",
-        "ar": "التوصيل من الفندق مشمول",
-        "de": "Die Abholung vom Hotel ist inklusive",
-        "ru": "Трансфер от отеля включён",
-        "fr": "Prise en charge à l’hôtel incluse",
-        "it": "Ritiro in hotel incluso",
-        "pl": "Odbiór z hotelu w cenie",
-        "nl": "Ophalen bij het hotel inbegrepen",
-        "es": "Recogida en el hotel incluida",
-        "cs": "Vyzvednutí v hotelu zahrnuto"
-      },
-      "included": [],
-      "notIncluded": [
-        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-      ],
-      "notIncludedByLang": {
-        "en": [
-          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-        ],
-        "ar": [
-          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
-        ],
-        "de": [
-          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
-        ],
-        "ru": [
-          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
-        ],
-        "fr": [
-          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
-        ],
-        "it": [
-          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
-        ],
-        "pl": [
-          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
-        ],
-        "nl": [
-          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
-        ],
-        "es": [
-          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
-        ],
-        "cs": [
-          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
-        ]
-      },
-      "includedNote": {
-        "en": "Full inclusions confirmed on WhatsApp",
-        "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
-        "de": "Alle Leistungen werden auf WhatsApp bestätigt",
-        "ru": "Полный список включённого подтверждается в WhatsApp",
-        "fr": "Inclusions complètes confirmées sur WhatsApp",
-        "it": "Inclusioni complete confermate su WhatsApp",
-        "pl": "Pełna lista atrakcji w cenie potwierdzona przez WhatsApp",
-        "nl": "Wat er allemaal bij inbegrepen is, wordt bevestigd via WhatsApp",
-        "es": "Las inclusiones completas se confirman por WhatsApp",
-        "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
-      },
-      "duration": {
-        "en": "3 days / 2 nights",
-        "ar": "3 أيام / ليلتان",
-        "de": "3 Tage / 2 Nächte",
-        "ru": "3 дня / 2 ночи",
-        "fr": "3 jours / 2 nuits",
-        "it": "3 giorni / 2 notti",
-        "pl": "3 dni / 2 noce",
-        "nl": "3 dagen / 2 nachten",
-        "es": "3 días / 2 noches",
-        "cs": "3 dny / 2 noci"
-      },
-      "priceNote": {
-        "en": "Entrance tickets not included",
-        "ar": "تذاكر الدخول غير مشمولة",
-        "de": "Eintrittskarten nicht inklusive",
-        "ru": "Входные билеты не включены",
-        "fr": "Billets d'entrée non inclus",
-        "it": "Biglietti d'ingresso non inclusi",
-        "pl": "Bilety wstępu nie są w cenie",
-        "nl": "Entreetickets niet inbegrepen",
-        "es": "Entradas no incluidas",
-        "cs": "Vstupné není v ceně"
-      }
-    },
-    {
-      "id": "abu-simbel-private-vip",
-      "category": "aswan",
-      "priceFrom": 800,
-      "regularPrice": 800,
-      "currency": "EUR",
-      "priceUnit": "car",
-      "names": {
-        "en": "Abu Simbel Private VIP Tour – 3 Days / 2 Nights",
-        "ar": "جولة أبو سمبل الخاصة VIP – 3 أيام / ليلتان",
-        "de": "Abu Simbel Private VIP Tour – 3 Tage / 2 Nächte",
-        "ru": "Частный VIP-тур в Абу-Симбел — 3 дня / 2 ночи",
-        "fr": "Excursion privée VIP Abou Simbel — 3 jours / 2 nuits",
-        "it": "Tour privato VIP Abu Simbel — 3 giorni / 2 notti",
-        "pl": "Prywatna wycieczka VIP do Abu Simbel — 3 dni / 2 noce",
-        "nl": "Abu Simbel Private VIP Tour – 3 Dagen / 2 Nachten",
-        "es": "Excursión privada VIP a Abu Simbel: 3 días / 2 noches",
-        "cs": "Abu Simbel Private VIP Tour – 3 dny / 2 noci"
-      },
-      "short": {
-        "en": "Abu Simbel and Aswan over three private days, in your own car.",
-        "ar": "أبو سمبل وأسوان على مدى ثلاثة أيام خاصة، بسيارتك الخاصة.",
-        "de": "Abu Simbel und Assuan über drei private Tage, in Ihrem eigenen Wagen.",
-        "ru": "Абу-Симбел и Асуан за три частных дня на вашем собственном автомобиле.",
-        "fr": "Abou Simbel et Assouan sur trois jours privés, dans votre propre voiture.",
-        "it": "Abu Simbel e Assuan in tre giorni privati, con la tua auto.",
-        "pl": "Abu Simbel i Asuan przez trzy prywatne dni, własnym samochodem.",
-        "nl": "Abu Simbel en Aswan in drie privédagen, in je eigen auto.",
-        "es": "Abu Simbel y Asuán en tres días privados, en tu propio coche.",
-        "cs": "Abu Simbel a Asuán na tři soukromé dny, ve vlastním autě."
-      },
-      "keywords": {
-        "en": [
-          "abu",
-          "aswan",
-          "car",
-          "nights",
-          "over",
-          "own",
-          "private",
-          "simbel",
-          "vip"
-        ],
-        "ar": [
-          "abu",
-          "private",
-          "simbel",
-          "vip",
-          "أبو",
-          "أسوان",
-          "أيام",
-          "الخاصة",
-          "بسيارتك",
-          "ثلاثة",
-          "جولة",
-          "خاصة،",
-          "سمبل",
-          "على",
-          "ليلتان",
-          "مدى",
-          "وأسوان"
-        ],
-        "de": [
-          "abu",
-          "assuan",
-          "drei",
-          "eigenen",
-          "ihrem",
-          "nächte",
-          "private",
-          "simbel",
-          "tage",
-          "vip",
-          "wagen",
-          "über"
-        ],
-        "ru": [
-          "abu",
-          "private",
-          "simbel",
-          "vip",
-          "абу",
-          "автомобиле",
-          "асуан",
-          "вашем",
-          "дня",
-          "ночи",
-          "симбел",
-          "собственном",
-          "три",
-          "тур",
-          "частный",
-          "частных"
-        ],
-        "fr": [
-          "abou",
-          "abu",
-          "assouan",
-          "excursion",
-          "jours",
-          "nuits",
-          "private",
-          "privée",
-          "privés",
-          "propre",
-          "simbel",
-          "trois",
-          "vip",
-          "voiture",
-          "votre"
-        ],
-        "it": [
-          "abu",
-          "assuan",
-          "auto",
-          "giorni",
-          "notti",
-          "private",
-          "privati",
-          "privato",
-          "simbel",
-          "tre",
-          "tua",
-          "vip"
-        ],
-        "pl": [
-          "abu",
-          "asuan",
-          "dni",
-          "noce",
-          "private",
-          "prywatna",
-          "prywatne",
-          "przez",
-          "samochodem",
-          "simbel",
-          "trzy",
-          "vip",
-          "wycieczka",
-          "własnym"
-        ],
-        "nl": [
-          "abu",
-          "aswan",
-          "auto",
-          "dagen",
-          "drie",
-          "eigen",
-          "nachten",
-          "private",
-          "privédagen",
-          "simbel",
-          "vip"
-        ],
-        "es": [
-          "abu",
-          "asuán",
-          "coche",
-          "días",
-          "excursión",
-          "noches",
-          "privada",
-          "privados",
-          "private",
-          "propio",
-          "simbel",
-          "tres",
-          "vip"
-        ],
-        "cs": [
-          "abu",
-          "asuán",
-          "autě",
-          "dny",
-          "noci",
-          "private",
-          "simbel",
-          "soukromé",
-          "tři",
-          "vip",
-          "vlastním"
-        ]
-      },
-      "pickup": {
-        "en": "Hotel pickup included",
-        "ar": "التوصيل من الفندق مشمول",
-        "de": "Die Abholung vom Hotel ist inklusive",
-        "ru": "Трансфер от отеля включён",
-        "fr": "Prise en charge à l’hôtel incluse",
-        "it": "Ritiro in hotel incluso",
-        "pl": "Odbiór z hotelu w cenie",
-        "nl": "Ophalen bij het hotel inbegrepen",
-        "es": "Recogida en el hotel incluida",
-        "cs": "Vyzvednutí v hotelu zahrnuto"
-      },
-      "included": [],
-      "notIncluded": [
-        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-      ],
-      "notIncludedByLang": {
-        "en": [
-          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
-        ],
-        "ar": [
-          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
-        ],
-        "de": [
-          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
-        ],
-        "ru": [
-          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
-        ],
-        "fr": [
-          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
-        ],
-        "it": [
-          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
-        ],
-        "pl": [
-          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
-        ],
-        "nl": [
-          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
-        ],
-        "es": [
-          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
-        ],
-        "cs": [
-          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
-        ]
-      },
-      "includedNote": {
-        "en": "Full inclusions confirmed on WhatsApp",
-        "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
-        "de": "Alle Leistungen werden auf WhatsApp bestätigt",
-        "ru": "Полный список включённого подтверждается в WhatsApp",
-        "fr": "Inclusions complètes confirmées sur WhatsApp",
-        "it": "Inclusioni complete confermate su WhatsApp",
-        "pl": "Pełna lista atrakcji w cenie potwierdzona przez WhatsApp",
-        "nl": "Wat er allemaal bij inbegrepen is, wordt bevestigd via WhatsApp",
-        "es": "Las inclusiones completas se confirman por WhatsApp",
-        "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
-      },
-      "duration": {
-        "en": "3 days / 2 nights",
-        "ar": "3 أيام / ليلتان",
-        "de": "3 Tage / 2 Nächte",
-        "ru": "3 дня / 2 ночи",
-        "fr": "3 jours / 2 nuits",
-        "it": "3 giorni / 2 notti",
-        "pl": "3 dni / 2 noce",
-        "nl": "3 dagen / 2 nachten",
-        "es": "3 días / 2 noches",
-        "cs": "3 dny / 2 noci"
-      },
-      "priceNote": {
-        "en": "Entrance tickets not included",
-        "ar": "للسيارة · تذاكر الدخول غير مشمولة",
-        "de": "pro Auto · Eintrittskarten nicht inklusive",
-        "ru": "за машину · Входные билеты не включены",
-        "fr": "par voiture · Billets d'entrée non inclus",
-        "it": "per auto · Biglietti d'ingresso non inclusi",
-        "pl": "za samochód · Bilety wstępu nie są w cenie",
-        "nl": "per auto · Entreetickets niet inbegrepen",
-        "es": "por coche · Entradas no incluidas",
-        "cs": "za auto · Vstupné není v ceně"
-      }
-    },
-    {
       "id": "aswan-premium-minibus",
       "category": "aswan",
       "priceFrom": 250,
@@ -6983,10 +6548,55 @@
         "es": "Recogida en el hotel incluida",
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
-      "included": [],
+      "included": [
+        "Guide (majority language of the group)",
+        "Lunch"
+      ],
       "notIncluded": [
         "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
+      "includedByLang": {
+        "en": [
+          "Guide (majority language of the group)",
+          "Lunch"
+        ],
+        "ar": [
+          "مرشد (بلغة الأغلبية في المجموعة)",
+          "غداء"
+        ],
+        "de": [
+          "Reiseleiter (in der Mehrheitssprache der Gruppe)",
+          "Mittagessen"
+        ],
+        "ru": [
+          "Гид (на языке большинства группы)",
+          "Обед"
+        ],
+        "fr": [
+          "Guide (dans la langue majoritaire du groupe)",
+          "Déjeuner"
+        ],
+        "it": [
+          "Guida (nella lingua maggioritaria del gruppo)",
+          "Pranzo"
+        ],
+        "pl": [
+          "Przewodnik (w języku większości grupy)",
+          "Obiad"
+        ],
+        "nl": [
+          "Gids (in de meerderheidstaal van de groep)",
+          "Lunch"
+        ],
+        "es": [
+          "Guía (en el idioma mayoritario del grupo)",
+          "Almuerzo"
+        ],
+        "cs": [
+          "Průvodce (v jazyce většiny skupiny)",
+          "Oběd"
+        ]
+      },
       "notIncludedByLang": {
         "en": [
           "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
@@ -7044,16 +6654,16 @@
         "cs": "1 den"
       },
       "priceNote": {
-        "en": "Entrance tickets not included",
-        "ar": "تذاكر الدخول غير مشمولة",
-        "de": "Eintrittskarten nicht inklusive",
-        "ru": "Входные билеты не включены",
-        "fr": "Billets d'entrée non inclus",
-        "it": "Biglietti d'ingresso non inclusi",
-        "pl": "Bilety wstępu nie są w cenie",
-        "nl": "Entreetickets niet inbegrepen",
-        "es": "Entradas no incluidas",
-        "cs": "Vstupné není v ceně"
+        "en": "Guide in the majority language of the group and lunch included · Entrance tickets not included",
+        "ar": "المرشد بلغة الأغلبية في المجموعة والغداء مشمولان · تذاكر الدخول غير مشمولة",
+        "de": "Reiseleiter in der Mehrheitssprache der Gruppe und Mittagessen inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Гид на языке большинства группы и обед включены · Входные билеты не включены",
+        "fr": "Guide dans la langue majoritaire du groupe et déjeuner inclus · Billets d'entrée non inclus",
+        "it": "Guida nella lingua maggioritaria del gruppo e pranzo inclusi · Biglietti d'ingresso non inclusi",
+        "pl": "Przewodnik w języku większości grupy i obiad w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Gids in de meerderheidstaal van de groep en lunch inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Guía en el idioma mayoritario del grupo y almuerzo incluidos · Entradas no incluidas",
+        "cs": "Průvodce v jazyce většiny skupiny a oběd v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -7529,7 +7139,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -7553,6 +7197,18 @@
         "nl": "14 uur",
         "es": "14 horas",
         "cs": "14 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -7740,7 +7396,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -7764,6 +7454,18 @@
         "nl": "12 uur",
         "es": "12 horas",
         "cs": "12 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -7966,7 +7668,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -7990,6 +7726,18 @@
         "nl": "12 uur",
         "es": "12 horas",
         "cs": "12 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -8203,7 +7951,41 @@
         "cs": "Vyzvednutí v hotelu zahrnuto"
       },
       "included": [],
-      "notIncluded": [],
+      "notIncluded": [
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+      ],
+      "notIncludedByLang": {
+        "en": [
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        ],
+        "ar": [
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+        ],
+        "de": [
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+        ],
+        "ru": [
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+        ],
+        "fr": [
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+        ],
+        "it": [
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+        ],
+        "pl": [
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+        ],
+        "nl": [
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+        ],
+        "es": [
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+        ],
+        "cs": [
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+        ]
+      },
       "includedNote": {
         "en": "Full inclusions confirmed on WhatsApp",
         "ar": "تُؤكَّد جميع المشمولات عبر WhatsApp",
@@ -8227,6 +8009,18 @@
         "nl": "5–6 uur",
         "es": "5–6 horas",
         "cs": "5–6 hodin"
+      },
+      "priceNote": {
+        "en": "Entrance tickets not included",
+        "ar": "تذاكر الدخول غير مشمولة",
+        "de": "Eintrittskarten nicht inklusive",
+        "ru": "Входные билеты не включены",
+        "fr": "Billets d'entrée non inclus",
+        "it": "Biglietti d'ingresso non inclusi",
+        "pl": "Bilety wstępu nie są w cenie",
+        "nl": "Entreetickets niet inbegrepen",
+        "es": "Entradas no incluidas",
+        "cs": "Vstupné není v ceně"
       }
     },
     {
@@ -8409,7 +8203,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -8445,34 +8240,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -8500,16 +8305,16 @@
         "cs": "3–4 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -8730,7 +8535,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -8766,34 +8572,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -8821,16 +8637,16 @@
         "cs": "2,5–3,5 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -9051,7 +8867,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -9087,34 +8904,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -9142,16 +8969,16 @@
         "cs": "3–4 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -9367,7 +9194,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -9403,34 +9231,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -9458,16 +9296,16 @@
         "cs": "3–4 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -9654,7 +9492,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -9690,34 +9529,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -9745,16 +9594,16 @@
         "cs": "3–4 hodiny"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     },
     {
@@ -9937,7 +9786,8 @@
         "Soft drinks"
       ],
       "notIncluded": [
-        "Lunch"
+        "Lunch",
+        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
       ],
       "includedByLang": {
         "en": [
@@ -9973,34 +9823,44 @@
       },
       "notIncludedByLang": {
         "en": [
-          "Lunch"
+          "Lunch",
+          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
         ],
         "ar": [
-          "غداء"
+          "غداء",
+          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
         ],
         "de": [
-          "Mittagessen"
+          "Mittagessen",
+          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
         ],
         "ru": [
-          "Обед"
+          "Обед",
+          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
         ],
         "fr": [
-          "Déjeuner"
+          "Déjeuner",
+          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
         ],
         "it": [
-          "Pranzo"
+          "Pranzo",
+          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
         ],
         "pl": [
-          "Obiad"
+          "Obiad",
+          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
         ],
         "nl": [
-          "Lunch"
+          "Lunch",
+          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
         ],
         "es": [
-          "Almuerzo"
+          "Almuerzo",
+          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
         ],
         "cs": [
-          "Oběd"
+          "Oběd",
+          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
         ]
       },
       "includedNote": {
@@ -10028,16 +9888,16 @@
         "cs": "4–5 hodin"
       },
       "priceNote": {
-        "en": "Soft drinks included · Lunch not included",
-        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول",
-        "de": "Softdrinks inklusive · Mittagessen nicht inklusive",
-        "ru": "Безалкогольные напитки включены · Обед не включён",
-        "fr": "Boissons gazeuses incluses · Déjeuner non inclus",
-        "it": "Bibite analcoliche incluse · Pranzo non incluso",
-        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie",
-        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen",
-        "es": "Refrescos incluidos · Almuerzo no incluido",
-        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně"
+        "en": "Soft drinks included · Lunch not included · Entrance tickets not included",
+        "ar": "المشروبات الغازية مشمولة · الغداء غير مشمول · تذاكر الدخول غير مشمولة",
+        "de": "Softdrinks inklusive · Mittagessen nicht inklusive · Eintrittskarten nicht inklusive",
+        "ru": "Безалкогольные напитки включены · Обед не включён · Входные билеты не включены",
+        "fr": "Boissons gazeuses incluses · Déjeuner non inclus · Billets d'entrée non inclus",
+        "it": "Bibite analcoliche incluse · Pranzo non incluso · Biglietti d'ingresso non inclusi",
+        "pl": "Napoje bezalkoholowe w cenie · Obiad nie jest w cenie · Bilety wstępu nie są w cenie",
+        "nl": "Frisdrank inbegrepen · Lunch niet inbegrepen · Entreetickets niet inbegrepen",
+        "es": "Refrescos incluidos · Almuerzo no incluido · Entradas no incluidas",
+        "cs": "Nealkoholické nápoje v ceně · Oběd není v ceně · Vstupné není v ceně"
       }
     }
   ],
@@ -11073,16 +10933,16 @@
         ]
       },
       "answer": {
-        "en": "Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price.",
-        "ar": "نعم. نقدم مواصلات خاصة من مطار الغردقة إلى الفنادق في الغردقة ومكادي باي وسهل حشيش والجونة وسفاجا، وبين المدن، وبين الفنادق. أرسل مسارك وتاريخك ووقتك ورقم رحلتك عبر WhatsApp وسنؤكد السعر.",
-        "de": "Ja. Wir bieten private Transfers vom Flughafen Hurghada zu Hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna und Safaga, zwischen Städten und zwischen Hotels an. Senden Sie uns Ihre Strecke, Datum, Uhrzeit und Flugnummer auf WhatsApp, und wir bestätigen den Preis.",
-        "ru": "Да. Мы выполняем частные трансферы из аэропорта Хургады в отели Хургады, Макади-Бей, Сахль-Хашиш, Эль-Гуны и Сафаги, между городами и между отелями. Отправьте нам маршрут, дату, время и номер рейса в WhatsApp, и мы подтвердим цену.",
-        "fr": "Oui. Nous organisons des transferts privés de l'aéroport d'Hurghada vers les hôtels d'Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna et Safaga, entre les villes et entre les hôtels. Envoyez votre trajet, la date, l'heure et le numéro de vol sur WhatsApp et nous confirmerons le prix.",
-        "it": "Sì. Organizziamo trasferimenti privati dall'aeroporto di Hurghada agli hotel di Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna e Safaga, tra città e tra hotel. Invia percorso, data, ora e numero di volo su WhatsApp e confermeremo il prezzo.",
-        "pl": "Tak. Organizujemy prywatne transfery z lotniska w Hurghadzie do hoteli w Hurghadzie, Makadi Bay, Sahl Hasheesh, El Gouna i Safaga, między miastami i między hotelami. Wyślij trasę, datę, godzinę i numer lotu przez WhatsApp, a potwierdzimy cenę.",
-        "nl": "Ja. Wij verzorgen privétransfers van Hurghada Airport naar hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna en Safaga, tussen steden, en tussen hotels. Stuur je route, datum, tijd en vluchtnummer via WhatsApp en wij bevestigen de prijs.",
-        "es": "Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio.",
-        "cs": "Ano. Zajišťujeme soukromé transfery z letiště v Hurghadě do hotelů v Hurghadě, Makadi Bay, Sahl Hasheesh, El Gouně a Safaze, mezi městy a mezi hotely. Pošlete nám přes WhatsApp trasu, datum, čas a číslo letu a potvrdíme vám cenu."
+        "en": "Yes. We run private transfers from Hurghada Airport to hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna and Safaga, between cities, and between hotels. Send your route, date, time and flight number on WhatsApp and we will confirm the price. Vehicle by passengers: sedan car 1–3 persons, HiAce minibus 1–8 persons, Coaster bus 1–15 persons.",
+        "ar": "نعم. نقدم مواصلات خاصة من مطار الغردقة إلى الفنادق في الغردقة ومكادي باي وسهل حشيش والجونة وسفاجا، وبين المدن، وبين الفنادق. أرسل مسارك وتاريخك ووقتك ورقم رحلتك عبر WhatsApp وسنؤكد السعر. السيارة حسب عدد الأشخاص: سيارة سيدان 1–3 أشخاص، ميني باص HiAce من 1–8 أشخاص، أتوبيس Coaster من 1–15 شخصًا.",
+        "de": "Ja. Wir bieten private Transfers vom Flughafen Hurghada zu Hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna und Safaga, zwischen Städten und zwischen Hotels an. Senden Sie uns Ihre Strecke, Datum, Uhrzeit und Flugnummer auf WhatsApp, und wir bestätigen den Preis. Fahrzeug nach Personen: Limousine 1–3 Personen, HiAce-Minibus 1–8 Personen, Coaster-Bus 1–15 Personen.",
+        "ru": "Да. Мы выполняем частные трансферы из аэропорта Хургады в отели Хургады, Макади-Бей, Сахль-Хашиш, Эль-Гуны и Сафаги, между городами и между отелями. Отправьте нам маршрут, дату, время и номер рейса в WhatsApp, и мы подтвердим цену. Автомобиль по числу пассажиров: седан 1–3 человека, минибус HiAce 1–8 человек, автобус Coaster 1–15 человек.",
+        "fr": "Oui. Nous organisons des transferts privés de l'aéroport d'Hurghada vers les hôtels d'Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna et Safaga, entre les villes et entre les hôtels. Envoyez votre trajet, la date, l'heure et le numéro de vol sur WhatsApp et nous confirmerons le prix. Véhicule selon les passagers : berline 1–3 personnes, minibus HiAce 1–8 personnes, bus Coaster 1–15 personnes.",
+        "it": "Sì. Organizziamo trasferimenti privati dall'aeroporto di Hurghada agli hotel di Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna e Safaga, tra città e tra hotel. Invia percorso, data, ora e numero di volo su WhatsApp e confermeremo il prezzo. Veicolo in base ai passeggeri: berlina 1–3 persone, minibus HiAce 1–8 persone, autobus Coaster 1–15 persone.",
+        "pl": "Tak. Organizujemy prywatne transfery z lotniska w Hurghadzie do hoteli w Hurghadzie, Makadi Bay, Sahl Hasheesh, El Gouna i Safaga, między miastami i między hotelami. Wyślij trasę, datę, godzinę i numer lotu przez WhatsApp, a potwierdzimy cenę. Pojazd według liczby osób: sedan 1–3 osoby, minibus HiAce 1–8 osób, autobus Coaster 1–15 osób.",
+        "nl": "Ja. Wij verzorgen privétransfers van Hurghada Airport naar hotels in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna en Safaga, tussen steden, en tussen hotels. Stuur je route, datum, tijd en vluchtnummer via WhatsApp en wij bevestigen de prijs. Voertuig op passagiers: sedan 1–3 personen, HiAce-minibus 1–8 personen, Coaster-bus 1–15 personen.",
+        "es": "Sí. Organizamos traslados privados desde el aeropuerto de Hurghada a hoteles de Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna y Safaga, entre ciudades y entre hoteles. Envía tu ruta, fecha, hora y número de vuelo por WhatsApp y te confirmaremos el precio. Vehículo según pasajeros: sedán 1–3 personas, minibús HiAce 1–8 personas, autobús Coaster 1–15 personas.",
+        "cs": "Ano. Zajišťujeme soukromé transfery z letiště v Hurghadě do hotelů v Hurghadě, Makadi Bay, Sahl Hasheesh, El Gouně a Safaze, mezi městy a mezi hotely. Pošlete nám přes WhatsApp trasu, datum, čas a číslo letu a potvrdíme vám cenu. Vozidlo podle počtu osob: sedan 1–3 osoby, minibus HiAce 1–8 osob, autobus Coaster 1–15 osob."
       }
     },
     {
@@ -11419,16 +11279,16 @@
         ]
       },
       "answer": {
-        "en": "No. Entrance tickets to touristic sites — for example the Pyramids, the Grand Egyptian Museum and any other site tickets — are not included in the trip price. You pay them at the site.",
-        "ar": "لا. تذاكر الدخول إلى المواقع السياحية — مثل الأهرامات والمتحف المصري الكبير وأي تذاكر مواقع أخرى — غير مشمولة في سعر الرحلة. تدفعها في الموقع.",
-        "de": "Nein. Eintrittskarten für touristische Sehenswürdigkeiten — zum Beispiel die Pyramiden, das Grand Egyptian Museum und alle anderen Eintritte — sind nicht im Tourpreis enthalten. Sie zahlen sie vor Ort.",
-        "ru": "Нет. Входные билеты на туристические объекты — например, Пирамиды, Большой Египетский музей и любые другие билеты — не включены в стоимость тура. Вы оплачиваете их на месте.",
-        "fr": "Non. Les billets d'entrée des sites touristiques — par exemple les Pyramides, le Grand Musée Égyptien et tout autre billet — ne sont pas inclus dans le prix de l'excursion. Vous les payez sur place.",
-        "it": "No. I biglietti d'ingresso ai siti turistici — ad esempio le Piramidi, il Grande Museo Egiziano e qualsiasi altro biglietto — non sono inclusi nel prezzo dell'escursione. Li paghi sul posto.",
-        "pl": "Nie. Bilety wstępu do miejsc turystycznych — na przykład Piramid, Wielkiego Muzeum Egipskiego i wszelkie inne bilety — nie są wliczone w cenę wycieczki. Płacisz za nie na miejscu.",
-        "nl": "Nee. Entreetickets voor toeristische bezienswaardigheden — bijvoorbeeld de Piramides, het Grand Egyptian Museum en alle andere tickets — zijn niet inbegrepen in de tourprijs. Je betaalt ze ter plaatse.",
-        "es": "No. Las entradas a los sitios turísticos —por ejemplo las Pirámides, el Gran Museo Egipcio y cualquier otra entrada— no están incluidas en el precio de la excursión. Se pagan en el sitio.",
-        "cs": "Ne. Vstupné na turistická místa — například pyramidy, Velké egyptské muzeum a jakékoli další vstupenky — není zahrnuto v ceně výletu. Platíte je na místě."
+        "en": "No. All entrance tickets are not included in the trip price — for example the Pyramids, the Grand Egyptian Museum and any other site tickets. You pay them at the site. On sightseeing trips we offer only guide and lunch.",
+        "ar": "لا. كل تذاكر الدخول غير مشمولة في سعر الرحلة — مثل الأهرامات والمتحف المصري الكبير وأي تذاكر مواقع أخرى. تدفعها في الموقع. في رحلات المعالم نقدم المرشد والغداء فقط.",
+        "de": "Nein. Alle Eintrittskarten sind nicht im Tourpreis enthalten — zum Beispiel Pyramiden, Grand Egyptian Museum und alle anderen Eintritte. Sie zahlen sie vor Ort. Bei Sightseeing-Touren bieten wir nur Reiseleiter und Mittagessen.",
+        "ru": "Нет. Все входные билеты не включены в стоимость тура — например, Пирамиды, Большой Египетский музей и любые другие билеты. Вы оплачиваете их на месте. На экскурсионных турах мы предлагаем только гида и обед.",
+        "fr": "Non. Tous les billets d'entrée ne sont pas inclus dans le prix de l'excursion — par exemple les Pyramides, le Grand Musée Égyptien et tout autre billet. Vous les payez sur place. Pour les excursions touristiques, nous offrons uniquement le guide et le déjeuner.",
+        "it": "No. Tutti i biglietti d'ingresso non sono inclusi nel prezzo dell'escursione — ad esempio le Piramidi, il Grande Museo Egiziano e qualsiasi altro biglietto. Li paghi sul posto. Nelle escursioni turistiche offriamo solo guida e pranzo.",
+        "pl": "Nie. Wszystkie bilety wstępu nie są wliczone w cenę wycieczki — na przykład Piramidy, Wielkie Muzeum Egipskie i wszelkie inne bilety. Płacisz za nie na miejscu. Na wycieczkach krajoznawczych oferujemy tylko przewodnika i obiad.",
+        "nl": "Nee. Alle entreetickets zijn niet inbegrepen in de tourprijs — bijvoorbeeld de Piramides, het Grand Egyptian Museum en alle andere tickets. Je betaalt ze ter plaatse. Bij sightseeing-tours bieden wij alleen gids en lunch.",
+        "es": "No. Todas las entradas no están incluidas en el precio de la excursión —por ejemplo las Pirámides, el Gran Museo Egipcio y cualquier otra entrada—. Se pagan en el sitio. En las excursiones turísticas ofrecemos solo guía y almuerzo.",
+        "cs": "Ne. Všechny vstupenky nejsou zahrnuty v ceně výletu — například pyramidy, Velké egyptské muzeum a jakékoli další vstupenky. Platíte je na místě. U poznávacích výletů nabízíme pouze průvodce a oběd."
       }
     },
     {
@@ -11488,16 +11348,16 @@
         ]
       },
       "answer": {
-        "en": "Lunch is included only where the trip page says so. Some trips have no lunch — soft drinks only. Check the trip page or ask us on WhatsApp before you book.",
-        "ar": "الغداء مشمول فقط حيث تذكر صفحة الرحلة ذلك. بعض الرحلات بدون غداء — مشروبات غازية فقط. تحقق من صفحة الرحلة أو اسألنا عبر WhatsApp قبل الحجز.",
-        "de": "Das Mittagessen ist nur inklusive, wo die Tour-Seite es sagt. Manche Touren haben kein Mittagessen — nur Softdrinks. Prüfen Sie die Tour-Seite oder fragen Sie uns vor der Buchung auf WhatsApp.",
-        "ru": "Обед включён только там, где это указано на странице тура. В некоторых турах обеда нет — только безалкогольные напитки. Проверьте страницу тура или спросите нас в WhatsApp перед бронированием.",
-        "fr": "Le déjeuner n'est inclus que lorsque la page de l'excursion l'indique. Certaines excursions n'ont pas de déjeuner — boissons gazeuses uniquement. Vérifiez la page de l'excursion ou demandez-nous sur WhatsApp avant de réserver.",
-        "it": "Il pranzo è incluso solo dove lo indica la pagina dell'escursione. Alcune escursioni non hanno il pranzo: solo bibite. Controlla la pagina dell'escursione o chiedici su WhatsApp prima di prenotare.",
-        "pl": "Obiad jest w cenie tylko tam, gdzie wskazuje to strona wycieczki. Niektóre wycieczki nie mają obiadu — tylko napoje gazowane. Sprawdź stronę wycieczki lub zapytaj nas na WhatsApp przed rezerwacją.",
-        "nl": "Lunch is alleen inbegrepen waar de tourpagina dat zegt. Sommige tours hebben geen lunch — alleen frisdrank. Controleer de tourpagina of vraag het ons via WhatsApp voordat je boekt.",
-        "es": "El almuerzo está incluido solo donde lo indica la página de la excursión. Algunas excursiones no tienen almuerzo: solo refrescos. Consulta la página de la excursión o pregúntanos por WhatsApp antes de reservar.",
-        "cs": "Oběd je v ceně pouze tam, kde to stránka výletu uvádí. Některé výlety oběd nemají — pouze nealkoholické nápoje. Zkontrolujte stránku výletu nebo se nás před rezervací zeptejte na WhatsApp."
+        "en": "On sightseeing trips we offer only guide and lunch. Some other trips have no lunch — soft drinks only. Check the trip page or ask us on WhatsApp before you book.",
+        "ar": "في رحلات المعالم نقدم المرشد والغداء فقط. بعض الرحلات الأخرى بدون غداء — مشروبات غازية فقط. تحقق من صفحة الرحلة أو اسألنا عبر WhatsApp قبل الحجز.",
+        "de": "Bei Sightseeing-Touren bieten wir nur Reiseleiter und Mittagessen. Manche anderen Touren haben kein Mittagessen — nur Softdrinks. Prüfen Sie die Tour-Seite oder fragen Sie uns vor der Buchung auf WhatsApp.",
+        "ru": "На экскурсионных турах мы предлагаем только гида и обед. В некоторых других турах обеда нет — только безалкогольные напитки. Проверьте страницу тура или спросите нас в WhatsApp перед бронированием.",
+        "fr": "Pour les excursions touristiques, nous offrons uniquement le guide et le déjeuner. Certaines autres excursions n'ont pas de déjeuner — boissons gazeuses uniquement. Vérifiez la page de l'excursion ou demandez-nous sur WhatsApp avant de réserver.",
+        "it": "Nelle escursioni turistiche offriamo solo guida e pranzo. Alcune altre escursioni non hanno il pranzo: solo bibite. Controlla la pagina dell'escursione o chiedici su WhatsApp prima di prenotare.",
+        "pl": "Na wycieczkach krajoznawczych oferujemy tylko przewodnika i obiad. Niektóre inne wycieczki nie mają obiadu — tylko napoje gazowane. Sprawdź stronę wycieczki lub zapytaj nas na WhatsApp przed rezerwacją.",
+        "nl": "Bij sightseeing-tours bieden wij alleen gids en lunch. Sommige andere tours hebben geen lunch — alleen frisdrank. Controleer de tourpagina of vraag het ons via WhatsApp voordat je boekt.",
+        "es": "En las excursiones turísticas ofrecemos solo guía y almuerzo. Algunas otras excursiones no tienen almuerzo: solo refrescos. Consulta la página de la excursión o pregúntanos por WhatsApp antes de reservar.",
+        "cs": "U poznávacích výletů nabízíme pouze průvodce a oběd. Některé jiné výlety oběd nemají — pouze nealkoholické nápoje. Zkontrolujte stránku výletu nebo se nás před rezervací zeptejte na WhatsApp."
       }
     }
   ],
@@ -20602,5 +20462,10 @@
         ]
       }
     }
-  ]
+  ],
+  "rules": {
+    "entranceTickets": "All entrance tickets are NOT included in any trip price.",
+    "sightseeing": "On sightseeing trips (Cairo, Luxor, Aswan) we offer only guide and lunch.",
+    "vehicles": "Sedan car 1-3 persons, HiAce minibus 1-8 persons, Coaster bus 1-15 persons."
+  }
 }

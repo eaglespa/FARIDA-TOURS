@@ -11,8 +11,8 @@ folder with any static host (Vercel, Cloudflare Pages, Hostinger). No build
 step is needed to deploy it.
 
 - `index.html` — homepage (English). Other languages live in `ar/`, `cs/`,
-  `de/`, `es/`, `fr/`, `it/`, `nl/`, `pl/`, `ru/` — 47 pages each.
-- `trips/` — all 38 trips, one page per trip.
+  `de/`, `es/`, `fr/`, `it/`, `nl/`, `pl/`, `ru/` — 46 pages each.
+- `trips/` — all 34 trips, one page per trip.
 - `transfers/` — transfer calculator + full price table (306 routes, 18 places).
 - `guides/` — travel guides. `about/`, `faq/`, `contact/` — company pages.
 - `assets/photos/` — photos. `assets/video/` — Egypt reef video.
