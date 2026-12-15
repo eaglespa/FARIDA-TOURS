@@ -1049,3 +1049,13 @@
     });},{threshold:.15}).observe(v);
   }
 })();
+
+/* Balloon photos ship as base64 text (GitHub text push); decode to data URL.
+   CSP allows img-src data: and connect-src 'self'. */
+(function(){
+  document.querySelectorAll('img[data-b64-photo]').forEach(function(img){
+    fetch(img.getAttribute('data-b64-photo')).then(function(r){return r.text();})
+      .then(function(t){ img.src='data:image/jpeg;base64,'+t.replace(/\s/g,''); })
+      .catch(function(){});
+  });
+})();

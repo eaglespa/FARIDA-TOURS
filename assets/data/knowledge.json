@@ -5120,214 +5120,174 @@
       "currency": "EUR",
       "priceUnit": "person",
       "names": {
-        "en": "Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night",
-        "ar": "جولة الأقصر بالمنطاد بالحافلة الصغيرة المميزة – يوم وليلة",
-        "de": "Luxor Heißluftballon Premium-Minibus-Tour – 1 Tag & 1 Nacht",
-        "ru": "Тур в Луксор с полётом на воздушном шаре — 1 день и 1 ночь (премиальный минивэн)",
-        "fr": "Excursion Louxor en montgolfière en minibus premium — 1 jour et 1 nuit",
-        "it": "Tour Luxor in mongolfiera in minibus premium — 1 giorno e 1 notte",
-        "pl": "Wycieczka do Luksoru balonem, minibus premium — 1 dzień i 1 noc",
-        "nl": "Luxor Heteluchtballon Premium Minibus Tour – 1 Dag & 1 Nacht",
-        "es": "Excursión a Luxor en globo premium en miniván: 1 día y 1 noche",
-        "cs": "Luxor Hot Air Balloon Premium Minibus Tour – 1 den a 1 noc"
+        "en": "Luxor Hot Air Balloon Trip",
+        "ar": "رحلة منطاد الهواء الساخن في الأقصر",
+        "de": "Luxor Heißluftballonfahrt",
+        "ru": "Полёт на воздушном шаре в Луксоре",
+        "fr": "Vol en montgolfière à Louxor",
+        "it": "Volo in mongolfiera a Luxor",
+        "pl": "Lot balonem w Luksorze",
+        "nl": "Heteluchtballonvaart in Luxor",
+        "es": "Vuelo en globo aerostático en Luxor",
+        "cs": "Let horkovzdušným balónem v Luxoru"
       },
       "short": {
-        "en": "Luxor over two days with a sunrise hot air balloon flight over the temples.",
-        "ar": "الأقصر على مدى يومين مع رحلة منطاد هواء ساخن عند شروق الشمس فوق المعابد.",
-        "de": "Luxor über zwei Tage mit einer Heißluftballonfahrt bei Sonnenaufgang über den Tempeln.",
-        "ru": "Луксор за два дня с полётом на воздушном шаре на рассвете над храмами.",
-        "fr": "Louxor sur deux jours avec un vol en montgolfière au lever du soleil au-dessus des temples.",
-        "it": "Luxor in due giorni con un volo in mongolfiera all'alba sopra i templi.",
-        "pl": "Luksor przez dwa dni z lotem balonem o wschodzie słońca nad świątyniami.",
-        "nl": "Luxor in twee dagen met een heteluchtballonvlucht bij zonsopgang boven de tempels.",
-        "es": "Luxor en dos días con un vuelo en globo al amanecer sobre los templos.",
-        "cs": "Luxor na dva dny s letem horkovzdušným balónem při východu slunce nad chrámy."
+        "en": "A sunrise hot air balloon flight over Luxor's West Bank — balloon trip only.",
+        "ar": "رحلة منطاد هواء ساخن عند شروق الشمس فوق الضفة الغربية للأقصر — رحلة منطاد فقط.",
+        "de": "Eine Heißluftballonfahrt bei Sonnenaufgang über dem Westufer von Luxor — nur Ballonfahrt.",
+        "ru": "Полёт на воздушном шаре на рассвете над Западным берегом Луксора — только полёт на шаре.",
+        "fr": "Un vol en montgolfière au lever du soleil au-dessus de la rive ouest de Louxor — vol en montgolfière uniquement.",
+        "it": "Un volo in mongolfiera all'alba sopra la riva occidentale di Luxor — solo volo in mongolfiera.",
+        "pl": "Lot balonem o wschodzie słońca nad zachodnim brzegiem Luksoru — tylko lot balonem.",
+        "nl": "Een heteluchtballonvaart bij zonsopgang boven de West Bank van Luxor — alleen ballonvaart.",
+        "es": "Un vuelo en globo aerostático al amanecer sobre la orilla occidental de Luxor — solo vuelo en globo.",
+        "cs": "Let horkovzdušným balónem při východu slunce nad západním břehem Luxoru — pouze let balónem."
       },
       "keywords": {
         "en": [
           "balloon",
+          "bank",
           "flight",
           "hot",
           "luxor",
-          "minibus",
-          "night",
+          "only",
           "over",
           "overnight",
-          "premium",
           "sunrise",
-          "temples"
+          "west"
         ],
         "ar": [
           "balloon",
           "luxor",
           "overnight",
           "الأقصر",
+          "الساخن",
           "الشمس",
-          "الصغيرة",
-          "المعابد",
-          "المميزة",
-          "بالحافلة",
-          "بالمنطاد",
-          "جولة",
+          "الضفة",
+          "الغربية",
+          "الهواء",
           "رحلة",
           "ساخن",
           "شروق",
-          "على",
           "عند",
+          "فقط",
           "فوق",
-          "مدى",
+          "للأقصر",
           "منطاد",
-          "هواء",
-          "وليلة",
-          "يوم",
-          "يومين"
+          "هواء"
         ],
         "de": [
+          "ballonfahrt",
           "balloon",
           "bei",
-          "einer",
-          "heißluftballon",
+          "dem",
           "heißluftballonfahrt",
           "luxor",
-          "minibus",
-          "nacht",
+          "nur",
           "overnight",
-          "premium",
           "sonnenaufgang",
-          "tag",
-          "tage",
-          "tempeln",
-          "zwei",
+          "westufer",
           "über"
         ],
         "ru": [
           "balloon",
           "luxor",
           "overnight",
+          "берегом",
           "воздушном",
-          "два",
-          "день",
-          "дня",
+          "западным",
           "луксор",
-          "минивэн",
+          "луксора",
+          "луксоре",
           "над",
-          "ночь",
-          "полётом",
-          "премиальный",
+          "полёт",
           "рассвете",
-          "тур",
-          "храмами",
+          "только",
           "шаре"
         ],
         "fr": [
           "balloon",
           "dessus",
-          "deux",
-          "excursion",
-          "jour",
-          "jours",
           "lever",
           "louxor",
           "luxor",
-          "minibus",
           "montgolfière",
-          "nuit",
+          "ouest",
           "overnight",
-          "premium",
+          "rive",
           "soleil",
-          "temples",
+          "uniquement",
           "vol"
         ],
         "it": [
           "alba",
           "balloon",
-          "due",
-          "giorni",
-          "giorno",
           "luxor",
-          "minibus",
           "mongolfiera",
-          "notte",
+          "occidentale",
           "overnight",
-          "premium",
+          "riva",
+          "solo",
           "sopra",
-          "templi",
           "volo"
         ],
         "pl": [
           "balloon",
           "balonem",
-          "dni",
-          "dwa",
-          "dzień",
-          "lotem",
+          "brzegiem",
+          "lot",
           "luksor",
           "luksoru",
+          "luksorze",
           "luxor",
-          "minibus",
           "nad",
-          "noc",
           "overnight",
-          "premium",
-          "przez",
           "słońca",
+          "tylko",
           "wschodzie",
-          "wycieczka",
-          "świątyniami"
+          "zachodnim"
         ],
         "nl": [
+          "alleen",
+          "ballonvaart",
           "balloon",
+          "bank",
           "bij",
           "boven",
-          "dag",
-          "dagen",
-          "heteluchtballon",
-          "heteluchtballonvlucht",
+          "heteluchtballonvaart",
           "luxor",
-          "met",
-          "minibus",
-          "nacht",
           "overnight",
-          "premium",
-          "tempels",
-          "twee",
+          "west",
           "zonsopgang"
         ],
         "es": [
+          "aerostático",
           "amanecer",
           "balloon",
-          "dos",
-          "día",
-          "días",
-          "excursión",
           "globo",
           "luxor",
-          "miniván",
-          "noche",
+          "occidental",
+          "orilla",
           "overnight",
-          "premium",
           "sobre",
-          "templos",
+          "solo",
           "vuelo"
         ],
         "cs": [
           "balloon",
           "balónem",
-          "chrámy",
-          "dny",
-          "dva",
+          "břehem",
           "horkovzdušným",
-          "hot",
-          "letem",
+          "let",
           "luxor",
-          "minibus",
+          "luxoru",
           "nad",
-          "noc",
           "overnight",
-          "premium",
+          "pouze",
           "při",
           "slunce",
-          "východu"
+          "východu",
+          "západním"
         ]
       },
       "pickup": {
@@ -5347,8 +5307,7 @@
       ],
       "notIncluded": [
         "Guide",
-        "Lunch",
-        "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+        "Lunch"
       ],
       "includedByLang": {
         "en": [
@@ -5385,53 +5344,43 @@
       "notIncludedByLang": {
         "en": [
           "Guide",
-          "Lunch",
-          "Entrance tickets (e.g. Pyramids, Grand Egyptian Museum and all sites)"
+          "Lunch"
         ],
         "ar": [
           "مرشد",
-          "غداء",
-          "تذاكر الدخول (مثل الأهرامات والمتحف المصري الكبير وكل المواقع)"
+          "غداء"
         ],
         "de": [
           "Reiseleiter",
-          "Mittagessen",
-          "Eintrittskarten (z. B. Pyramiden, Grand Egyptian Museum und alle Sehenswürdigkeiten)"
+          "Mittagessen"
         ],
         "ru": [
           "Гид",
-          "Обед",
-          "Входные билеты (например, Пирамиды, Большой Египетский музей и все объекты)"
+          "Обед"
         ],
         "fr": [
           "Guide",
-          "Déjeuner",
-          "Billets d'entrée (ex. Pyramides, Grand Musée Égyptien et tous les sites)"
+          "Déjeuner"
         ],
         "it": [
           "Guida",
-          "Pranzo",
-          "Biglietti d'ingresso (es. Piramidi, Grande Museo Egiziano e tutti i siti)"
+          "Pranzo"
         ],
         "pl": [
           "Przewodnik",
-          "Obiad",
-          "Bilety wstępu (np. Piramidy, Wielkie Muzeum Egipskie i wszystkie miejsca)"
+          "Obiad"
         ],
         "nl": [
           "Gids",
-          "Lunch",
-          "Entreetickets (bijv. Piramides, Grand Egyptian Museum en alle bezienswaardigheden)"
+          "Lunch"
         ],
         "es": [
           "Guía",
-          "Almuerzo",
-          "Entradas (p. ej. Pirámides, Gran Museo Egipcio y todos los sitios)"
+          "Almuerzo"
         ],
         "cs": [
           "Průvodce",
-          "Oběd",
-          "Vstupné (např. pyramidy, Velké egyptské muzeum a všechna místa)"
+          "Oběd"
         ]
       },
       "includedNote": {
@@ -5447,28 +5396,28 @@
         "cs": "Kompletní seznam toho, co je zahrnuto, potvrdíme přes WhatsApp"
       },
       "duration": {
-        "en": "2 days / 1 night",
-        "ar": "يومان / ليلة واحدة",
-        "de": "2 Tage / 1 Nacht",
-        "ru": "2 дня / 1 ночь",
-        "fr": "2 jours / 1 nuit",
-        "it": "2 giorni / 1 notte",
-        "pl": "2 dni / 1 noc",
-        "nl": "2 dagen / 1 nacht",
-        "es": "2 días / 1 noche",
-        "cs": "2 dny / 1 noc"
+        "en": "Balloon trip",
+        "ar": "رحلة منطاد",
+        "de": "Ballonfahrt",
+        "ru": "Полёт на шаре",
+        "fr": "Vol en montgolfière",
+        "it": "Volo in mongolfiera",
+        "pl": "Lot balonem",
+        "nl": "Ballonvaart",
+        "es": "Vuelo en globo",
+        "cs": "Let balónem"
       },
       "priceNote": {
-        "en": "Guide and lunch not included · Soft drinks included · Entrance tickets not included",
-        "ar": "المرشد والغداء غير مشمولين · المشروبات الغازية مشمولة · تذاكر الدخول غير مشمولة",
-        "de": "Reiseleiter und Mittagessen nicht inklusive · Softdrinks inklusive · Eintrittskarten nicht inklusive",
-        "ru": "Гид и обед не включены · Безалкогольные напитки включены · Входные билеты не включены",
-        "fr": "Guide et déjeuner non inclus · Boissons gazeuses incluses · Billets d'entrée non inclus",
-        "it": "Guida e pranzo non inclusi · Bibite analcoliche incluse · Biglietti d'ingresso non inclusi",
-        "pl": "Przewodnik i obiad nie są w cenie · Napoje bezalkoholowe w cenie · Bilety wstępu nie są w cenie",
-        "nl": "Gids en lunch niet inbegrepen · Frisdrank inbegrepen · Entreetickets niet inbegrepen",
-        "es": "Guía y almuerzo no incluidos · Refrescos incluidos · Entradas no incluidas",
-        "cs": "Průvodce a oběd nejsou v ceně · Nealkoholické nápoje v ceně · Vstupné není v ceně"
+        "en": "Guide and lunch not included · Soft drinks included",
+        "ar": "المرشد والغداء غير مشمولين · المشروبات الغازية مشمولة",
+        "de": "Reiseleiter und Mittagessen nicht inklusive · Softdrinks inklusive",
+        "ru": "Гид и обед не включены · Безалкогольные напитки включены",
+        "fr": "Guide et déjeuner non inclus · Boissons gazeuses incluses",
+        "it": "Guida e pranzo non inclusi · Bibite analcoliche incluse",
+        "pl": "Przewodnik i obiad nie są w cenie · Napoje bezalkoholowe w cenie",
+        "nl": "Gids en lunch niet inbegrepen · Frisdrank inbegrepen",
+        "es": "Guía y almuerzo no incluidos · Refrescos incluidos",
+        "cs": "Průvodce a oběd nejsou v ceně · Nealkoholické nápoje v ceně"
       }
     },
     {
