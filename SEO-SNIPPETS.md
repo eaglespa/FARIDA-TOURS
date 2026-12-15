@@ -1,6 +1,6 @@
 # Farida Tours — SEO Snippets for the Build Agent
 
-Canonical base: `https://farida-tours.vercel.app` — interim host until a real domain is bought (2026-12-14 audit: this file previously named a different business's domain — never use it). Update the base everywhere (sitemap.xml, robots.txt, llms.txt, llms-full.txt, JSON-LD, hreflang, canonical tags) when the real domain lands.
+Canonical base: `https://www.faridatour.com` — production domain (apex faridatour.com redirects to www; 2026-12-14 audit: this file previously named a different business's domain — never use it).
 
 Languages: `en` (root `/`), `ar` (`/ar/`), `de` (`/de/`), `ru` (`/ru/`), `fr` (`/fr/`), `it` (`/it/`), `pl` (`/pl/`), `nl` (`/nl/`), `es` (`/es/`), `cs` (`/cs/`).
 
@@ -20,7 +20,7 @@ Embed on the home page of every language (translate `description` and `name` onl
   "@type": "TravelAgency",
   "name": "Farida Tours",
   "description": "Day trips, tours and private transfers from Hurghada, Egypt — Red Sea islands, Cairo, Luxor, Aswan, Marsa Alam and desert safaris. Hurghada, handled.",
-  "url": "https://farida-tours.vercel.app/",
+  "url": "https://www.faridatour.com/",
   "areaServed": {
     "@type": "City",
     "name": "Hurghada",
@@ -56,7 +56,7 @@ Embed on every `/trips/<slug>/` page in every language, replacing the `{placehol
   "@type": "TouristTrip",
   "name": "{name}",
   "description": "{description}",
-  "url": "https://farida-tours.vercel.app/trips/{slug}/",
+  "url": "https://www.faridatour.com/trips/{slug}/",
   "touristType": "Tourist",
   "itinerary": {
     "@type": "ItemList",
@@ -77,12 +77,12 @@ Embed on every `/trips/<slug>/` page in every language, replacing the `{placehol
       "description": "From price — {priceUnit}"
     },
     "availability": "https://schema.org/InStock",
-    "url": "https://farida-tours.vercel.app/trips/{slug}/"
+    "url": "https://www.faridatour.com/trips/{slug}/"
   },
   "provider": {
     "@type": "TravelAgency",
     "name": "Farida Tours",
-    "url": "https://farida-tours.vercel.app/"
+    "url": "https://www.faridatour.com/"
   }
 }
 ```
@@ -223,7 +223,7 @@ Titles: keep ≤ 60 characters where possible. Descriptions: keep ≤ 160 charac
 
 Open Graph (all pages): `og:site_name` = `Farida Tours`; `og:type` = `website` (home/index/static pages) or `article` (trip pages — confirm with the build agent's template choice); `og:title` = the page title; `og:description` = the meta description; `og:url` = the page's canonical URL; `og:locale` = the page language; `og:image` = the page's hero/OG image (see checklist).
 
-Canonical: every page's canonical is its own URL on `https://farida-tours.vercel.app` (with language prefix for non-English pages). English home canonical is `https://farida-tours.vercel.app/`.
+Canonical: every page's canonical is its own URL on `https://www.faridatour.com` (with language prefix for non-English pages). English home canonical is `https://www.faridatour.com/`.
 
 ---
 
@@ -231,7 +231,7 @@ Canonical: every page's canonical is its own URL on `https://farida-tours.vercel
 
 - [ ] One `<h1>` per page, unique per page, matching the page topic (trip title on trip pages).
 - [ ] `hreflang` alternate links present on every page for all 10 languages + `x-default` pointing at the English URL — exactly as listed in `sitemap.xml`.
-- [ ] Canonical tag on every page, self-referencing, on `https://farida-tours.vercel.app`.
+- [ ] Canonical tag on every page, self-referencing, on `https://www.faridatour.com`.
 - [ ] OG image exists and loads for every page (home, trips index, each trip page, transfers, about, faq, contact). Do not ship a page with a missing or broken `og:image`. TODO: confirm which image file is the OG image — no OG image has been chosen yet.
 - [ ] Meta title ≤ 60 chars and meta description ≤ 160 chars per language (check after translation).
 - [ ] JSON-LD from this file embedded: TravelAgency on home, TouristTrip on every trip page, FAQPage on the FAQ page. Validate each block with a JSON parser and Google's Rich Results Test before launch.
@@ -244,4 +244,4 @@ Canonical: every page's canonical is its own URL on `https://farida-tours.vercel
 - [ ] Language switcher links to the same page in the other 9 languages (not always to the home page).
 - [ ] `lang` attribute and `dir="rtl"` on Arabic pages; `dir="ltr"` elsewhere.
 - [ ] Prices shown as "from €X" and matching `data/trips.json`; transfer prices match root `transfers.json` (177 routes) once the build agent wires it in — until then the transfers page still says "price confirmed on WhatsApp" (old `data/transfers.json`), which is a known gap, not a content error in the llms files.
-- [ ] Domain TODO: interim host `farida-tours.vercel.app` — update the canonical base everywhere once a real domain is bought. Never use the similarly named different business's domain.
+- [ ] Domain TODO: production host `www.faridatour.com` (apex redirects to www). Never use the similarly named different business's domain.

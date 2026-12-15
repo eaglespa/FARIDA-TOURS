@@ -31,7 +31,7 @@ Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup i
 
 #### Nefertari Luxury Sea Trip: Submarine, Snorkeling & Dinner
 
-- URL: https://farida-tours.vercel.app/trips/nefertari-luxury-sea-trip/
+- URL: https://www.faridatour.com/trips/nefertari-luxury-sea-trip/
 - Price: from €90 per person
 - Pickup: Hotel pickup included
 - Price note: Entrance tickets not included
@@ -46,7 +46,7 @@ Highlights:
 
 #### Elite VIP Yacht: Luxury Red Sea Experience
 
-- URL: https://farida-tours.vercel.app/trips/elite-vip-yacht/
+- URL: https://www.faridatour.com/trips/elite-vip-yacht/
 - Price: from €200 per person
 - Duration: 4–6 hours
 - Pickup: Hotel pickup included
@@ -62,7 +62,7 @@ Highlights:
 
 #### Dolphin House Snorkeling Tour
 
-- URL: https://farida-tours.vercel.app/trips/dolphin-house-snorkeling/
+- URL: https://www.faridatour.com/trips/dolphin-house-snorkeling/
 - Price: from €30 per person
 - Duration: 6–7 hours
 - Pickup: Hotel pickup included
@@ -78,7 +78,7 @@ Highlights:
 
 #### Diving Adventure – Discover the Red Sea
 
-- URL: https://farida-tours.vercel.app/trips/diving-adventure-red-sea/
+- URL: https://www.faridatour.com/trips/diving-adventure-red-sea/
 - Price: from €40 per person
 - Duration: 6–8 hours
 - Pickup: Hotel pickup included
@@ -94,7 +94,7 @@ Highlights:
 
 #### Eden Island – Snorkeling & Beach Paradise
 
-- URL: https://farida-tours.vercel.app/trips/eden-island/
+- URL: https://www.faridatour.com/trips/eden-island/
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -110,7 +110,7 @@ Highlights:
 
 #### Hula-Hula Island Snorkeling & Beach Day
 
-- URL: https://farida-tours.vercel.app/trips/hula-hula-island/
+- URL: https://www.faridatour.com/trips/hula-hula-island/
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -126,7 +126,7 @@ Highlights:
 
 #### Magawish Island – Snorkeling & Beach Day
 
-- URL: https://farida-tours.vercel.app/trips/magawish-island/
+- URL: https://www.faridatour.com/trips/magawish-island/
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -142,7 +142,7 @@ Highlights:
 
 #### Mahmya Island – Premium Snorkeling & Beach Day
 
-- URL: https://farida-tours.vercel.app/trips/mahmya-island/
+- URL: https://www.faridatour.com/trips/mahmya-island/
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -158,7 +158,7 @@ Highlights:
 
 #### Orange Bay Snorkeling & Beach Day (Giftun Island)
 
-- URL: https://farida-tours.vercel.app/trips/orange-bay-giftun-island/
+- URL: https://www.faridatour.com/trips/orange-bay-giftun-island/
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -174,7 +174,7 @@ Highlights:
 
 #### Ozirea Island – Snorkeling & Beach Day
 
-- URL: https://farida-tours.vercel.app/trips/ozirea-island/
+- URL: https://www.faridatour.com/trips/ozirea-island/
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -190,7 +190,7 @@ Highlights:
 
 #### Parasailing Sea Adventure
 
-- URL: https://farida-tours.vercel.app/trips/parasailing-sea-adventure/
+- URL: https://www.faridatour.com/trips/parasailing-sea-adventure/
 - Price: from €40 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
@@ -207,7 +207,7 @@ Highlights:
 
 #### White Island – Snorkeling & Beach Paradise
 
-- URL: https://farida-tours.vercel.app/trips/white-island/
+- URL: https://www.faridatour.com/trips/white-island/
 - Price: from €40 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -223,7 +223,7 @@ Highlights:
 
 #### Paradise Island Snorkeling Tour
 
-- URL: https://farida-tours.vercel.app/trips/paradise-island/
+- URL: https://www.faridatour.com/trips/paradise-island/
 - Price: from €35 per person
 - Duration: 7–8 hours
 - Pickup: Hotel pickup included
@@ -242,7 +242,7 @@ Highlights:
 
 #### Cairo Golden Bus Tour – Grand Egyptian Museum
 
-- URL: https://farida-tours.vercel.app/trips/cairo-golden-bus-gem/
+- URL: https://www.faridatour.com/trips/cairo-golden-bus-gem/
 - Price: from €40 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -259,7 +259,7 @@ Highlights:
 
 #### Cairo Classic Bus Tour – National Museum of Egyptian Civilization
 
-- URL: https://farida-tours.vercel.app/trips/cairo-classic-bus-nmec/
+- URL: https://www.faridatour.com/trips/cairo-classic-bus-nmec/
 - Price: from €60 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -276,7 +276,7 @@ Highlights:
 
 #### Cairo Premium Minibus Tour – Grand Egyptian Museum
 
-- URL: https://farida-tours.vercel.app/trips/cairo-premium-minibus-gem/
+- URL: https://www.faridatour.com/trips/cairo-premium-minibus-gem/
 - Price: from €45 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -293,7 +293,7 @@ Highlights:
 
 #### Cairo Private VIP Tour – NMEC
 
-- URL: https://farida-tours.vercel.app/trips/cairo-private-vip-nmec/
+- URL: https://www.faridatour.com/trips/cairo-private-vip-nmec/
 - Price: from €75 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -310,7 +310,7 @@ Highlights:
 
 #### Cairo Private Car Tour – Grand Egyptian Museum
 
-- URL: https://farida-tours.vercel.app/trips/cairo-private-car-gem/
+- URL: https://www.faridatour.com/trips/cairo-private-car-gem/
 - Price: from €300 per car
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -330,7 +330,7 @@ Highlights:
 
 #### Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night
 
-- URL: https://farida-tours.vercel.app/trips/luxor-balloon-overnight/
+- URL: https://www.faridatour.com/trips/luxor-balloon-overnight/
 - Price: from €100 per person
 - Duration: 2 days / 1 night
 - Pickup: Hotel pickup included
@@ -347,7 +347,7 @@ Highlights:
 
 #### Luxor Private VIP Tour
 
-- URL: https://farida-tours.vercel.app/trips/luxor-private-vip/
+- URL: https://www.faridatour.com/trips/luxor-private-vip/
 - Price: from €350 per car
 - Duration: 18 hours
 - Pickup: Hotel pickup included
@@ -364,7 +364,7 @@ Highlights:
 
 #### Luxor Golden Bus Tour
 
-- URL: https://farida-tours.vercel.app/trips/luxor-golden-bus/
+- URL: https://www.faridatour.com/trips/luxor-golden-bus/
 - Price: from €35 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
@@ -381,7 +381,7 @@ Highlights:
 
 #### Luxor Premium Minibus Tour
 
-- URL: https://farida-tours.vercel.app/trips/luxor-premium-minibus/
+- URL: https://www.faridatour.com/trips/luxor-premium-minibus/
 - Price: from €40 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
@@ -401,7 +401,7 @@ Highlights:
 
 #### Aswan Premium Minibus Tour
 
-- URL: https://farida-tours.vercel.app/trips/aswan-premium-minibus/
+- URL: https://www.faridatour.com/trips/aswan-premium-minibus/
 - Price: from €250 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -418,7 +418,7 @@ Highlights:
 
 #### Aswan Private VIP Tour
 
-- URL: https://farida-tours.vercel.app/trips/aswan-private-vip/
+- URL: https://www.faridatour.com/trips/aswan-private-vip/
 - Price: from €250 per person
 - Duration: 1 day
 - Pickup: Hotel pickup included
@@ -438,7 +438,7 @@ Highlights:
 
 #### Dolphin House Marsa Alam – Snorkeling & Dolphin Watching
 
-- URL: https://farida-tours.vercel.app/trips/dolphin-house-marsa-alam/
+- URL: https://www.faridatour.com/trips/dolphin-house-marsa-alam/
 - Price: from €90 per person
 - Duration: 14 hours
 - Pickup: Hotel pickup included
@@ -454,7 +454,7 @@ Highlights:
 
 #### Marsa Alam Abu Dabbab Beach Day Trip
 
-- URL: https://farida-tours.vercel.app/trips/abu-dabbab-beach/
+- URL: https://www.faridatour.com/trips/abu-dabbab-beach/
 - Price: from €75 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
@@ -470,7 +470,7 @@ Highlights:
 
 #### Wadi El Gemal National Park – Full Day Beach & Nature
 
-- URL: https://farida-tours.vercel.app/trips/wadi-el-gemal/
+- URL: https://www.faridatour.com/trips/wadi-el-gemal/
 - Price: from €75 per person
 - Duration: 12 hours
 - Pickup: Hotel pickup included
@@ -489,7 +489,7 @@ Highlights:
 
 #### Super Safari – Full Desert Adventure
 
-- URL: https://farida-tours.vercel.app/trips/super-safari/
+- URL: https://www.faridatour.com/trips/super-safari/
 - Price: from €50 per person
 - Duration: 5–6 hours
 - Pickup: Hotel pickup included
@@ -505,7 +505,7 @@ Highlights:
 
 #### Horse Riding Safari Adventure
 
-- URL: https://farida-tours.vercel.app/trips/horse-riding-safari/
+- URL: https://www.faridatour.com/trips/horse-riding-safari/
 - Price: from €40 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
@@ -522,7 +522,7 @@ Highlights:
 
 #### Quad Adventure Mini Desert Safari
 
-- URL: https://farida-tours.vercel.app/trips/quad-adventure-mini-safari/
+- URL: https://www.faridatour.com/trips/quad-adventure-mini-safari/
 - Price: from €30 per person
 - Duration: 2.5–3.5 hours
 - Pickup: Hotel pickup included
@@ -542,7 +542,7 @@ Highlights:
 
 #### Hurghada City Tour – Discover the Real Hurghada
 
-- URL: https://farida-tours.vercel.app/trips/hurghada-city-tour/
+- URL: https://www.faridatour.com/trips/hurghada-city-tour/
 - Price: from €15 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
@@ -559,7 +559,7 @@ Highlights:
 
 #### Grand Aquarium Hurghada – Underwater World Adventure
 
-- URL: https://farida-tours.vercel.app/trips/grand-aquarium-hurghada/
+- URL: https://www.faridatour.com/trips/grand-aquarium-hurghada/
 - Price: from €45 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
@@ -576,7 +576,7 @@ Highlights:
 
 #### Hurghada Museum – History & Culture Day Trip
 
-- URL: https://farida-tours.vercel.app/trips/hurghada-museum/
+- URL: https://www.faridatour.com/trips/hurghada-museum/
 - Price: from €35 per person
 - Duration: 3–4 hours
 - Pickup: Hotel pickup included
@@ -593,7 +593,7 @@ Highlights:
 
 #### La Tenda Lights – Magical Bedouin Night (Dinner & Show)
 
-- URL: https://farida-tours.vercel.app/trips/la-tenda-lights/
+- URL: https://www.faridatour.com/trips/la-tenda-lights/
 - Price: from €45 per person
 - Duration: 4–5 hours
 - Pickup: Hotel pickup included
@@ -938,29 +938,29 @@ Vehicles by passengers (smallest that fits is chosen automatically): Sedan 1-3 p
 
 ## Guides
 
-- [Hurghada Airport Transfer Guide](https://farida-tours.vercel.app/guides/hurghada-airport-transfer-guide/): Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
+- [Hurghada Airport Transfer Guide](https://www.faridatour.com/guides/hurghada-airport-transfer-guide/): Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
   - How an airport transfer works: A private airport transfer is a car booked just for you and your group, waiting for you when you land. You tell us your flight number, arrival time and hotel, and the driver meets you at the airport with a name sign. There is no waiting for other passengers and no shared shuttle stops — the car goes straight to your hotel.
   - Meeting your driver: After you collect your luggage and walk out of the arrivals hall, look for the driver holding a sign with your name. If you cannot see the driver, the booking confirmation has the number to call or message on WhatsApp. Give the driver a moment — the arrivals area can be crowded, especially when several flights land at once.
   - What if my flight is delayed?: Your driver tracks your flight, so a delay does not mean a missed pickup. When you share your flight number at booking, the driver follows the live arrival time and adjusts. You also get 60 minutes of free waiting after landing, which covers passport control, luggage collection and the walk to the meeting point.
   - How much does a transfer cost?: Prices are fixed per vehicle, not per person, and they depend on the route and the vehicle you choose. Transfers from Hurghada Airport start from €15 per vehicle — for example, Hurghada Airport to Hurghada Hotels costs €15 by sedan, €20 by Hiace and €30 by coaster. Longer routes cost more: El Gouna starts from €20, Makadi Bay from €20, and Marsa Alam from €120.
   - One-way or round trip?: You can book a one-way transfer or a round trip that includes the journey back to the airport at the end of your stay. Round trips cost double the one-way price minus 10%, so booking both ways together saves you money. Just pick the return date and time when you book, and the same driver or team will collect you from your hotel.
   - Which vehicle should I choose?: Farida Tours offers three vehicle types: sedan, Hiace and coaster. The price list shows a price for each vehicle on every route, so you can compare and pick what fits your group and your luggage. If you are unsure which one you need, send the number of passengers and bags on WhatsApp and the team will suggest the right vehicle.
-- [Giftun Island vs Orange Bay](https://farida-tours.vercel.app/guides/giftun-vs-orange-bay/): Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
+- [Giftun Island vs Orange Bay](https://www.faridatour.com/guides/giftun-vs-orange-bay/): Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
   - The key fact: Orange Bay is on Giftun Island: Giftun Island is a protected island in the Red Sea, a short boat ride from Hurghada. Orange Bay is a sandy beach area on that same island, with sunbeds, umbrellas and a restaurant. So when you book an Orange Bay trip, you are going to Giftun Island — Orange Bay is the beach where your boat stops.
   - What an Orange Bay day looks like: A typical Orange Bay trip lasts 7–8 hours and starts with hotel pickup in Hurghada. The boat sails to Giftun Island with snorkeling stops on the way, where you can swim over coral reefs in clear water. At Orange Bay you get beach time on white sand, with time to swim, relax and enjoy the island before the boat returns.
   - What a Giftun Island day looks like: A Giftun Island trip follows the same pattern: boat ride from Hurghada, snorkeling stops at coral reefs, and hours on the island's sandy beach. The island is a protected national park area, so the water is clear and the reef is full of fish. Some trips stop at a different beach area on the island, while others head straight for Orange Bay.
   - How they differ in practice: The difference is mostly about the beach setup. Orange Bay is the developed beach zone with sunbeds, shade and food available, which suits families and anyone who wants comfort. Other parts of Giftun Island are quieter and more natural, with less infrastructure. The snorkeling is similar either way — the same reefs surround the island.
   - Which one should you choose?: If you want a comfortable beach day with sunbeds and a restaurant nearby, Orange Bay is the easy choice — Farida Tours runs it from €35 per person. If you want a quieter, more natural island stop, ask about a Giftun Island trip instead. Either way you get the same clear water, the same coral reefs and the same island.
-- [Best Time to Visit Hurghada](https://farida-tours.vercel.app/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
+- [Best Time to Visit Hurghada](https://www.faridatour.com/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
   - Hurghada at a glance: Hurghada sits on Egypt's Red Sea coast and is sunny almost every day of the year. Rain is rare, and the sea stays warm enough to swim in all year round. The main differences between the seasons are the air temperature, the wind, and how busy the resorts are.
   - Spring (March to May): the sweet spot: Spring is one of the best times to visit Hurghada. Daytime temperatures are warm but not extreme, usually in the mid to high 20s Celsius, and the sea is already warm from the winter sun. It is a good season for both beach days and day trips to Luxor and Cairo, before the summer heat arrives.
   - Summer (June to September): hot and busy: Summer is the hottest season, with daytime temperatures often above 35 degrees Celsius. The sea is at its warmest, which is perfect for swimming and snorkeling, but sightseeing in Luxor or Cairo can feel very hot. This is also the busiest time for family holidays, so beaches and boats are fuller.
   - Autumn (October to November): warm sea, fewer crowds: Autumn is another excellent time to visit. The sea is still warm after the summer, the air cools to comfortable temperatures, and the crowds thin out as the school holidays end. It is a great season for island trips like Orange Bay and for desert safaris in the cooler evenings.
   - Winter (December to February): mild days, cool evenings: Winter in Hurghada is mild, with daytime temperatures usually in the low to mid 20s Celsius. The sea stays swimmable, though it is at its coolest, and evenings can feel chilly, especially on the water or in the desert — bring a light jacket. It is the quietest season, so you get the beaches almost to yourself.
   - So when should you come?: For the best balance of warm weather, warm sea and manageable crowds, come in spring or autumn. Summer suits travellers who love heat and want the warmest water. Winter suits anyone who prefers mild days, quiet resorts and lower prices. There is no bad month in Hurghada — only different kinds of good.
-- [Cairo in one day from Hurghada](https://farida-tours.vercel.app/guides/cairo-in-one-day-from-hurghada/): The pyramids and the Grand Egyptian Museum in one long, unforgettable day.
-- [Luxor in one day from Hurghada](https://farida-tours.vercel.app/guides/luxor-in-one-day-from-hurghada/): Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.
-- [Best months to visit Hurghada](https://farida-tours.vercel.app/guides/best-months-to-visit-hurghada/): Warm sea, kind sun and calm water — here is how the year feels.
+- [Cairo in one day from Hurghada](https://www.faridatour.com/guides/cairo-in-one-day-from-hurghada/): The pyramids and the Grand Egyptian Museum in one long, unforgettable day.
+- [Luxor in one day from Hurghada](https://www.faridatour.com/guides/luxor-in-one-day-from-hurghada/): Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.
+- [Best months to visit Hurghada](https://www.faridatour.com/guides/best-months-to-visit-hurghada/): Warm sea, kind sun and calm water — here is how the year feels.
 
 ## FAQ
 
@@ -1025,14 +1025,14 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 
 ## Site structure
 
-- Home: https://farida-tours.vercel.app/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
-- All trips: https://farida-tours.vercel.app/trips/
+- Home: https://www.faridatour.com/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
+- All trips: https://www.faridatour.com/trips/
 - Trip pages: /trips/ followed by the trip slug (34 trips, listed above with full URLs)
 - Guide pages: /guides/ followed by the guide slug (6 guides, listed above with full URLs)
-- Transfers: https://farida-tours.vercel.app/transfers/
-- About: https://farida-tours.vercel.app/about/
-- FAQ: https://farida-tours.vercel.app/faq/
-- Contact: https://farida-tours.vercel.app/contact/
+- Transfers: https://www.faridatour.com/transfers/
+- About: https://www.faridatour.com/about/
+- FAQ: https://www.faridatour.com/faq/
+- Contact: https://www.faridatour.com/contact/
 
 ## Note on prices
 

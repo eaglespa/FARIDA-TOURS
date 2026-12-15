@@ -28,58 +28,58 @@ Prices are "from" prices in EUR, per person unless noted per car. Hotel pickup i
 
 ### Sea Adventures
 
-- [Nefertari Luxury Sea Trip: Submarine, Snorkeling & Dinner](https://farida-tours.vercel.app/trips/nefertari-luxury-sea-trip/): from €90 per person (Entrance tickets not included). A luxury day at sea with a submarine dive, snorkeling stops and dinner on board.
-- [Elite VIP Yacht: Luxury Red Sea Experience](https://farida-tours.vercel.app/trips/elite-vip-yacht/): from €200 per person (Entrance tickets not included) — 4–6 hours. A private-feel VIP yacht day on the Red Sea, in comfort and style.
-- [Dolphin House Snorkeling Tour](https://farida-tours.vercel.app/trips/dolphin-house-snorkeling/): from €30 per person (Entrance tickets not included) — 6–7 hours. Sail out to Dolphin House to swim and snorkel where wild dolphins play.
-- [Diving Adventure – Discover the Red Sea](https://farida-tours.vercel.app/trips/diving-adventure-red-sea/): from €40 per person (Entrance tickets not included) — 6–8 hours. Discover the Red Sea's reefs on a guided diving day from Hurghada.
-- [Eden Island – Snorkeling & Beach Paradise](https://farida-tours.vercel.app/trips/eden-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A full day of snorkeling and beach time on Eden Island.
-- [Hula-Hula Island Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/hula-hula-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. Snorkel and unwind on a Hula-Hula Island beach day.
-- [Magawish Island – Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/magawish-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. A snorkeling and beach day on Magawish Island in the Red Sea.
-- [Mahmya Island – Premium Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/mahmya-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A premium beach day with snorkeling on Mahmya Island.
-- [Orange Bay Snorkeling & Beach Day (Giftun Island)](https://farida-tours.vercel.app/trips/orange-bay-giftun-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. White sand and clear water at Orange Bay on Giftun Island.
-- [Ozirea Island – Snorkeling & Beach Day](https://farida-tours.vercel.app/trips/ozirea-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A quiet snorkeling and beach day on Ozirea Island.
-- [Parasailing Sea Adventure](https://farida-tours.vercel.app/trips/parasailing-sea-adventure/): from €40 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Float high above the Red Sea on a parasailing ride from Hurghada.
-- [White Island – Snorkeling & Beach Paradise](https://farida-tours.vercel.app/trips/white-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. Snorkel and relax on the bright white sands of White Island.
-- [Paradise Island Snorkeling Tour](https://farida-tours.vercel.app/trips/paradise-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. A classic Red Sea day: snorkeling stops and Paradise Island beach time.
+- [Nefertari Luxury Sea Trip: Submarine, Snorkeling & Dinner](https://www.faridatour.com/trips/nefertari-luxury-sea-trip/): from €90 per person (Entrance tickets not included). A luxury day at sea with a submarine dive, snorkeling stops and dinner on board.
+- [Elite VIP Yacht: Luxury Red Sea Experience](https://www.faridatour.com/trips/elite-vip-yacht/): from €200 per person (Entrance tickets not included) — 4–6 hours. A private-feel VIP yacht day on the Red Sea, in comfort and style.
+- [Dolphin House Snorkeling Tour](https://www.faridatour.com/trips/dolphin-house-snorkeling/): from €30 per person (Entrance tickets not included) — 6–7 hours. Sail out to Dolphin House to swim and snorkel where wild dolphins play.
+- [Diving Adventure – Discover the Red Sea](https://www.faridatour.com/trips/diving-adventure-red-sea/): from €40 per person (Entrance tickets not included) — 6–8 hours. Discover the Red Sea's reefs on a guided diving day from Hurghada.
+- [Eden Island – Snorkeling & Beach Paradise](https://www.faridatour.com/trips/eden-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A full day of snorkeling and beach time on Eden Island.
+- [Hula-Hula Island Snorkeling & Beach Day](https://www.faridatour.com/trips/hula-hula-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. Snorkel and unwind on a Hula-Hula Island beach day.
+- [Magawish Island – Snorkeling & Beach Day](https://www.faridatour.com/trips/magawish-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. A snorkeling and beach day on Magawish Island in the Red Sea.
+- [Mahmya Island – Premium Snorkeling & Beach Day](https://www.faridatour.com/trips/mahmya-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A premium beach day with snorkeling on Mahmya Island.
+- [Orange Bay Snorkeling & Beach Day (Giftun Island)](https://www.faridatour.com/trips/orange-bay-giftun-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. White sand and clear water at Orange Bay on Giftun Island.
+- [Ozirea Island – Snorkeling & Beach Day](https://www.faridatour.com/trips/ozirea-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. A quiet snorkeling and beach day on Ozirea Island.
+- [Parasailing Sea Adventure](https://www.faridatour.com/trips/parasailing-sea-adventure/): from €40 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Float high above the Red Sea on a parasailing ride from Hurghada.
+- [White Island – Snorkeling & Beach Paradise](https://www.faridatour.com/trips/white-island/): from €40 per person (Entrance tickets not included) — 7–8 hours. Snorkel and relax on the bright white sands of White Island.
+- [Paradise Island Snorkeling Tour](https://www.faridatour.com/trips/paradise-island/): from €35 per person (Entrance tickets not included) — 7–8 hours. A classic Red Sea day: snorkeling stops and Paradise Island beach time.
 
 ### Cairo
 
-- [Cairo Golden Bus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-golden-bus-gem/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A full day in Cairo by large bus, including the Grand Egyptian Museum.
-- [Cairo Classic Bus Tour – National Museum of Egyptian Civilization](https://farida-tours.vercel.app/trips/cairo-classic-bus-nmec/): from €60 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A classic Cairo day by bus, visiting the National Museum of Egyptian Civilization.
-- [Cairo Premium Minibus Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-premium-minibus-gem/): from €45 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. Cairo and the Grand Egyptian Museum in a small premium minibus group.
-- [Cairo Private VIP Tour – NMEC](https://farida-tours.vercel.app/trips/cairo-private-vip-nmec/): from €75 per person (Sedan car, minimum 3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. Your own private car and day in Cairo, visiting the National Museum of Egyptian Civilization.
-- [Cairo Private Car Tour – Grand Egyptian Museum](https://farida-tours.vercel.app/trips/cairo-private-car-gem/): from €300 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Cairo for up to 3, including the Grand Egyptian Museum.
+- [Cairo Golden Bus Tour – Grand Egyptian Museum](https://www.faridatour.com/trips/cairo-golden-bus-gem/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A full day in Cairo by large bus, including the Grand Egyptian Museum.
+- [Cairo Classic Bus Tour – National Museum of Egyptian Civilization](https://www.faridatour.com/trips/cairo-classic-bus-nmec/): from €60 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A classic Cairo day by bus, visiting the National Museum of Egyptian Civilization.
+- [Cairo Premium Minibus Tour – Grand Egyptian Museum](https://www.faridatour.com/trips/cairo-premium-minibus-gem/): from €45 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. Cairo and the Grand Egyptian Museum in a small premium minibus group.
+- [Cairo Private VIP Tour – NMEC](https://www.faridatour.com/trips/cairo-private-vip-nmec/): from €75 per person (Sedan car, minimum 3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. Your own private car and day in Cairo, visiting the National Museum of Egyptian Civilization.
+- [Cairo Private Car Tour – Grand Egyptian Museum](https://www.faridatour.com/trips/cairo-private-car-gem/): from €300 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Cairo for up to 3, including the Grand Egyptian Museum.
 
 ### Luxor
 
-- [Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night](https://farida-tours.vercel.app/trips/luxor-balloon-overnight/): from €100 per person (Guide and lunch not included · Soft drinks included · Entrance tickets not included) — 2 days / 1 night. Luxor over two days with a sunrise hot air balloon flight over the temples.
-- [Luxor Private VIP Tour](https://farida-tours.vercel.app/trips/luxor-private-vip/): from €350 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 18 hours. Luxor in your own private car for up to 3, at your own pace.
-- [Luxor Golden Bus Tour](https://farida-tours.vercel.app/trips/luxor-golden-bus/): from €35 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. A full Luxor day by large bus — temples, tombs and the Nile, at the best price.
-- [Luxor Premium Minibus Tour](https://farida-tours.vercel.app/trips/luxor-premium-minibus/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. Luxor's temples and tombs in a small premium minibus group of up to 8.
+- [Luxor Hot Air Balloon Premium Minibus Tour – 1 Day & 1 Night](https://www.faridatour.com/trips/luxor-balloon-overnight/): from €100 per person (Guide and lunch not included · Soft drinks included · Entrance tickets not included) — 2 days / 1 night. Luxor over two days with a sunrise hot air balloon flight over the temples.
+- [Luxor Private VIP Tour](https://www.faridatour.com/trips/luxor-private-vip/): from €350 per car (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 18 hours. Luxor in your own private car for up to 3, at your own pace.
+- [Luxor Golden Bus Tour](https://www.faridatour.com/trips/luxor-golden-bus/): from €35 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. A full Luxor day by large bus — temples, tombs and the Nile, at the best price.
+- [Luxor Premium Minibus Tour](https://www.faridatour.com/trips/luxor-premium-minibus/): from €40 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 12 hours. Luxor's temples and tombs in a small premium minibus group of up to 8.
 
 ### Aswan
 
-- [Aswan Premium Minibus Tour](https://farida-tours.vercel.app/trips/aswan-premium-minibus/): from €250 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A day in Aswan — the Nile, the dam and the Nubian south — by premium minibus.
-- [Aswan Private VIP Tour](https://farida-tours.vercel.app/trips/aswan-private-vip/): from €250 per person (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Aswan, at your own pace.
+- [Aswan Premium Minibus Tour](https://www.faridatour.com/trips/aswan-premium-minibus/): from €250 per person (Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A day in Aswan — the Nile, the dam and the Nubian south — by premium minibus.
+- [Aswan Private VIP Tour](https://www.faridatour.com/trips/aswan-private-vip/): from €250 per person (1–3 persons · Guide in the majority language of the group and lunch included · Entrance tickets not included) — 1 day. A private car day in Aswan, at your own pace.
 
 ### Marsa Alam
 
-- [Dolphin House Marsa Alam – Snorkeling & Dolphin Watching](https://farida-tours.vercel.app/trips/dolphin-house-marsa-alam/): from €90 per person (Entrance tickets not included) — 14 hours. A long day south to Marsa Alam's Dolphin House for snorkeling and dolphin watching.
-- [Marsa Alam Abu Dabbab Beach Day Trip](https://farida-tours.vercel.app/trips/abu-dabbab-beach/): from €75 per person (Entrance tickets not included) — 12 hours. A beach day at Abu Dabbab, famous for its turtles and dugongs.
-- [Wadi El Gemal National Park – Full Day Beach & Nature](https://farida-tours.vercel.app/trips/wadi-el-gemal/): from €75 per person (Entrance tickets not included) — 12 hours. A full day of wild beaches and nature in Wadi El Gemal National Park.
+- [Dolphin House Marsa Alam – Snorkeling & Dolphin Watching](https://www.faridatour.com/trips/dolphin-house-marsa-alam/): from €90 per person (Entrance tickets not included) — 14 hours. A long day south to Marsa Alam's Dolphin House for snorkeling and dolphin watching.
+- [Marsa Alam Abu Dabbab Beach Day Trip](https://www.faridatour.com/trips/abu-dabbab-beach/): from €75 per person (Entrance tickets not included) — 12 hours. A beach day at Abu Dabbab, famous for its turtles and dugongs.
+- [Wadi El Gemal National Park – Full Day Beach & Nature](https://www.faridatour.com/trips/wadi-el-gemal/): from €75 per person (Entrance tickets not included) — 12 hours. A full day of wild beaches and nature in Wadi El Gemal National Park.
 
 ### Desert Safari
 
-- [Super Safari – Full Desert Adventure](https://farida-tours.vercel.app/trips/super-safari/): from €50 per person (Entrance tickets not included) — 5–6 hours. The full desert afternoon: quads, camels, a Bedouin village and dinner under the stars.
-- [Horse Riding Safari Adventure](https://farida-tours.vercel.app/trips/horse-riding-safari/): from €40 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Ride through the desert and along the beach on a horse riding safari.
-- [Quad Adventure Mini Desert Safari](https://farida-tours.vercel.app/trips/quad-adventure-mini-safari/): from €30 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 2.5–3.5 hours. A short, fun quad ride into the desert — the quickest taste of the dunes.
+- [Super Safari – Full Desert Adventure](https://www.faridatour.com/trips/super-safari/): from €50 per person (Entrance tickets not included) — 5–6 hours. The full desert afternoon: quads, camels, a Bedouin village and dinner under the stars.
+- [Horse Riding Safari Adventure](https://www.faridatour.com/trips/horse-riding-safari/): from €40 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Ride through the desert and along the beach on a horse riding safari.
+- [Quad Adventure Mini Desert Safari](https://www.faridatour.com/trips/quad-adventure-mini-safari/): from €30 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 2.5–3.5 hours. A short, fun quad ride into the desert — the quickest taste of the dunes.
 
 ### Hurghada Fun
 
-- [Hurghada City Tour – Discover the Real Hurghada](https://farida-tours.vercel.app/trips/hurghada-city-tour/): from €15 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. See the real Hurghada beyond the resorts: the marina, the old town and the mosque.
-- [Grand Aquarium Hurghada – Underwater World Adventure](https://farida-tours.vercel.app/trips/grand-aquarium-hurghada/): from €45 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Walk through the Red Sea without getting wet at the Grand Aquarium.
-- [Hurghada Museum – History & Culture Day Trip](https://farida-tours.vercel.app/trips/hurghada-museum/): from €35 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Egypt's history in one museum, right here in Hurghada.
-- [La Tenda Lights – Magical Bedouin Night (Dinner & Show)](https://farida-tours.vercel.app/trips/la-tenda-lights/): from €45 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 4–5 hours. A magical Bedouin night in the desert: dinner, lights and a show.
+- [Hurghada City Tour – Discover the Real Hurghada](https://www.faridatour.com/trips/hurghada-city-tour/): from €15 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. See the real Hurghada beyond the resorts: the marina, the old town and the mosque.
+- [Grand Aquarium Hurghada – Underwater World Adventure](https://www.faridatour.com/trips/grand-aquarium-hurghada/): from €45 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Walk through the Red Sea without getting wet at the Grand Aquarium.
+- [Hurghada Museum – History & Culture Day Trip](https://www.faridatour.com/trips/hurghada-museum/): from €35 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 3–4 hours. Egypt's history in one museum, right here in Hurghada.
+- [La Tenda Lights – Magical Bedouin Night (Dinner & Show)](https://www.faridatour.com/trips/la-tenda-lights/): from €45 per person (Soft drinks included · Lunch not included · Entrance tickets not included) — 4–5 hours. A magical Bedouin night in the desert: dinner, lights and a show.
 
 ## Transfers
 
@@ -103,12 +103,12 @@ Vehicles by passengers (smallest that fits is chosen automatically): Sedan 1-3 p
 
 ## Guides
 
-- [Hurghada Airport Transfer Guide](https://farida-tours.vercel.app/guides/hurghada-airport-transfer-guide/): Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
-- [Giftun Island vs Orange Bay](https://farida-tours.vercel.app/guides/giftun-vs-orange-bay/): Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
-- [Best Time to Visit Hurghada](https://farida-tours.vercel.app/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
-- [Cairo in one day from Hurghada](https://farida-tours.vercel.app/guides/cairo-in-one-day-from-hurghada/): The pyramids and the Grand Egyptian Museum in one long, unforgettable day.
-- [Luxor in one day from Hurghada](https://farida-tours.vercel.app/guides/luxor-in-one-day-from-hurghada/): Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.
-- [Best months to visit Hurghada](https://farida-tours.vercel.app/guides/best-months-to-visit-hurghada/): Warm sea, kind sun and calm water — here is how the year feels.
+- [Hurghada Airport Transfer Guide](https://www.faridatour.com/guides/hurghada-airport-transfer-guide/): Everything you need to know about getting from Hurghada International Airport to your hotel: how a private transfer works, what it costs, and what happens if your flight is delayed.
+- [Giftun Island vs Orange Bay](https://www.faridatour.com/guides/giftun-vs-orange-bay/): Orange Bay is a beach on Giftun Island, so the two are not rivals — they are the same island, seen two ways. Here is how they differ and how to choose between them.
+- [Best Time to Visit Hurghada](https://www.faridatour.com/guides/best-time-to-visit-hurghada/): Hurghada is warm all year, but the seasons feel very different. Here is when to come for the warmest sea, the mildest weather and the quietest beaches.
+- [Cairo in one day from Hurghada](https://www.faridatour.com/guides/cairo-in-one-day-from-hurghada/): The pyramids and the Grand Egyptian Museum in one long, unforgettable day.
+- [Luxor in one day from Hurghada](https://www.faridatour.com/guides/luxor-in-one-day-from-hurghada/): Karnak, the Valley of the Kings and the Nile — closer than Cairo, just as mighty.
+- [Best months to visit Hurghada](https://www.faridatour.com/guides/best-months-to-visit-hurghada/): Warm sea, kind sun and calm water — here is how the year feels.
 
 ## Booking
 
@@ -116,14 +116,14 @@ All bookings go through WhatsApp. There is no online checkout. Tell us the trip 
 
 ## Site structure
 
-- Home: https://farida-tours.vercel.app/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
-- All trips: https://farida-tours.vercel.app/trips/
+- Home: https://www.faridatour.com/ (English; other languages at /ar/, /de/, /ru/, /fr/, /it/, /pl/, /nl/, /es/, /cs/)
+- All trips: https://www.faridatour.com/trips/
 - Trip pages: /trips/ followed by the trip slug (34 trips, listed above with full URLs)
 - Guide pages: /guides/ followed by the guide slug (6 guides, listed above with full URLs)
-- Transfers: https://farida-tours.vercel.app/transfers/
-- About: https://farida-tours.vercel.app/about/
-- FAQ: https://farida-tours.vercel.app/faq/
-- Contact: https://farida-tours.vercel.app/contact/
+- Transfers: https://www.faridatour.com/transfers/
+- About: https://www.faridatour.com/about/
+- FAQ: https://www.faridatour.com/faq/
+- Contact: https://www.faridatour.com/contact/
 
 ## Note on prices
 

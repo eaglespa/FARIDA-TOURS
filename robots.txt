@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://farida-tours.vercel.app/sitemap.xml
+Sitemap: https://www.faridatour.com/sitemap.xml
