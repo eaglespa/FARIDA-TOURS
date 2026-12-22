@@ -332,8 +332,11 @@
       var m = (a.getAttribute('href') || '').match(/wa\.me\/(\d+)/);
       if (m) wa = m[1];
       var cur = window.__faridaCurrency || 'EUR';
+      // Price is client-side on a static site: mark it for staff
+      // verification on WhatsApp, never a confirmed quote.
       var msg = 'Hello Farida Tours!\nI would like to book:\nTrip: ' + trip +
-        '\nPrice from: ' + cur + ' ' + fmtNum(convert(eur)) + ' ' + unit;
+        '\nPrice from: ' + cur + ' ' + fmtNum(convert(eur)) + ' ' + unit +
+        ' (to be confirmed by Farida Tours)';
       a.setAttribute('href', 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg));
     });
   }
@@ -803,9 +806,16 @@
       syncVehicle(true);
       var tooMany = passengerCount() > 15;
       var found = tooMany ? null : oneWayPrice(dep, dest, vehicle());
+      // Clamp quantities sent to WhatsApp to the form ranges
+      // (passengers 1-15, bags 0-15); raw typed values must not pass.
+      var paxClamped = Math.min(15, passengerCount());
+      var bagsRaw = parseInt(get('tc-bags'), 10);
+      var bagsClamped = isNaN(bagsRaw) ? 0 : Math.min(15, Math.max(0, bagsRaw));
+      // Price is client-side: always staff-verified on WhatsApp.
       var total = found === null ? 'to confirm on WhatsApp'
         : money(tripType() === 'roundtrip' ? Math.round(found.price * 2 * 0.9 * 100) / 100 : found.price)
-          + (found.estimated ? ' (estimated — to confirm on WhatsApp)' : '');
+          + (found.estimated ? ' (estimated — to confirm on WhatsApp)'
+                             : ' (to be confirmed by Farida Tours)');
       var lines = [
         'Hello Farida Tours!',
         'I would like to book a transfer:',
@@ -813,8 +823,8 @@
         'Trip type: ' + (tripType() === 'roundtrip' ? 'Round trip' : 'One way'),
         'Date: ' + get('tc-date'),
         'Time: ' + (get('tc-time') || '-'),
-        'Passengers: ' + get('tc-passengers'),
-        'Bags: ' + get('tc-bags'),
+        'Passengers: ' + paxClamped,
+        'Bags: ' + bagsClamped,
         'Vehicle: ' + (tooMany ? 'More than 15 passengers — to arrange on WhatsApp' : vehicleLabel()),
         'Price: ' + total,
         'Flight number: ' + (get('tc-flight') || '-'),
