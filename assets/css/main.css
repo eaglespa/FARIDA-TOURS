@@ -752,3 +752,36 @@ html.js .section-head.reveal.visible .eyebrow{opacity:1;transform:none}
   padding:2px 4px 10px;border-bottom:1px solid rgba(232,196,118,.35);margin-bottom:8px}
 .site-footer .fine .credit-nums a{border:1px solid rgba(232,196,118,.28);border-radius:12px;padding:11px 14px}
 @media (prefers-reduced-motion:reduce){.site-footer .fine .credit-name{animation:none}}
+
+/* Google Reviews QR + auto-fetch (2026-12-25) — design soul matched:
+   ONLY live Farida tokens/components: --card/--border/--shadow cards at
+   trip-card 28px / why-card 24px radius, Manrope body + Marcellus heads,
+   sea teal + gold gradient (card-price), eyebrow + gold-rule section-head,
+   trip-card hover lift, why icon tile, draft-note pill, btn gold. */
+.gr-layout{display:grid;grid-template-columns:340px 1fr;gap:26px;align-items:start;max-width:1080px;margin:0 auto}
+.gr-layout>*{min-width:0}
+.gr-qr-card{background:var(--card);border:1px solid var(--border);border-radius:28px;box-shadow:var(--shadow);padding:26px;text-align:center;transition:transform .35s ease,box-shadow .35s ease}
+.gr-qr-card:hover{transform:translateY(-6px);box-shadow:0 26px 54px rgba(4,54,61,.16)}
+html[data-theme="dark"] .gr-qr-card:hover{box-shadow:0 26px 54px rgba(0,0,0,.55)}
+.gr-qr-slot{width:200px;height:200px;margin:0 auto 18px;background:#fff;border:1px solid var(--gold2);border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;padding:10px}
+.gr-qr-slot svg{width:100%;height:100%}
+.gr-qr-empty{flex-direction:column;gap:10px;background:var(--sea-soft);border:2px dashed var(--border);box-shadow:none;color:var(--muted);font-weight:700;font-size:.92rem;padding:18px}
+.gr-qr-glyph{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--card);color:var(--gold);font-size:1.6rem;line-height:1}
+.gr-scan{font-family:"Marcellus",Georgia,serif;font-size:1.35rem;line-height:1.15;margin:0 0 8px}
+.gr-befirst{color:var(--muted);font-size:.95rem;margin:0 0 16px}
+.gr-qr-card .btn{width:100%;text-align:center}
+.gr-summary{font-size:1.1rem;color:var(--muted)}
+.gr-summary b{font-family:"Marcellus",Georgia,serif;font-size:2rem;color:var(--teal);line-height:1}
+.gr-stars{color:var(--gold);letter-spacing:2px}
+.gr-list{display:grid;gap:22px}
+.gr-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:24px;box-shadow:var(--shadow);transition:transform .35s ease,box-shadow .35s ease}
+.gr-card:hover{transform:translateY(-6px);box-shadow:0 26px 54px rgba(4,54,61,.16)}
+html[data-theme="dark"] .gr-card:hover{box-shadow:0 26px 54px rgba(0,0,0,.55)}
+.gr-card p{margin:8px 0;color:var(--muted)}
+.gr-card p:before{content:"✦ ";color:var(--gold)}
+.gr-card footer{color:var(--muted);font-size:.92rem;padding-top:12px;border-top:1px solid var(--border)}
+.gr-card footer b{font-family:"Marcellus",Georgia,serif;font-size:1.05rem;color:var(--text)}
+.gr-empty{background:var(--card);border:1px solid var(--border);border-radius:24px;box-shadow:var(--shadow);color:var(--muted);text-align:center;padding:34px 24px;margin:0}
+.gr-empty:before{content:"✦";display:grid;place-items:center;width:54px;height:54px;margin:0 auto 14px;border-radius:16px;background:var(--sea-soft);color:var(--gold);font-size:1.6rem}
+.gr-compact{padding:40px 0 90px}
+@media(max-width:760px){.gr-layout{grid-template-columns:1fr}.gr-qr-card{max-width:340px;margin:0 auto;width:100%}}
