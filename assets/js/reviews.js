@@ -22,13 +22,16 @@
   function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
   function stars(n) { var s = ""; for (var i = 1; i <= 5; i++) s += i <= Math.round(n || 0) ? "★" : "☆"; return s; }
   function render(data) {
-    if (!data || !data.reviews || !data.reviews.length) return; // keep honest empty state
+    if (!data || !data.reviews || !data.reviews.length) return; // keep native cards + embed
+    if (data.source === "last-saved") return; // server-rendered native cards already show these
     if (summary && data.rating) {
       summary.hidden = false;
       summary.innerHTML = "<b>" + esc(Number(data.rating).toFixed(1)) + "</b> <span class=\"gr-stars\" aria-hidden=\"true\">" + stars(data.rating) + "</span>" +
         (data.reviewCount ? " <span>(" + esc(data.reviewCount) + ")</span>" : "");
     }
-    list.innerHTML = data.reviews.slice(0, 5).map(function (r) {
+    var cards = list.querySelector(".gr-cards");
+    if (!cards) { cards = document.createElement("div"); cards.className = "gr-cards"; list.insertBefore(cards, list.firstChild); }
+    cards.innerHTML = data.reviews.slice(0, 5).map(function (r) {
       return "<article class=\"gr-card\"><div class=\"gr-stars\" aria-hidden=\"true\">" + stars(r.rating) + "</div>" +
         "<p>" + esc(r.text) + "</p><footer><b>" + esc(r.author) + "</b>" +
         (r.relativeTime ? " · <span>" + esc(r.relativeTime) + "</span>" : "") + "</footer></article>";

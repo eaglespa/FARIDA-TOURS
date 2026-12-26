@@ -1,6 +1,13 @@
 {
-  "rating": null,
+  "rating": 5.0,
   "reviewCount": null,
-  "reviews": [],
+  "reviews": [
+    {
+      "author": "Mohamed Kamal",
+      "date": "2026-12-26",
+      "rating": 5,
+      "text": "شكرا جزيلا لكم على الخدمة المتميزة\nالرحلة كانت طويلة لكن السائق كان محترم و محترف جدا .\nالاسعار معقولة\nشكرا"
+    }
+  ],
   "source": "last-saved"
 }
